@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "dropping the bass with the slop cannon"
+artist:
+  name: "a Tony"
+  x: "arealhumantony"
+video:
+  url: "https://x.com/arealhumantony/status/2134168997205582078"
+  duration_s: 111
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Made with Slop Cannon."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

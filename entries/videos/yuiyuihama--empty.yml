@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "EMPTY"
+artist:
+  name: "ユイ"
+  x: "yuiyuihama"
+video:
+  url: "https://x.com/yuiyuihama/status/2117916088277278933"
+  duration_s: 155
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "オリジナル曲。SNSで人に見せる自分を演じ続けることをテーマにしたヒップホップMV。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

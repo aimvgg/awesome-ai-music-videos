@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Puppets in an Original Cartoon Style"
+artist:
+  name: "mndg"
+  x: "m_ndingo"
+video:
+  url: "https://x.com/m_ndingo/status/2136605369103257955"
+  duration_s: 62
+  aspect: "other"
+made_with:
+  method: "code-rendered"
+  models: [unknown]
+  notes: "The artist made the track with Suno and asked Claude to animate puppets in a cartoon style."
+kind: [music-video]
+tags: [cartoon]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "MC Nebuta - キリストの墓 feat. Itaq"
+artist:
+  name: "ℐ𝓉𝒶𝓆"
+  x: "itaq_nasu"
+video:
+  url: "https://x.com/itaq_nasu/status/2136449138720113091"
+  duration_s: 71
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Directed by Mek Piisua."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "My Curse, My Cure"
+artist:
+  name: "emeraldjunn.com"
+  x: "emeraldjunn"
+video:
+  url: "https://x.com/emeraldjunn/status/2136980068110909638"
+  duration_s: 244
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "The artist links to a step-by-step breakdown with prompts in the original post."
+kind: [music-video, short-film]
+tags: [vertical]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

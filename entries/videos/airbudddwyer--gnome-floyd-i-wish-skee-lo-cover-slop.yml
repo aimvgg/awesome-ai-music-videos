@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Gnome Floyd - I Wish (Skee-Lo cover) [Slop Cannon edition]"
+artist:
+  name: "AirBuddDwyer"
+  x: "AirBuddDwyer"
+video:
+  url: "https://x.com/AirBuddDwyer/status/2132612421701538091"
+  duration_s: 254
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Made with Slop Cannon."
+kind: [music-video]
+tags: [cover-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

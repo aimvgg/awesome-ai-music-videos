@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "The Last Handmade Christmas"
+artist:
+  name: "Beautiful Pictures AI"
+  x: "beautipicsai"
+video:
+  url: "https://x.com/beautipicsai/status/2136919860148113619"
+  duration_s: 272
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  tools: [capcut-dreamina]
+  notes: "The artist wrote and sang the song, tuned the vocals with Suno and made the video with Dreamina."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "HOME"
+artist:
+  name: "Flvmingo"
+  x: "Flvmingo"
+video:
+  url: "https://x.com/Flvmingo/status/2117682496515293513"
+  duration_s: 80
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5, midjourney-image, nano-banana]
+  generators: [midjourney]
+  notes: "Flvmingo credits Midjourney, Nano Banana and Seedance 2.5 for the songfilm. The song is by @ovrkast."
+kind: [music-video, short-film]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - title: "HOME"
+      role: "music"
+      source: "generated"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

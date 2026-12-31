@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "A 34-sec music video I generated in Muse+suno"
+artist:
+  name: "Johnny 6tonne"
+  x: "Johnny6tonne"
+video:
+  url: "https://x.com/Johnny6tonne/status/2136461318664126634"
+  duration_s: 34
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Made with Muse and Suno."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

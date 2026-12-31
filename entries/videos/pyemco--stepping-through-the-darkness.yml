@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Stepping Through The Darkness"
+artist:
+  name: "PYE"
+  x: "PYEmco"
+video:
+  url: "https://x.com/PYEmco/status/2117648795848589454"
+  duration_s: 40
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: [vertical]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

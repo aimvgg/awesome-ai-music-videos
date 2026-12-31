@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Mandou (Devagar)"
+artist:
+  name: "Norbert Enders"
+  x: "integrate_ai"
+video:
+  url: "https://x.com/integrate_ai/status/2136921350048514299"
+  duration_s: 200
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [magnific]
+  notes: "The artist credits Suno and Magnific."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

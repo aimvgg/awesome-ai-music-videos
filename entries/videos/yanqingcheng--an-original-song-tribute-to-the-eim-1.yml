@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "An Original Song Tribute to the EIM-1 Agents"
+artist:
+  name: "Qing"
+  x: "YanqingCheng"
+video:
+  url: "https://x.com/YanqingCheng/status/2136597623935008979"
+  duration_s: 292
+  aspect: "other"
+made_with:
+  method: "hybrid"
+  models: [unknown]
+  notes: "The team scored the song in Python using instrument samples and DiffSinger. They animated the video in code from AI-generated keyframes."
+kind: [music-video]
+tags: [original-song, ai-themed, long-agent-run, multi-agent]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

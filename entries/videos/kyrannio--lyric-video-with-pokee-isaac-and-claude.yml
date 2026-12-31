@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Lyric Video with Pokee Isaac and Claude Code"
+artist:
+  name: "Kiri"
+  x: "Kyrannio"
+video:
+  url: "https://x.com/Kyrannio/status/2117727988691398666"
+  duration_s: 122
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  agent: "claude-code"
+  models: [unknown]
+  notes: "The artist used Pokee Isaac and Claude Code to make the lyric video."
+kind: [lyric-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "No AI Tooling"
+artist:
+  name: "Danno Ferrin"
+  x: "shemnon"
+video:
+  url: "https://x.com/shemnon/status/2136808496632840423"
+  duration_s: 98
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "The artist made the video with Claude for a Suno song from a daily news bot."
+kind: [music-video]
+tags: [ai-themed]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

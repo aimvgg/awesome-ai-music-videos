@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "雪人"
+artist:
+  name: "爆裂队长NEXT"
+  x: "thinkszyg"
+video:
+  url: "https://x.com/thinkszyg/status/2117826069101502661"
+  duration_s: 276
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [claude-opus-5-5]
+  notes: "用 Claude Opus 5.5 编写 three.js 代码，逐帧渲染。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - title: "范晓萱《雪人》"
+      role: "music"
+      source: "generated"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

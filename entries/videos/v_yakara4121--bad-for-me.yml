@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Bad For Me"
+artist:
+  name: "ぶいヤカラ"
+  x: "v_yakara4121"
+video:
+  url: "https://x.com/v_yakara4121/status/2136735362755997938"
+  duration_s: 70
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "The artist timed the rap and dance visuals to an original K-pop and hybrid metal song."
+kind: [music-video]
+tags: [original-song, beat-sync]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

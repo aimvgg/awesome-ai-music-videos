@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Same Hands, Please"
+artist:
+  name: "EchoxStudio"
+  x: "EchoxStudio"
+video:
+  url: "https://x.com/EchoxStudio/status/2136821540100718668"
+  duration_s: 80
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [unknown]
+  notes: "EchoxStudio and GPT-6.3 Astra made the terminal video with 114,840 lines of executable Python. Even the lyrics are code."
+kind: [music-video, lyric-video]
+tags: [kinetic-typography]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

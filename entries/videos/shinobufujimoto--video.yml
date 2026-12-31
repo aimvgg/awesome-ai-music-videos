@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "嘘から生まれて、何が悪いの。"
+artist:
+  name: "シノブフジモト"
+  x: "ShinobuFujimoto"
+video:
+  url: "https://x.com/ShinobuFujimoto/status/2117631815729246550"
+  duration_s: 177
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "真夜中のテレビ放送を舞台に、「架空」の文字が「ニセモノ」から「ほんもの」へと変わる。"
+kind: [music-video, lyric-video, motion-graphics]
+tags: [kinetic-typography, retro]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "The Other Lesson"
+artist:
+  name: "Caspian"
+  x: "PatiChanchi"
+video:
+  url: "https://x.com/PatiChanchi/status/2117689130591092822"
+  duration_s: 92
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video, short-film]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

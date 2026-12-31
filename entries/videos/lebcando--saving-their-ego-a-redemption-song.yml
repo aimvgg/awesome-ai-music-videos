@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Saving Their Ego, A Redemption Song"
+artist:
+  name: "LEB"
+  x: "LEBcando"
+video:
+  url: "https://x.com/LEBcando/status/2137409859930730771"
+  duration_s: 199
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  tools: [grok-app]
+  notes: "The artist wrote the poem and lyrics, then used Grok for the video and Suno for the music."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

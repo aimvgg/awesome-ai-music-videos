@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "No Film in It"
+artist:
+  name: "MOSIAH"
+  x: "mosiahworks"
+video:
+  url: "https://x.com/mosiahworks/status/2136514812679184549"
+  duration_s: 26
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "An AI music video by MosiahWorks for Sienna Vale."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - title: "No Film in It"
+      role: "music"
+      source: "generated"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

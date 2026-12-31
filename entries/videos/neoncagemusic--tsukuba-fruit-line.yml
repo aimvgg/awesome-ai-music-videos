@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Tsukuba Fruit Line"
+artist:
+  name: "NEONCAGE"
+  x: "NEONCAGEmusic"
+video:
+  url: "https://x.com/NEONCAGEmusic/status/2137346319513780709"
+  duration_s: 28
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [kling]
+  generators: [chatgpt]
+  tools: [capcut]
+  notes: "The visuals combine Kling and ChatGPT Images. The artist edited in CapCut and DaVinci Resolve and made the music with Suno."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

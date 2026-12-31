@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "ONE STEP"
+artist:
+  name: "Eltan"
+  x: "Eltannouri"
+video:
+  url: "https://x.com/Eltannouri/status/2117705695218810995"
+  duration_s: 47
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5, midjourney-image, nano-banana]
+  generators: [higgsfield, midjourney]
+  notes: "Fariba Parto created the concept art and directed the film. Eltan Nouri used Seedance 2.5 on Higgsfield, Midjourney and Nano Banana."
+kind: [music-video, 3d-scene]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

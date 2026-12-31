@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "THE UNWRITTEN DAYS"
+artist:
+  name: "RIVI NYX"
+  x: "NyxRivi"
+video:
+  url: "https://x.com/NyxRivi/status/2136844524328820969"
+  duration_s: 36
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "RIVI NYX wrote the lyrics and directed the concept. Kai made the video with help from Claude. Suno provided the music, arrangement and vocals."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

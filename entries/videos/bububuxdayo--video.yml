@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "放課後の音楽室"
+artist:
+  name: "bububu"
+  x: "bububuXdayo"
+video:
+  url: "https://x.com/bububuXdayo/status/2117586200261447760"
+  duration_s: 42
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

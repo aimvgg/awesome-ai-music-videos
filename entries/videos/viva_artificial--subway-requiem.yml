@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Subway Requiem"
+artist:
+  name: "viva"
+  x: "viva_artificial"
+video:
+  url: "https://x.com/viva_artificial/status/2137503856904773869"
+  duration_s: 120
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  tools: [capcut]
+  notes: "Made with CapCut AI. Ink-drawn figures dance through a subway station in black, white and a little red."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

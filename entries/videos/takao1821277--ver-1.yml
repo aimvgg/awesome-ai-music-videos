@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "『笑顔の音』Ver.1｜詳細指定型"
+artist:
+  name: "Luna"
+  x: "takao1821277"
+video:
+  url: "https://x.com/takao1821277/status/2137081143774310894"
+  duration_s: 45
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "約4万文字のプロンプトで楽曲構成、演奏、カメラワーク、5人の個性を指定。同じテーマで作った3本のうちの1本目。"
+kind: [music-video]
+tags: [vertical]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

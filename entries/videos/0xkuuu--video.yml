@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "夢の余白"
+artist:
+  name: "-Kuuu | Auremi Studio"
+  x: "0xkuuu"
+video:
+  url: "https://x.com/0xkuuu/status/2117617788068225341"
+  duration_s: 139
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [pixverse]
+  notes: "PixVerse Canvasで制作。グリッチとループで、解体と再構築を繰り返す夢を描く。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"
