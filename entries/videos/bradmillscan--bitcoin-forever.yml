@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bitcoin Forever
+artist:
+  name: Brad Mills 🔑⚡️
+  x: bradmillscan
+video:
+  url: https://x.com/bradmillscan/status/2105754481657073831
+  duration_s: 167
+  aspect: 16:9
+kind: [music-video]
+tags: [sloptoberfest]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon song video for Sloptober.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Bitcoin Forever
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Weezy F Baby (video for the lyric)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2098649855866327291
+  duration_s: 281
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Told the Slop Cannon to make a video for the lyric 'Weezy F Baby don't forget the baby'; it put a baby in every scene.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/boneGPT/status/2098829070469341614
+audio:
+  tracks:
+    - title: Weezy F Baby
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

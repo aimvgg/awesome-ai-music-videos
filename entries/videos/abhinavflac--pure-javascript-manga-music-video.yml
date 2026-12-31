@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pure JavaScript manga music video (restyles live)
+artist:
+  name: Synopsis
+  x: abhinavflac
+video:
+  url: https://x.com/abhinavflac/status/2104881648886251740
+  duration_s: 46
+  aspect: 16:9
+kind: [music-video]
+tags: [real-time, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [javascript, svg]
+  notes: Opus 5.5 Max built every frame in pure JavaScript; the manga is traced to vector SVG, text is live type, and tapping restyles it live.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: Suno
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

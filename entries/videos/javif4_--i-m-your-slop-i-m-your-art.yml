@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'M YOUR SLOP (I'M YOUR ART)
+artist:
+  name: javier fan
+  x: javif4_
+  youtube: javi_ex_machina
+video:
+  url: https://x.com/javif4_/status/2109314007899259255
+  also_at: [https://www.youtube.com/watch?v=40kUdtNVLyE]
+  duration_s: 247
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  tools: [midjourney]
+  notes: "Four days talking with Claude (reached through OpenRouter): Berlin rave meets opera. The post counted 282 clips and 99 chosen; his learn page later counts 263 shots and 61 in the final cut. He thinks Claude used Kling because Seedance refused human-like faces, but is not sure."
+  sources:
+    claude:
+      from: post
+    midjourney:
+      from: page
+      url: https://javiexmachina.com/process/
+    suno:
+      from: page
+      url: https://javiexmachina.com/process/
+audio:
+  tracks:
+    - title: I'M YOUR SLOP (I'M YOUR ART)
+      role: music
+      source: generated
+      generator: suno
+      url: https://open.spotify.com/track/5Y1ZfezET0rTjIEYwxt466
+prompt:
+  shared: partial
+process:
+  prompts:
+    - stage: song
+      tool: suno
+      text: |-
+        Style of music: Solo operatic soprano, bel canto aria like a grand opera mad scene, a cappella over slow lush strings and harp, grand opera house reverb, no drums, no beat; starts slow, solemn and tragic, then accelerates into frantic virtuosic coloratura with staccato runs and stratospheric high notes, strings growing tense and dissonant; ends on one long piercing high note that cracks
+        Exclude styles: drums, beat, electronic, pop, male vocals, choir, rap
+    - stage: song
+      tool: suno
+      text: |-
+        Style of music: Dark electro punk, electroclash, EBM, industrial techno, fast and relentless, 132 BPM 4/4, hard beat from the very first second; raw aggressive mix, distorted drums, overdriven analog kick, distorted acid bassline, harsh detuned synth stabs; cold seductive deadpan female spoken verses, rapid-fire and rhythmic, close dry vocals, faintly synthetic, gang-shouted echoes answering her lines; choruses half-sung, half-shouted, sneering punk attitude, punchy gang call-and-response chant; stacked chanted gang vocals in the drop; frequent hard stops and cuts to silence, glitch stutters, tape stops; dial-up modem screeches and data glitches as rhythmic sound design; dramatic violin stabs return in the bridge; dark minor key; key change up into a louder final chorus; music cuts for a whispered spoken outro, abrupt stop
+        Exclude styles: pop, trance, gospel, happy, bright major key, supersaw, rap, lo-fi, male lead vocal, mumbled vocals, big room EDM, dubstep, ballad, slow tempo, sung verses, orchestral, opera, musical theatre
+  guide: [https://javiexmachina.com/learn, https://javiexmachina.com/process/]
+  steps:
+    - part: idea
+      model: claude
+      did: "He and Claude talked the song through first: doomscroll, AGI, the undersea cables, a Fifth Element opera opening"
+      source: https://javiexmachina.com/process/
+    - part: song
+      tool: suno
+      did: Suno made the opera and the electro-punk song from two separate style prompts, joined by a dial-up modem
+      source: https://javiexmachina.com/process/
+    - part: edit
+      model: claude
+      did: Claude cut and mixed every take onto one web page; over 26 rounds he heard 123 versions and picked by click
+      source: https://javiexmachina.com/process/
+    - part: stills
+      tool: midjourney
+      did: "Midjourney made the stills: the cast of his earlier videos, the singer in a new slop green that Claude picked"
+      source: https://javiexmachina.com/process/
+    - part: graphics
+      did: Every graphic is drawn in code, on the beat
+      source: https://javiexmachina.com/process/
+    - part: motion
+      did: "AI video put the stills in motion: 263 shots generated, 61 kept, because choosing is the work"
+      source: https://javiexmachina.com/learn
+    - part: edit
+      did: His own audio cutter trimmed the song on the beat, through 68 rough cuts and 4 vertical cuts
+      source: https://javiexmachina.com/learn
+  answers:
+    - q: how much cost in api for generated the clip, 600usd ?
+      q_url: https://x.com/DVauchon/status/2109349589958414763
+      a: Like 100e in total. But I wasted half of the generations. Claude through openrouter or something like that
+      url: https://x.com/javif4_/status/2109350281586565511
+    - q: How does it manage to pass through real face validation for Seedance model generation? Is it midjourney that does the trick? I tried to use gpt image and it seems to generate real faces that cannot pass through the check.
+      q_url: https://x.com/dimichtw/status/2109356672523374985
+      a: Claude said it never passes. Uses kling instead. But not sure tbh
+      url: https://x.com/javif4_/status/2109358792856961216
+    - q: |-
+        What do you feel was your creative contribution to this? Did you create the melody? Words? Scenarios? Describe the visuals?
+
+        Do you feel like you truly made it?
+
+        What was the process like?
+      q_url: https://x.com/MisterMarket0/status/2109421327807660391
+      a: "Everything. Co-creation. I don't prompt I talk with the machine. Still understanding how to do it.. but claude made this: https://javiexmachina.com/learn"
+      url: https://x.com/javif4_/status/2109424203719922043
+    - q: how much do you spend for one gem like this one?
+      q_url: https://x.com/KonradMustDie/status/2109640875693441228
+      a: i could not get right the generations from the 5th element...i have to make a song with the excuse of reusing them. not to waste all the pictures and videos.   (100e or so, not sure)
+      url: https://x.com/javif4_/status/2109643216865956254
+  time_spent: 4 days
+  cost: About 100 EUR, with about half the generations wasted (artist's estimate)
+unknown: [made_with.generators]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

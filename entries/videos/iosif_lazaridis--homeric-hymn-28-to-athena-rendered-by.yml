@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Homeric Hymn 28 to Athena, rendered by Claude
+artist:
+  name: Iosif Lazaridis
+  x: iosif_lazaridis
+video:
+  url: https://x.com/iosif_lazaridis/status/2103628168313950472
+  duration_s: 190
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  notes: Claude composed a rendition on a 7-string phorminx with male voice and reconstructed Greek pronunciation in under 2 hours; shows Greek text, translation and notation.
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - title: Homeric Hymn 28 to Athena
+      artist: Claude
+      role: music
+      source: generated
+    - title: Homeric Hymn 28 to Athena
+      artist: Claude
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: The melody is decent. The pitch accent (acute and circumflex) is incorporated into the melody. Moving Greek text plus translation. Greek musical notation as a bonus. I doubt more than 100 people could do all this in the world today, let alone in an hour.
+      url: https://x.com/iosif_lazaridis/status/2103628171480613336
+inferred: [audio.tracks, entry]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Meta mascot nu metal phase
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2109764007951503520
+  duration_s: 201
+  aspect: other
+kind: [music-video]
+tags: [mascot, parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [muse-wonder]
+  generators: [slop-cannon]
+  notes: Made with Slop Cannon and Muse Wonder as producer; nu metal take on Meta's mascot.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/cube__lol/status/2109764009847115837
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

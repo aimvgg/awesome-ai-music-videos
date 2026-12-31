@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Reply video: song and video made with Claude"
+artist:
+  name: Sayash Kapoor
+  x: sayashk
+video:
+  url: https://x.com/sayashk/status/2105704922499150308
+  duration_s: 207
+  aspect: 16:9
+kind: [music-video]
+tags: [long-agent-run, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Song via Suno; agent generated and refined the video over ~10 hours of wall clock, under 1 hour of the artist's time, ~10% weekly Claude Max usage.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled reply song
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Unclenching essay as a music video
+artist:
+  name: Jonny Miller
+  x: jonnym1ller
+video:
+  url: https://x.com/jonnym1ller/status/2103563971353772497
+  duration_s: 170
+  aspect: 4:5
+kind: [music-video]
+tags: [ai-themed, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  generators: [fal]
+  notes: Opus 5.5 given the essay, a vibe, Suno and fal.ai access and set to xhigh; about $50 of fal, 3 Suno downloads and 9M Claude tokens; much of it code.
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/jonnym1ller/status/2104340387695608243
+    suno:
+      from: reply
+      url: https://x.com/jonnym1ller/status/2103568128009769152
+audio:
+  tracks:
+    - title: Next Token feat. Anna Thropic
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: idea
+      did: The essay as source material, a vibe and a few creative constraints
+      source: https://x.com/jonnym1ller/status/2104340387695608243
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus 5.5 at x-high effort with access to Fal and the artist's Suno account, told to go forth
+      source: https://x.com/jonnym1ller/status/2103688455897366688
+    - part: song
+      tool: suno
+      did: 3 Suno downloads; about $50 of Fal and 9 million Claude tokens in all
+      source: https://x.com/jonnym1ller/status/2103625242908463573
+  answers:
+    - a: yeah it used $50 through Fal (partly cause I asked it to redo some stuff), 3 Suno downloads and ~9 million claude tokens
+      url: https://x.com/jonnym1ller/status/2103625242908463573
+    - a: basically, give it some source material, a vibe, access to https://Fal.ai + suno, a few creative constraints, set to X-high and let it rip
+      url: https://x.com/jonnym1ller/status/2103688455897366688
+    - a: It’s kinda wild. I gave opus 5.5 access to my Suno account and https://fal.ai pointed it to my essay and basically said, "Go forth."
+      url: https://x.com/jonnym1ller/status/2104340387695608243
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

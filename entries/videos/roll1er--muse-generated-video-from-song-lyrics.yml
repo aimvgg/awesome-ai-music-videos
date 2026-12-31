@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Muse generated video from song lyrics
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2109755266770387238
+  duration_s: 280
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [muse-wonder]
+  generators: [slop-cannon]
+  notes: Muse Wonder built every scene from the song's lyrics via Slop Cannon; the artist supplied only an image and the song.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/Roll1er/status/2109755271950278943
+audio:
+  tracks:
+    - title: Untitled
+      artist: Roll1er
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

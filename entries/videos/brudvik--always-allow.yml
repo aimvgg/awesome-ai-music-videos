@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Always Allow
+artist:
+  name: Morten Brudvik
+  x: brudvik
+  github: mortenbrudvik
+  youtube: chasm
+video:
+  url: https://x.com/brudvik/status/2109685404383228023
+  also_at: [https://www.youtube.com/watch?v=zlL5Rwyquyg]
+  duration_s: 278
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, beat-sync, original-song]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude, seedance-2-5, midjourney-v8-2, sync-2-pro]
+  frameworks: [remotion, python]
+  repos: [mortenbrudvik/always-allow]
+  generators: [midjourney, fal]
+  tools: [librosa, whisper, depth-anything-v2, openrouter, wav2vec2]
+  notes: "Claude Code ran the production over six sessions: Midjourney v8.2 stills driven through Claude in Chrome, Seedance 2.5 motion and lip sync through OpenRouter, sync-2-pro lip repairs through fal, and every graphic drawn in Remotion on a librosa beat grid. Claude wrote the lyrics; Suno sang and produced the track."
+  sources:
+    claude-code:
+      from: post
+    claude:
+      from: post
+    seedance-2-5:
+      from: post
+    sync-2-pro:
+      from: reply
+      url: https://x.com/brudvik/status/2110037530771140688
+    midjourney:
+      from: post
+    openrouter:
+      from: reply
+      url: https://x.com/brudvik/status/2110037530771140688
+    suno:
+      from: reply
+      url: https://x.com/brudvik/status/2109711595777527869
+audio:
+  tracks:
+    - title: Always Allow
+      role: music
+      source: generated
+      generator: suno
+    - title: Always Allow
+      role: vocals
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  artifacts:
+    - kind: thread
+      url: https://x.com/brudvik/status/2109710632173850913
+  guide: [https://github.com/mortenbrudvik/always-allow]
+  steps:
+    - part: lyrics
+      model: claude
+      did: Claude wrote the lyrics.
+      source: https://x.com/brudvik/status/2109711595777527869
+    - part: song
+      tool: suno
+      did: Suno sang and produced the track from Claude's lyrics and style prompt. No human vocalist.
+      source: https://x.com/brudvik/status/2110037558139011457
+    - part: beat-map
+      tool: claude-code
+      did: Claude Code ran a beat tracker on the MP3 and fitted the bar grid to the kick and bass. No BPM was given.
+      source: https://x.com/brudvik/status/2109934023862603975
+    - part: stills
+      tool: midjourney
+      did: "Midjourney made the stills: the characters and the worlds."
+      source: https://x.com/brudvik/status/2109711503620554758
+    - part: motion
+      model: seedance-2-5
+      did: Seedance 2.5 animated the stills into short takes, cut to the bar.
+      source: https://x.com/brudvik/status/2109711525480919387
+    - part: lip-sync
+      model: sync-2-pro
+      did: Seedance lip-synced each shot to its slice of the vocal, and sync-2-pro fixed the lips where they drifted.
+      source: https://x.com/brudvik/status/2110037558139011457
+    - part: graphics
+      tool: claude-code
+      did: Claude Code drew every UI piece in code, on the beat. No templates.
+      source: https://x.com/brudvik/status/2109711568028283213
+    - part: edit
+      tool: claude-code
+      did: Claude Code trimmed the short takes to the bar; the code-drawn graphics carry the exact timing.
+      source: https://x.com/brudvik/status/2109899877245411377
+  answers:
+    - q: Drawing every graphic in code on the beat is the part that got me. After 19 years in video production, beat sync was always where the edit hours went. How did Claude Code find the downbeats, did it read the Suno track itself or did you hand it the BPM?
+      q_url: https://x.com/creativerex84/status/2109927505880924239
+      a: It read the track itself, no BPM given. It ran a beat tracker on the MP3, then fitted the grid to the beats with kick and bass under them, since Suno's tempo drifts a little (133.97–134.43 BPM). Bar 1 is where the kick drops, and every 4th beat after that is a downbeat.
+      url: https://x.com/brudvik/status/2109934023862603975
+    - q: How much did the seedance generations cost in total ?
+      q_url: https://x.com/tasty3141/status/2110028518906012099
+      a: "About $62 for Seedance: 59 generations, 267 seconds of 720p through OpenRouter, and 31 clips made the final cut. Lip-sync repairs with sync-2-pro added about $12. Every call is in the ledger: https://github.com/mortenbrudvik/always-allow"
+      url: https://x.com/brudvik/status/2110037530771140688
+    - q: Drew the UI in code on the beat and made it the "Always allow" dialog that mirrors the song - tight loop. Was the singing voice an AI agent too, or did a human vocalist carry the line?
+      q_url: https://x.com/The_Hacktivator/status/2109989622071607538
+      a: No human vocalist. Suno sang it from Claude's lyrics and style prompt. Seedance lip-synced each shot to the exact slice of the vocal, and sync-2-pro fixed the lips where it drifted.
+      url: https://x.com/brudvik/status/2110037558139011457
+  time_spent: 6 Claude Code sessions, 28 to 30 Sep 2026
+  cost: $76.60 API spend (fal and OpenRouter) plus a Midjourney subscription
+source_repo: https://github.com/mortenbrudvik/always-allow
+evidence: source-repo
+i_am_the_artist: false
+status: listed

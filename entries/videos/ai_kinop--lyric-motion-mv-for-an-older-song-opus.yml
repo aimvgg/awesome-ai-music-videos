@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lyric motion MV for an older song (Opus 5.5)
+artist:
+  name: kinopiko
+  x: ai_kinop
+video:
+  url: https://x.com/ai_kinop/status/2105192517939372219
+  duration_s: 153
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [kinetic-typography, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  tools: [capcut]
+  notes: Opus 5.5 given the song and 13 illustrations, found old notes and a Premiere file, made a lyric motion MV without manual fixes, then a CapCut project file.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: recorded
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        Opusくん、CapCutのプロジェクトファイル作ってくれた！！
+        動画はレイヤーされてない状態で出してくれたけど、どうやらお願いしたらレイヤー出力することも可能らしい！
+      url: https://x.com/ai_kinop/status/2105235596109316144
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

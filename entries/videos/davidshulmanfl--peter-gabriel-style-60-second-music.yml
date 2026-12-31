@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Peter Gabriel style 60 second music video (Opus 5.5)
+artist:
+  name: David Shulman
+  x: DavidShulmanFL
+video:
+  url: https://x.com/DavidShulmanFL/status/2103336310089842921
+  duration_s: 60
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, retro, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Single Opus 5.5 prompt asked for a 60 second video in the style of Sledgehammer and Big Time with modern references, plus an original song; the artist is not a programmer.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Opus 5.5
+      role: music
+      source: generated
+prompt:
+  shared: full
+  text: |
+    Create a 60 second music video in the style of Peter Gabriel's Sledgehammer and Big Time. But use modern references and figures. Also create the song, something sounds like it would fit on Peter Gabriel's So album.
+process:
+  prompt_post: https://x.com/DavidShulmanFL/status/2103336310089842921
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

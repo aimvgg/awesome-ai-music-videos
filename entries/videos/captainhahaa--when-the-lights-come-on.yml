@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: When the lights come on
+artist:
+  name: Captain HaHaa
+  x: CaptainHaHaa
+video:
+  url: https://x.com/CaptainHaHaa/status/2084310411063816453
+  duration_s: 193
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [invideo]
+  notes: Made with MiniMax H3 (available on invideo); the artist praises its lip sync. Lyric version on YouTube.
+audio:
+  tracks:
+    - title: When the lights come on
+      role: vocals
+      source: generated
+      url: https://www.youtube.com/watch?v=oIm4KqJqefQ
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

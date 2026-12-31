@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Treat You Better (OiiOii AI music video)
+artist:
+  name: Soulful Ai
+  x: soulful__ai
+video:
+  url: https://x.com/soulful__ai/status/2083538940212961473
+  duration_s: 188
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [oiioii]
+  notes: Existing song from YouTube; OiiOii Music Video feature turned a written script and character references into shot-by-shot scenes.
+audio:
+  tracks:
+    - title: Treat You Better
+      role: music
+      source: existing
+prompt:
+  shared: partial
+process:
+  answers:
+    - a: |-
+        Making a full AI music video is easier than you'd expect:
+
+        • Choose the Music Video feature on @OiiOii_AI
+        • Upload your track.
+        • Paste your storyboard or script.
+        • Add character references.
+        • Generate.
+
+        The AI agent then handles the heavy lifting, helping you iterate on the story, refine each scene through chat, and automatically turning your script into shot by shot sequences before rendering the final music video.
+      url: https://x.com/soulful__ai/status/2083539831284539698
+    - a: |-
+        Treat You Better – Music Video Script
+
+        0:10 – 0:47 | Verse 1 & Pre-Chorus
+        A quiet city morning. He notices his ex across the street walking beside her new boyfriend. They're close physically but emotionally distant. He follows from afar without being noticed. Every glance at her triggers warm flashbacks in the exact same locations, laughing over coffee, sharing headphones while walking, dancing in the rain, holding hands at crosswalks. The memories are full of life, while the present is cold and muted. As the lyrics build, he watches her smile fade whenever her boyfriend ignores her or walks ahead without noticing her.
+        0:51 – 1:17 | Chorus & Verse 2
+
+        "I know I can treat you better..."
+        The pace picks up. The present and past begin intercutting rapidly. Her boyfriend is distracted, checking his phone while she sits silently at a café. Flashback: the same café filled with laughter, playful teasing, stolen kisses, genuine smiles. Present: she waits alone outside in light rain. Flashback: he runs toward her with an umbrella, wrapping his jacket around her. Every memory directly contrasts how she is treated now, proving the lyrics without dialogue.
+        1:21 – 1:39 | Chorus
+        They unknowingly keep crossing paths through the city, train station, bookstore, park, crosswalk. Every near encounter sparks another vivid memory. He almost reaches out but never does. She notices him for brief moments, and it's clear the memories affect her too. The cuts become faster, blending past and present so they almost feel like they're walking together again.
+
+        1:43 – 2:05 | Bridge
+        The music slows. She sits alone on a park bench after a quiet disagreement with her boyfriend, who walks away. He watches from a distance but doesn't interrupt. Instead, memories wash over him, slow dancing in the kitchen, watching sunsets together, comforting her after a long day, the small moments that made their love feel safe. As "Give me a sign..." plays, they lock eyes across the park. Time seems to stop, but neither moves.
+        2:12 – 2:40 | Final Chorus & Outro
+
+        The final chorus explodes into one last emotional montage. Their happiest memories return, running through city streets at golden hour, spinning in the rain, rooftop sunsets, long hugs, carefree laughter. Between every flashback is the present, where they're now just two people passing each other. At the final crosswalk, they end up side by side for a brief moment. In a final flashback, they're crossing together hand in hand. Reality returns. The light changes. She walks away with her boyfriend. He watches for a second, smiles softly, then turns and walks in the opposite direction. The camera slowly pulls back as both disappear into the crowd, leaving only the empty street.
+      url: https://x.com/soulful__ai/status/2083539887639167066
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

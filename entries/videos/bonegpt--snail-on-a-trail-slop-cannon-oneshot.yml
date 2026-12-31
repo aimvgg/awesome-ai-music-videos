@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Snail on a Trail (Slop Cannon oneshot)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2096494762865938793
+  duration_s: 131
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon oneshot by its founder.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Snail on a Trail
+      role: music
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

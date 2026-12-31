@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Dead Man's Party (Oingo Boingo cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2106526645519610044
+  duration_s: 382
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, sloptoberfest, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon edition for Sloptoberfest.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Dead Man's Party
+      artist: Oingo Boingo (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

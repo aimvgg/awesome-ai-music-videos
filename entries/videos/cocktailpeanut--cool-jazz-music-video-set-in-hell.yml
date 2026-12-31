@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cool jazz music video set in hell (MiniMax H3)
+artist:
+  name: cocktail peanut
+  x: cocktailpeanut
+video:
+  url: https://x.com/cocktailpeanut/status/2092650078854852881
+  duration_s: 55
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  tools: [maestro]
+  notes: One-shot long take video made locally with MiniMax H3 at 720p in the Maestro app, using Chet Baker's recording as reference audio.
+audio:
+  tracks:
+    - title: I Fall in Love Too Easily
+      artist: Chet Baker
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    A one-shot long take video of a bloody man walking toward the camera and walking past hell, singing like everything is normal. the contrast of the singing from all the chaotic things happening in the background. The entire video is the man walking towards the camera as the camera  moves through hell, and the camera should keep shooting the same person throughout the entire video.
+unknown: [made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

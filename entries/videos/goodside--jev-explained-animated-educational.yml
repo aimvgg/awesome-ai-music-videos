@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Jev explained: animated educational music video (Opus 5.5)"
+artist:
+  name: Riley Goodside
+  x: goodside
+video:
+  url: https://x.com/goodside/status/2102852546620744010
+  duration_s: 140
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, original-song, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Claude Opus 5.5 (high) made an animated educational music video with an original song explaining the AI model Jev; the poster did not specify tools.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Opus 5.5
+      role: music
+      source: generated
+prompt:
+  shared: full
+  text: |
+    Make an animated educational music video for an original song you create explaining the AI model Jev
+process:
+  answers:
+    - a: I didn’t give it any guidance on what to use; it may well be using manim, not sure
+      url: https://x.com/goodside/status/2103487725630525584
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

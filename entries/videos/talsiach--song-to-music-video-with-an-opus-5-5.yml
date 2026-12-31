@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Song to music video with an Opus 5.5 skill (22+ styles)
+artist:
+  name: Tal Siach
+  x: Talsiach
+video:
+  url: https://x.com/Talsiach/status/2105631873783210125
+  duration_s: 250
+  aspect: 16:9
+kind: [music-video]
+tags: [multi-agent, long-agent-run]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "A skill turns Opus 5.5 into a video studio: director, critic, animators and editor agents; tested 3 styles, picked one and built the film. No video model. Song by Suno."
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/Talsiach/status/2105658998426886258
+audio:
+  tracks:
+    - title: Untitled
+      artist: Tal Siach
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: lyrics
+      did: Written with ChatGPT and Claude, tweaked until it landed
+      source: https://x.com/talsiach/status/2105658998426886258
+    - part: song
+      tool: suno
+      did: Made in Suno
+      source: https://x.com/talsiach/status/2105658998426886258
+    - part: agent-run
+      model: claude-opus-5-5
+      did: An Opus 5.5 skill with 22 styles and a director, critic, animators and an editor
+      source: https://x.com/talsiach/status/2105658998426886258
+    - part: edit
+      model: claude-opus-5-5
+      did: It tested 3 styles, picked the best and built the film; the artist gave one or two notes
+      source: https://x.com/talsiach/status/2105658998426886258
+  answers:
+    - a: |-
+        Thanks Matan 🙏
+
+        The song was the real work. I wrote it with ChatGPT and Claude, tweaked it until it landed, and made it in Suno.
+
+        The video was the magic part. I built a skill for Opus 5.5 with 22 styles and a team of agents: a director, a critic, animators, an editor.
+
+        It tested 3 styles, picked the best, and built the whole film while I was away from the computer.
+
+        After that I gave a 1-2 small notes. Mostly about my own face 😅
+      url: https://x.com/Talsiach/status/2105658998426886258
+evidence: artist-post
+i_am_the_artist: false
+status: listed

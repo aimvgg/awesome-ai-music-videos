@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Trump in this with the Terror (Slop Cannon)
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2098244997673853105
+  duration_s: 233
+  aspect: 16:9
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video parodying an existing song with a Trump theme.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+people: [Donald Trump]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

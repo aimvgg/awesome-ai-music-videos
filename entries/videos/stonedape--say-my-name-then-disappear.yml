@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Say My Name Then Disappear
+artist:
+  name: Stoned🍄Ape
+  x: StonedApe
+video:
+  url: https://x.com/StonedApe/status/2108377038893760834
+  duration_s: 213
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Made in Slop Cannon; poster links the Slop Cannon prompting wiki and says the song is coming to streaming services.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Say My Name Then Disappear
+      artist: Stoned Ape
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  guide: [https://slop.cc/wiki/ai-video-prompting]
+  answers:
+    - q: needs to be on spotify yesterday
+      q_url: https://x.com/shpeegleboop/status/2108441853146411062
+      a: Should be on all services on the 23rd 🔥
+      url: https://x.com/StonedApe/status/2108580585233092842
+inferred: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

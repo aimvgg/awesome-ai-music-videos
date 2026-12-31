@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank - My Own Prison (Creed cover) [Slop Cannon edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2095600728093970661
+  duration_s: 299
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon, grok-app]
+  tools: [photoshop]
+  notes: Slop Cannon edition; Hank Hill voice cover; propane cylinder cast by hand for consistency; late shots use stills made with Grok and Photoshop.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: My Own Prison
+      artist: Creed (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Everything after like 2:40 is amazing and that was using some still images I made with grok + photoshop (wizard robe hank)
+      url: https://x.com/AirBuddDwyer/status/2095605406076706830
+evidence: artist-post
+i_am_the_artist: false
+status: listed

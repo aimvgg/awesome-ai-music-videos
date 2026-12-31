@@ -1,0 +1,521 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Commanding Heights music video
+artist:
+  name: zeal
+  x: zealcaiden
+video:
+  url: https://x.com/zealcaiden/status/2117359490257629331
+  duration_s: 144
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, anime-style, lip-sync, long-agent-run, multi-agent]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, seedance-2-5, nano-banana-pro, midjourney-image]
+  frameworks: [canvas, threejs, javascript, python]
+  generators: [midjourney]
+  tools:
+    - arcmira
+    - openrouter
+    - depth-anything-v2
+    - librosa
+    - whisper
+    - ffmpeg
+    - yt-dlp
+  notes: A 2:24 hyperpop music video that teaches The Commanding Heights, the essay by Will Manidis and Joe Roberts, as a board game where you buy the railroads first. The bridge sings the essay's definition word for word. Zeal made it with Claude over four days in 82 messages and player notes, and five Claude agents with their helpers ran 86.7 agent-hours. Claude drafted the lyric and Zeal made the take in Suno, which the film plays unedited. Gemini 3 Pro Image made six looks on the same three moments, the singers' lip-sync rigs and the collage pieces; Midjourney niji 7 made the anime worlds; Seedance 2.5 on OpenRouter lip-synced every singer take to the song's lead vocal stem. An anime Zeal lip-syncs the male vocal, which uses Zeal's voice clone, and Claudia sings the female lead. Claudia is an open character by anabology (claudia.gallery). A Three.js board, rendered frame by frame in headless Chrome, climbs a lilac mountain to a padlocked summit gate, and a second build in cut-out paper collage leads three stretches on the same clock. Every lyric, cut and graphic is a cue on a sung word or a beat. Six spoken clips, each found with an Arcmira search shown on screen, play as background screens. In the bridge, Will Manidis's photo, cut out of TBPN's card, flaps its head on the vocal over Subway Surfers. Eighteen blind audits by fresh Claude reviewers scored every moment between Zeal's rounds.
+  agent_run:
+    model: claude-opus-5-5
+    human_messages: 82
+    turns: 15380
+    tokens:
+      input: 34815
+      output: 18072353
+      cache_read: 3727139461
+      cache_write: 54275668
+    file: guide/08-chat.md
+  sources:
+    claude-opus-5-5:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    seedance-2-5:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    nano-banana-pro:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/guide/06-models.md
+    midjourney-image:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    midjourney:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    suno:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    arcmira:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    openrouter:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    depth-anything-v2:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    librosa:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    whisper:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/guide/02-libraries.md
+    ffmpeg:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    yt-dlp:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+    threejs:
+      from: page
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/README.md
+audio:
+  tracks:
+    - title: The Commanding Heights
+      artist: zeal
+      role: music
+      source: generated
+      generator: suno
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: full-song
+          tool: suno
+      prompt: Bubblegum hyperpop, 135 BPM, F minor. Glossy plastic synths, squeaky FX, metallic percussion, bouncy sidechained bass, candy-coloured chords. Hyper-cute pitched vocals, double-tracked, playful and sassy verses, a sugary shout-along chorus. A two-note cash-register ka-ching as the signature hook. Glitch stutters and tape stops between sections, a half-time dreamy bridge, a key change up at the end. No spoken word. Every word intelligible.
+      lyrics: |-
+        [Intro - hyperpop hook, pitched-up vocal, stutter edits, the two-note cash-register ka-ching as the synth lead]
+        Ka-ka-ka-ching! Who gets the money?
+        Ka-ka-ka-ching! It isn't you, honey
+        Roll the dice, buy the railroads first
+        Ka-ka-ka-ching!
+
+        [Verse 1 - fast, playful, rapped and sung, bouncy kick]
+        Gutenberg printed the Bible, then he printed his debt
+        Rail kings never built an engine, richest ones yet
+        Rockefeller never drilled it, he just owned the pipes
+        Smartest thing on Earth is cheaper than your bus rides
+        Billion-dollar model, copied in a week
+        Everybody gets a genius, somebody gets the keys
+
+        [Pre-Chorus - build, chopped vocals, the beat cuts out on the last word]
+        Roll the dice, pass go
+        Every toll is on the road
+        Buy the rails before they know
+        Go!
+
+        [Chorus - euphoric, huge synths, big sung hook]
+        Commanding Heights (heights!), take me to the Heights
+        Own the rails or pay the ones who do
+        Everybody's genius, but the toll goes through
+        Commanding Heights (heights!), I hold the Heights
+
+        [Post-Chorus - vocal-chop drop, glitchy]
+        You'll own nothing? (And be happy!)
+        They own the rails. Ka-ching!
+
+        [Verse 2 - faster, darker, rapped]
+        Cap-ex, index, benchmark, it was always one line
+        Pension in the data center, Grandma's doing fine
+        China gives the weights away, Washington locks the door
+        Neo-Dollar on a phone is buying less in Lahore
+        Ravi trained the agent and the agent took his chair
+        Keycard doesn't open, and the market doesn't care
+
+        [Chorus - euphoric, huge synths, big sung hook]
+        Commanding Heights (heights!), take me to the Heights
+        Own the rails or pay the ones who do
+        Everybody's genius, but the toll goes through
+        Commanding Heights (heights!), I hold the Heights
+
+        [Post-Chorus - vocal-chop drop, glitchy]
+        You'll own nothing? (And be happy!)
+        They own the wire. Ka-ching!
+
+        [Bridge - half-time, dreamy, airy vocals, every word slow and clear]
+        The Commanding Heights are scarce, controllable
+        Positions of economic power
+        Whose holders durably capture the gains
+        Of increasingly capable and diffused intelligence
+
+        [Breakdown - no drums, tender, close]
+        Out from the garden, never to return
+        We are going toward the city
+
+        [Final Chorus - key change up, hardest drop, euphoric]
+        Commanding Heights (heights!), nobody's priced the Heights
+        Sell the old ones, claim the new
+        Every road into the city runs through you
+        Commanding Heights (heights!), we hold the Heights
+
+        [Post-Chorus - glitchy, warm]
+        We'll own the Heights? (And be happy!)
+        Ka-ching!
+
+        [Outro - the two-note ka-ching, glitch fade]
+        Ka-ching.
+
+        [End]
+  post: "The film plays the Suno take unedited. Its stems were used only for analysis: the lead vocal for the forced aligner and the Seedance slices, the drums for the beat map."
+clips:
+  - from: https://www.youtube.com/watch?v=M_TiZJapSLw&t=3089s
+    at_s: 3089.58
+    len_s: 3.76
+    used: audio+video
+    speaker: David Senra
+    what: David Senra on Founders Podcast, "How Rockefeller Worked", from the passage where he says "Standard did not create a single one of those innovations." It plays 1.8 s before the BUS picture replaces it.
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: Rockefeller pipelines
+  - from: https://www.youtube.com/watch?v=sPol_fvbLH0&t=2465s
+    at_s: 2465.42
+    len_s: 3.38
+    used: audio+video
+    speaker: John Coogan
+    what: John Coogan on TBPN of Aug 29 2025, from the passage where he says "It's like a pretty good business, basically a toll booth."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: toll booth
+      note: The transcript index labels the line Jordi Hays; the picture shows John Coogan talking in his box.
+  - from: https://www.youtube.com/watch?v=cuoqk0JQ3oE&t=438s
+    at_s: 438.24
+    len_s: 5.04
+    used: audio+video
+    speaker: Farzad
+    what: Farzad on his own channel, from the passage where he says "Whoever has the most compute at the lowest cost with the best energy economics wins."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: most compute
+      note: Farzad and Peter Thiel replaced a Daniel Yergin line after Zeal heard five candidates.
+  - from: https://www.youtube.com/watch?v=Y82q5Lw7_8E&t=30s
+    at_s: 30.18
+    len_s: 2.87
+    used: audio+video
+    speaker: Jeremy Giffon
+    what: Jeremy Giffon in the cold open of Invest Like The Best, "The Billion Dollar PDF" (since retitled), saying "Capital just follows the billion-dollar PDF around the field."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: billion dollar pdf
+      note: Found from Zeal's own ask for the quote. Its words were checked with faster-whisper before it went in.
+  - from: https://www.youtube.com/watch?v=SYRunzR9fbk&t=1282s
+    at_s: 1282.66
+    len_s: 2.22
+    used: audio+video
+    speaker: Peter Thiel
+    what: Peter Thiel on All-In Podcast, from the passage where he asks "Is it a really durable monopoly?"
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: durable monopoly
+  - from: https://www.youtube.com/watch?v=6Zy5VLcEbZc&t=1170s
+    at_s: 1169.77
+    len_s: 1.95
+    used: audio+video
+    speaker: A MrBeast contestant
+    what: A contestant in the MrBeast video "I Stranded 100 People In The Wilderness For $250,000", shouting "Ka-ching, ka-ching! HA!" on the register in the drop.
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: ka-ching
+process:
+  prompts:
+    - stage: idea, the brief (recalled after the build, not written at the time)
+      tool: Claude (Opus 5.5)
+      text: "Make a music video for \"The Commanding Heights\", a hyperpop song made in Suno from Will Manidis and Joe Roberts's essay of the same name. The soundtrack is the exact take, unedited; stems are for analysis only. The lyrics are on screen the whole time, exactly as sung, stutters included. The video teaches the essay: descriptive, instructional, hyper-detailed diagrams and motion, bright hyperpop bubblegum, drawing on the Claudia films and on explainer videos. A lip-syncing character fronts each part by voice: the female voice gets Claudia, the male voice a male counterpart. Will Manidis shines once: his exact TBPN \"ONE FOR THE BOOKS\" card, his head flapping South Park style, on the sung definition (the bridge), over Subway Surfers with small anime girls dancing along the bottom. Elsewhere he is a cameo at most, from real photos. Arcmira search boxes appear discreetly before any clip Arcmira found, in this video's style, as in the Dylan Patel hype video. Up to $100 of outside spend. Midjourney and Suno are on Zeal's own plans."
+    - stage: song, the Suno style field
+      tool: Suno
+      text: Bubblegum hyperpop, 135 BPM, F minor. Glossy plastic synths, squeaky FX, metallic percussion, bouncy sidechained bass, candy-coloured chords. Hyper-cute pitched vocals, double-tracked, playful and sassy verses, a sugary shout-along chorus. A two-note cash-register ka-ching as the signature hook. Glitch stutters and tape stops between sections, a half-time dreamy bridge, a key change up at the end. No spoken word. Every word intelligible.
+    - stage: song, the Suno exclude field
+      tool: Suno
+      text: deadpan, spoken word, monotone, narration, acoustic, folk, country, rock, heavy metal, reggae, jazz, lo-fi, vinyl crackle, sad ballad, children's choir, mumbled vocals, slurred vocals
+    - stage: stills, a Midjourney planner prompt (the roll moment)
+      tool: Midjourney niji 7
+      text: Straight top-down view of a square board game lying flat on a pastel pink table, a ring of plain cream squares around the board's edge with one larger square at each corner, small painted buildings on a few edge squares, a pastel pink stepped mountain rising from the centre of the board, plain table on all four sides
+    - stage: stills, the suffix on every Midjourney planner prompt
+      tool: Midjourney niji 7
+      text: digital illustration in a vibrant anime style with bold outlines, hard cel shading, magical sparkle effects, pastel pink and sky-blue palette with fluffy pink clouds --ar 16:9 --sref RAILKINGS_SREF_URL --niji 7 --no text letters numbers logos crowd
+    - stage: stills, the style token on every Gemini plate
+      tool: Gemini 3 Pro Image
+      text: Bright anime key visual, crisp cel shading, sparkling highlights and lens glints, kawaii hyperpop palette of bubblegum pink, sky blue and lemon, richly detailed background art, studio-quality anime film still.
+    - stage: lip-sync, the template every Seedance take fills
+      tool: Seedance 2.5 on OpenRouter
+      text: "@Image1 sings @Audio1. She lip-syncs to @Audio1 exactly, every word in time: \"[the lyric]\". Keep @Image1's anime look exactly: [the character's canon text], and the perfectly flat pure green background, which stays flat green for the whole clip with no shadows on it. [The framing, with a camera that is locked off]. [The performance]. Anime animation, smooth and on model."
+    - stage: lip-sync, one take (the opening, 0.00 s for 7 s of the lead stem)
+      tool: Seedance 2.5 on OpenRouter
+      text: "@Image1 sings @Audio1. She lip-syncs to @Audio1 exactly, every word in time: \"Ka-ka-ka-ching! Who gets the money? Ka-ka-ka-ka-ka-ka-ching! It isn't you, honey\". Keep @Image1's anime look exactly: the same face, black blunt bob with the one clay-orange streak, star hair clip, headset microphone, glossy pink vinyl jacket, crisp cel shading and thin ink lines, and the perfectly flat pure green background, which stays flat green for the whole clip with no shadows on it. Framed waist-up in a tall portrait frame exactly as in @Image1, with the same wide band of empty green above her head, about a quarter of the frame tall. The camera is locked off: it never moves, pushes in or tilts, so the top of her hair and her raised hands always stay well inside the frame with green above them. She performs like a sly pop idol: a knowing smile, her head bobbing on the beat, one shoulder shimmy on each ka-ching, a little wink and a pout on honey. Anime animation, smooth and on model."
+    - stage: code, Zeal's messages to Claude (a few of them)
+      tool: Claude (Opus 5.5)
+      text: |-
+        i rly like the consistency of c
+        their frames should be secondary and their quotes just static above their frames
+        far too much text on screen
+        the gameboard transitions in the front are totally lacking and basically incoherent
+        the go scene has great potential though! that kind of advancement has great potential!
+        the first 2 kachings in the song shouldn't open the box at all nor should it glow, the focus should be on the register action. then the next one opens it and lid slides
+        can we find the arcmira quote "billion dollar pdf"
+        idk u can try whatever u want just have different things easily swappable when i review later tonight
+        alright this looks pretty good to me. are we clear to show me a web ready final version?
+  traces:
+    - kind: chat-summary
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/guide/08-chat.md
+    - kind: blind-audits
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/guide/audits.md
+    - kind: artist-messages
+      url: https://github.com/zealous1/commanding-heights-music-video/blob/master/prompts/4-code.md
+  artifacts:
+    - kind: skills-repo
+      url: https://github.com/aimvgg/claude-video-editing-skills
+    - kind: storyboard
+      url: https://zeal.is/directing/commanding-heights-music-video
+  guide:
+    - https://github.com/zealous1/commanding-heights-music-video/blob/master/RECIPE.md
+    - https://github.com/zealous1/commanding-heights-music-video/tree/master/guide
+  steps:
+    - part: lyrics
+      tool: claude-code
+      did: Drafted the lyric in a frame whose bridge sings the essay's definition word for word, on the shape of Claudia's Airplane Mode.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/RECIPE.md
+    - part: song
+      tool: suno
+      did: Zeal made the take in Suno from the style, exclude and lyrics fields as entered; the film plays it unedited.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/prompts/1-song.md
+    - part: beat-map
+      tool: claude-code
+      did: Aligned every sung word and letter to the lead stem with the torchaudio MMS forced aligner, stutter counts scored.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/align.py
+    - part: beat-map
+      tool: librosa
+      did: Mapped 328 beats section by section from the drum and mix onsets, the tempo drifting from 134.4 to 138.3 BPM.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/beats.py
+    - part: idea
+      tool: claude-code
+      did: Three blind storyboard directors, then one master board of 36 scenes with every graphic on a sung word.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/build_master.py
+    - part: stills
+      model: nano-banana-pro
+      did: Gemini 3 Pro Image made six looks on the same three moments, 18 frames for $2.52; Zeal picked the anime key visual.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/RECIPE.md
+    - part: stills
+      model: nano-banana-pro
+      did: Gemini 3 Pro Image made the singers' rigs, the collage pieces and a few plates from a script, at $0.14 a 2K image.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/gen.py
+    - part: stills
+      tool: midjourney
+      model: midjourney-image
+      did: Midjourney niji 7 made the worlds from planner prompts with eight rules and one style reference frame.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/prompts/2-stills.md
+    - part: stills
+      tool: depth-anything-v2
+      did: Made a depth map per plate, sliced into seven bands so the camera moves through each world in 2.5D.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/depth.py
+    - part: research
+      tool: arcmira
+      did: Found the six spoken clips by Arcmira search and showed each search on screen before its clip.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/sources.json
+    - part: lip-sync
+      tool: openrouter
+      model: seedance-2-5
+      did: Lip-synced each singer take to the song's lead vocal stem in Seedance reference mode, measured on the picture.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/seedance.py
+    - part: lip-sync
+      tool: openrouter
+      model: seedance-2-5
+      did: Re-shot the male lead's twelve windows with an anime Zeal lip-syncing the male vocal, which uses Zeal's voice clone.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/tools/zeal_takes.py
+    - part: 3d
+      tool: claude-code
+      did: Built the board game in Three.js, rendered frame by frame in headless Chrome, every shot a numbered version.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/media/wip/board3d/render.mjs
+    - part: graphics
+      tool: claude-code
+      did: A second build in cut-out paper collage leads three stretches; one lead table splices the two on the beat.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/boards/lead.json
+    - part: edit
+      tool: claude-code
+      did: A planner of 31 moments; the current cut re-renders only the moments whose inputs changed and keeps history.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/media/wip/cut/cut.py
+    - part: agent-run
+      tool: claude-code
+      did: Eighteen blind audits by fresh reviewers scored every moment from frame strips; blind A/B judged versions.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/guide/audits.md
+    - part: render
+      tool: ffmpeg
+      did: Joined the 1920x1080 master at 30 fps and encoded the upload with x264 at CRF 18 capped at 24 Mb/s.
+      source: https://github.com/zealous1/commanding-heights-music-video/blob/master/code/video/media/wip/cut/cut.py
+  research:
+    file: code/video/media/clips/clips.json
+  storyboard:
+    file: code/video/media/wip/planner/moments.json
+  attempts:
+    slots: 27
+    takes: 50
+    kept: 27
+  checkpoints:
+    - id: First scene
+      at: 2026-10-29
+      changed: "The bridge's definition: Subway Surfers, Will's TBPN card with its head flapping on the vocal, nine dancers along the bottom"
+    - id: The look
+      at: 2026-10-29
+      changed: Six looks on three moments, and Zeal picked the anime key visual. Both singers rigged, the master board of 36 scenes written
+    - id: Whole song
+      at: 2026-10-29
+      changed: Every scene of the anime build dressed, with Ravi as the male lead, and spliced with the collage build's stretches
+    - id: Zeal takes the lead
+      at: 2026-10-30
+      changed: Twelve takes re-shot with an anime Zeal lip-syncing the male vocal ($18.62), then the whole anime cut rendered with Zeal
+    - id: The board is the spine
+      at: 2026-10-30
+      changed: Every scene became a place on one board, built in 3D
+    - id: First blind audit
+      at: 2026-10-30T07:55-07:00
+      changed: Mean 3.18 over 31 moments. The planner plays the current cut, and every re-render keeps its history
+    - id: Review from the player
+      at: 2026-10-30
+      changed: Zeal reviews in the storyboard player, so re-cuts stop waiting on renders. A new rule, no cut-off heads or hands
+    - id: The ka-ching call
+      at: 2026-10-30
+      changed: The first two ka-chings ring the register and leave the box shut; the third opens it
+    - id: Audit 13
+      at: 2026-11-01T11:04-08:00
+      changed: Mean 3.81, arc 3.5, after a full day of audit fixes in both builds
+    - id: Versions judged blind
+      at: 2026-11-01T16:04-08:00
+      changed: Eight scenes keep two or three versions, and two blind judges score six of them
+    - id: Zeal picks
+      at: 2026-11-02T10:23-08:00
+      changed: Zeal confirmed seven versions in the chooser, among them the board opening on roll, which both judges scored highest
+    - id: Approval
+      at: 2026-11-02T12:20-08:00
+      changed: Zeal asked for a web ready final version
+    - id: Final
+      at: 2026-11-02T12:45-08:00
+      changed: The collage build's final render cut in, the master joined at 1920x1080 and the upload encoded at 428.6 MB
+      shipped: true
+  taste_calls:
+    - call: One look, anime, for the whole film
+      why: Zeal picked the anime key visual from six looks on the same three moments
+      replaced: The Y2K editorial, explainer, toy diorama, Y2K chrome and collage looks
+      quote: i rly like the consistency of c
+      source: chat
+    - call: The collage as a second film
+      why: Zeal asked to see the cut-out paper collage built in full, and it leads three stretches of the song
+    - call: The exact Suno take, unedited
+      why: The lyrics stay on screen the whole time, exactly as sung, stutters included
+    - call: The board game as the spine
+      why: Every scene became a place on one board, built in 3D, so the film reads as one game
+      replaced: The first board transitions
+      quote: the gameboard transitions in the front are totally lacking and basically incoherent
+      source: chat
+    - call: The pawns only go up
+      why: The pre-chorus became one continuous climb, and the rest of the board followed its rule
+      quote: the go scene has great potential though! that kind of advancement has great potential!
+      source: chat
+    - call: Zeal sings the male lead
+      why: The take's male vocal uses Zeal's voice clone, so an anime Zeal lip-syncs it
+      replaced: Ravi, a designed character
+    - call: Clips as quiet background screens
+      why: The found clips stay a second voice and do not draw the eye
+      replaced: Framed clip cards
+      quote: their frames should be secondary and their quotes just static above their frames
+      source: chat
+    - call: A calm pass on the text
+      why: Both builds cut graphics, each cut with its reason written down
+      quote: far too much text on screen
+      source: chat
+    - call: The register carries the first two ka-chings
+      why: The box stays shut until the third ka-ching opens it
+      quote: the first 2 kachings in the song shouldn't open the box at all nor should it glow, the focus should be on the register action. then the next one opens it and lid slides
+      source: chat
+    - call: The board opens on roll
+      why: With the versions side by side, Zeal picked the one both blind judges scored 4 against 2
+      replaced: The box shut until the third ka-ching
+    - call: The definition stays as it is
+      why: Zeal kept the bridge although every blind audit put it in the bottom three
+      quote: actually i like the definition as is i think
+      source: chat
+    - call: Box art from the board's own mountain
+      why: The 3D board rendered its own summit as the lid art, and every take that shows the lid was re-rendered
+      quote: yea the box should have a more accurate representation of the actual board mountain
+      source: chat
+    - call: Dates read month first
+      why: Every date on screen reads like LENIN · NOV 13 1922
+      quote: i think i prefer MMM DD YYYY
+      source: chat
+    - call: Every typed caption holds until it reads
+      why: A tool measured how long each typed text stands whole, so the short ones could be held
+      quote: we need a sweep on all the typed captions of the typewriter/cutout style because some of their last letters basically have 0ms on screen
+      source: chat
+    - call: Stamps land on their pictures
+      why: A third verse 1 version holds each picture through its line's last word, so INSOLVENT lands in time
+      replaced: Pictures that cut before their stamp
+      quote: the INSOLVENT thingy doesn't appear with the right timing. it stamps and the scene has already moved on ... they should be slightly extended
+      source: chat
+    - call: One squad count, 12 chips
+      why: The outro receipt now reads the squad card's last count
+      replaced: A receipt row written when the card topped out at 9
+      quote: at one point in the middle of the song when stacking chips it says YOUR SQUAD? gets 12 but then the final count at the end is 9 chips. shouldn't it be 12?
+      source: chat
+    - call: No cut-off heads or hands anywhere
+      why: Takes with keyed pixels on the top edge were flagged and re-shot with headroom
+    - call: Versions to swap, picked later
+      why: Eight scenes kept two or three versions for a side by side pick
+      quote: idk u can try whatever u want just have different things easily swappable when i review later tonight
+      source: chat
+    - call: Farzad and Peter Thiel on commanding heights
+      why: Zeal heard five fresh candidate lines and picked two by ear
+      replaced: A Daniel Yergin line
+  cost_breakdown:
+    - what: Seedance 2.5 lip-sync takes on OpenRouter (56 calls)
+      usd: 81.1
+      source: guide/ledger.md
+    - what: Gemini 3 Pro Image stills (161 calls)
+      usd: 22.76
+      source: guide/ledger.md
+    - what: Nano Banana 2.1 test (one call)
+      usd: 0.12
+      source: guide/ledger.md
+    - what: Gemini 3.8 Flash lyric and voice check (one call)
+      usd: 0.01
+      source: guide/ledger.md
+  time_spent: Four days, Oct 29 to Nov 2 2026 (Pacific), 82 messages and player notes from the artist; 86.7 agent-hours over 36.0 hours with at least one agent working
+  cost: "$103.99 of logged generation: Seedance 2.5 $81.10, Gemini images $22.88 and one audio check $0.01. About 45% of the Seedance spend went to takes that never reached the screen. Claude, Suno and Midjourney ran on Zeal's subscriptions; Claude's tokens would come to about $1,464 at API list prices."
+source_repo: https://github.com/zealous1/commanding-heights-music-video
+derived_from:
+  kind: original
+people:
+  - name: Will Manidis
+    role: cameo
+  - name: David Senra
+    role: quoted
+  - name: John Coogan
+    role: quoted
+  - name: Farzad
+    role: quoted
+  - name: Jeremy Giffon
+    role: quoted
+  - name: Peter Thiel
+    role: quoted
+  - name: A MrBeast contestant
+    role: quoted
+evidence: source-repo
+i_am_the_artist: true
+status: listed

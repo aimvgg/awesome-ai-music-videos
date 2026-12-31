@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cinematic rainy neon AI music video (Seedance 2.0)
+artist:
+  name: Calira
+  x: CaliraVal
+video:
+  url: https://x.com/CaliraVal/status/2099725385571389852
+  duration_s: 15
+  aspect: other
+kind: [music-video]
+tags: [lip-sync, one-prompt]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-0]
+  generators: [topmediai]
+  notes: Seedance 2.0 on TopMediai from a long scene-by-scene prompt, 15 second clip.
+  sources:
+    seedance-2-0:
+      from: post
+audio:
+  tracks:
+    - title: One more night, I call your name
+      role: music
+      source: generated
+prompt:
+  shared: partial
+  text: |
+    Create a 25-second cinematic AI music video / music MV with a clear short musical story.
+
+    STYLE:
+    High-end cinematic pop music video, emotional but modern, photorealistic, realistic human movement, natural facial expressions, dramatic night lighting, beautiful neon city atmosphere, professional music-video cinematography, smooth camera movements, realistic physics, consistent character identity throughout the entire video.
+
+    MAIN CHARACTER:
+    A beautiful young female singer with long dark hair, expressive eyes, natural realistic face, subtle makeup, elegant modern black outfit, confident but emotional personality. Keep exactly the same face, hairstyle, body proportions and outfit throughout every scene.
+
+    MUSIC:
+    Create an original emotional modern pop song with a cinematic beat.
+    Female vocal, soft emotional singing at the beginning, gradually building into a catchy powerful chorus.
+    Modern pop production with atmospheric synths, soft piano, subtle drums and a strong beat drop near the middle.
+    The music should feel emotional, cinematic and memorable.
+
+    VOCAL / LYRICS:
+
+    0-5 seconds:
+    Soft female singing:
+    "One more night, I call your name..."
+
+    5-11 seconds:
+    The beat slowly builds while she sings:
+    "Running through the memories,
+    nothing feels the same..."
+
+    11-19 seconds:
+    Beat becomes stronger and she sings the main chorus with emotion:
+    "But I'm still here, I'm still alive,
+    leaving yesterday behind."
+
+    19-25 seconds:
+    Music becomes instrumental and emotional.
+    No additional lyrics.
+    End with a beautiful cinematic musical outro.
+
+    STORY AND VISUALS:
+
+    SCENE 1  -  0-5 SEC:
+    Rainy neon city at night.
+    The female singer walks alone down a beautiful empty street.
+    Wet pavement reflects colorful city lights.
+    She looks emotional but calm.
+    Camera starts with a cinematic wide shot and slowly moves toward her face.
+    She looks into the camera and softly sings:
+    "One more night, I call your name..."
+    Natural lip-sync matching the lyrics.
+    Rain falling naturally, realistic reflections, cinematic depth of field.
+
+    SCENE 2  -  5-11 SEC:
+    She continues walking through the glowing city.
+    As she sings:
+    "Running through the memories, nothing feels the same..."
+    Show quick cinematic memory flashes around her:
+    warm sunlight, laughing, walking through a beautiful location, then the memories disappear.
+    Use smooth transitions between memories and reality.
+    Camera moves around her in a slow 180-degree cinematic motion.
+    Her expression becomes more emotional.
+    Perfect lip-sync.
+
+    SCENE 3  -  11-15 SEC:
+    The beat suddenly becomes stronger.
+    She enters an empty subway station and walks toward the camera.
+    Lights flicker subtly with the beat.
+    Camera tracks backward smoothly as she sings:
+    "But I'm still here..."
+    Her expression changes from sadness to confidence.
+    Realistic walking, natural hair movement and realistic clothing physics.
+
+    SCENE 4  -  15-19 SEC:
+    She reaches a roofto
+evidence: artist-post
+i_am_the_artist: false
+status: listed

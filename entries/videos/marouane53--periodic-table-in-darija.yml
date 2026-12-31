@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Periodic Table in Darija
+artist:
+  name: Marouane Lamharzi Alaoui
+  x: marouane53
+video:
+  url: https://x.com/marouane53/status/2105414902282387661
+  duration_s: 270
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, original-song, one-prompt]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: One-shotted with Opus 5.5 plus custom skills and tools, with no AI video generation; song made with Suno V5.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v5:
+      from: post
+audio:
+  tracks:
+    - title: Periodic table in Darija
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v5]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

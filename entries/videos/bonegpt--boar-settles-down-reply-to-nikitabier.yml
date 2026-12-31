@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Boar settles down (reply to nikitabier)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2085200032702054597
+  duration_s: 12
+  aspect: 1:1
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: 12 second clip of a boar posted as a reply; song and tool not stated.
+prompt:
+  shared: none
+inferred: [made_with.generators, audio.tracks, entry]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Crew in the Dark
+artist:
+  name: Dispersion
+  x: Sadegh1068
+video:
+  url: https://x.com/Sadegh1068/status/2104467879911686448
+  duration_s: 117
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 made the video from a prompt along the lines of 'make it dynamic'; music by Suno.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Crew in the Dark
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Cry Me a River (Justin Timberlake cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2109459743450235073
+  duration_s: 290
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon edition.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Cry Me a River
+      artist: Justin Timberlake (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

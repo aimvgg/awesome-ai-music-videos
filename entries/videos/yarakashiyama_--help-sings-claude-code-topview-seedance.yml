@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Help sings: Claude Code + TopView Seedance MV"
+artist:
+  name: ぴょんきち
+  x: yarakashiyama_
+video:
+  url: https://x.com/yarakashiyama_/status/2091992694125903978
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  agent: claude-code
+  models: [seedance-2-5, claude]
+  generators: [topview]
+  tools: [eagle]
+  notes: "One line to Claude Code with TopView connected over MCP: lyrics by Claude Code, video, vocals and BGM by TopView's Seedance 2.5, stored in Eagle. About 4 minutes."
+  sources:
+    claude-code:
+      from: post
+    seedance-2-5:
+      from: post
+    claude:
+      from: post
+audio:
+  tracks:
+    - title: Help sings
+      role: vocals
+      source: generated
+      generator: topview
+      models: [seedance-2-5]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

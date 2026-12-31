@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tomorrowland (Suno track, Slop Cannon video)
+artist:
+  name: Cryptonic
+  x: Cryptonic_1200
+video:
+  url: https://x.com/Cryptonic_1200/status/2096314103027446187
+  duration_s: 173
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon turned a Suno Tomorrowland track into a music video in one try.
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Tomorrowland
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Yoru wo Hodoku (vertical 3D lyric MV)
+artist:
+  name: おず＠経営者向けClaudeCode講座
+  x: okazaky
+video:
+  url: https://x.com/okazaky/status/2107826563786084783
+  duration_s: 51
+  aspect: 9:16
+kind: [lyric-video, music-video]
+tags: [vertical, kinetic-typography, beat-sync, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [threejs]
+  repos: [okazaky/claude-skill-lyric-mv-3d]
+  tools: [demucs, whisper]
+  notes: 50s vertical lyric MV in three.js, written by Claude Code on the pdoom-video engine; Suno song, stems with Demucs, lyrics aligned with mlx_whisper.
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: okazaky
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  guide: [https://youtu.be/gA4FI7OGzxs]
+  steps:
+    - part: beat-map
+      tool: demucs
+      did: new_project.sh split the Suno song into four stems with Demucs
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+    - part: beat-map
+      tool: whisper
+      did: mlx_whisper transcribed the vocals alone, matched them to the lyrics and built the scene timeline
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+    - part: idea
+      model: claude-opus-5-5
+      did: A scene brief decided, line by line, what each lyric shows in 3D
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Claude Code agents built the scenes in parallel groups on a three.js engine adapted from pdoom-video
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+    - part: edit
+      did: A contact sheet was checked by eye, and a script moved each character's entrance onto the vocal onset
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+    - part: render
+      tool: threejs
+      did: render.ts exported the 1080x1920 video in headless Chrome, then the loudness was evened out
+      source: https://github.com/okazaky/claude-skill-lyric-mv-3d
+  answers:
+    - a: |-
+        昨日のMVの続きです。
+
+        同じMVを横長（1920×1080）でも書き出し、作り方の解説動画とつなげて1本にしました。前半の約50秒がMV、後半の約3分半が解説です。
+
+        ■ 横長にするときに直したこと
+
+        縦長用に決め打ちしていた数字が、横長ではいくつも崩れました。
+
+        ・カメラの縦横比が縦長の値のままで、街や結び目が横に伸びていた
+        ・画面の隅の表示が縦長の位置のままだったので、上の角へ移した
+        ・最後の題字「夜をほどく／code」は、2行だと縦に収まらないので1行にした
+        ・最後に輪が同心円にそろう場面は、輪の中心を毎コマ計算し直すようにした
+
+        ■ 解説で話していること（昨日の投稿に書かなかった分）
+
+        ・カメラの高さも音から決めています。間奏で音が「ラ、ソ♯、ファ♯、ミ、レ」と一つずつ下がる場所で、カメラも一段ずつ下げました。音が下がると、目の位置も下がります
+        ・最後の場面では、ばらばらに傾いていた輪が、小節の頭でぴたりと同心円にそろいます。終わりに「この形になりました」と言える一枚を置くと、映像全体が一つにまとまります
+        ・この解説動画そのものも、MVと同じ「時刻を渡すと1枚の絵が決まる」仕組みで作っています。図やグラフも同じ考え方で動かせます
+
+        スキルとエンジンのリポジトリはこちらです。
+        https://github.com/okazaky/claude-skill-lyric-mv-3d
+
+        動画（MVと解説・4分31秒）はYouTubeに置いています。
+        https://youtu.be/gA4FI7OGzxs
+      url: https://x.com/okazaky/status/2108183239668224105
+source_repo: https://github.com/okazaky/claude-skill-lyric-mv-3d
+evidence: source-repo
+i_am_the_artist: false
+status: listed

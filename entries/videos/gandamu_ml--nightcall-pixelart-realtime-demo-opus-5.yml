@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Nightcall pixelart realtime demo (Opus 5.5)
+artist:
+  name: gandamu
+  x: gandamu_ml
+video:
+  url: https://x.com/gandamu_ml/status/2103116003689550013
+  duration_s: 257
+  aspect: 16:9
+kind: [music-video, demoscene]
+tags: [pixel-art, retro, real-time, beat-sync]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  repos: [ahujasid/mcp-for-blender]
+  tools: [blender]
+  notes: Opus 5.5 built a pixel-art realtime demo for Kavinsky's Nightcall; Blender MCP for rotoscoped geometry, then low-poly like Another World. About 10 hours.
+  sources:
+    claude-opus-5-5:
+      from: post
+    ahujasid/mcp-for-blender:
+      from: post
+audio:
+  tracks:
+    - title: Nightcall
+      artist: Kavinsky
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        From start to finish, 10 hours. I stepped out for a while and 5 hours of this were concurrent with the 135KB city demo that I just posted.
+        For audio sync, my initial prompting was all about analysis of the audio file for it to have understanding of the sounds, times, and vocals.
+      url: https://x.com/gandamu_ml/status/2103155686754705771
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 vertical 3D dance video (cloud Blender)
+artist:
+  name: おおえび
+  x: oab10don
+video:
+  url: https://x.com/oab10don/status/2105879685322457273
+  duration_s: 10
+  aspect: 9:16
+kind: [music-video, 3d-scene]
+tags: [beat-sync, vertical]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [blender-python, python]
+  tools: [blender]
+  notes: Blender as a Python module in cloud Linux, Cycles render, scripted camera; BGM synthesized in numpy; dance beats aligned to kicks (~137 BPM). Started from one FBX character.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Untitled BGM
+      role: music
+      source: generated
+      generator: code
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

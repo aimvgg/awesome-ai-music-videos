@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MiniMax Music 3 and H3 music video experiment
+artist:
+  name: Tech2Wild
+  x: Tech2Wild
+video:
+  url: https://x.com/Tech2Wild/status/2088113596509081757
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3, minimax-music-3]
+  notes: 15s music video test with MiniMax Music 3 for the song and MiniMax H3 for the video.
+audio:
+  tracks:
+    - title: Untitled
+      artist: MiniMax Music 3
+      role: music
+      source: generated
+      generator: minimax-music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

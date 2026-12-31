@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Upping My P(doom) (Clawd watercolor remake)
+artist:
+  name: NotinReality
+  x: other__reality
+  github: JohnHeibel
+  youtube: thisotherreality
+video:
+  url: https://x.com/other__reality/status/2102514581684052169
+  also_at: [https://youtu.be/8j-hR4fJywU]
+  duration_s: 157
+  aspect: 16:9
+kind: [music-video]
+tags: [watercolor, multi-agent, ai-themed, cartoon, clawd, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [p5js, p5-brush, javascript]
+  repos: [JohnHeibel/PDoomVideo]
+  tools: [ffmpeg]
+  notes: "Two generations in Claude Code: lyrics and audio pasted in for a cutesy first pass, then Opus 5.5 at xhigh with p5 brushstrokes, whose main thread ran 7 subagents writing scene JS in parallel (45 min); frames render in headless Chrome and ffmpeg encodes."
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: I'm Upping My P(Doom)
+      artist: Claude-Pop
+      role: music
+      source: existing
+      generator: udio
+      url: https://www.youtube.com/watch?v=uEB5E67vcPA
+prompt:
+  shared: none
+process:
+  artifacts:
+    - kind: thread
+      url: https://x.com/other__reality/status/2102522958216606162
+    - kind: starter-repo
+      url: https://github.com/JohnHeibel/ClaudeAnimationBase
+  steps:
+    - part: idea
+      model: claude-opus-5-5
+      did: A first generation was kept as legacy. The only direction was the Clawd character and interesting visuals for each lyric.
+      source: https://github.com/JohnHeibel/PDoomVideo
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus wrote a shot-by-shot storyboard, told to use p5 brushstrokes and make every scene transition into the next.
+      source: https://github.com/JohnHeibel/PDoomVideo
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus wrote an animation guide to brief the subagents it ran in parallel, one file per chapter across nine chapters.
+      source: https://github.com/JohnHeibel/PDoomVideo
+    - part: graphics
+      tool: p5-brush
+      did: Each frame is painted in the browser with p5.js and p5.brush.
+      source: https://github.com/JohnHeibel/PDoomVideo
+    - part: render
+      tool: ffmpeg
+      did: render.mjs draws the frames in headless Chrome with 4 workers, and ffmpeg encodes the MP4.
+      source: https://github.com/JohnHeibel/PDoomVideo
+  answers:
+    - q: |-
+        HOW
+        WHAT
+        HOW DID U DO THIS
+      q_url: https://x.com/furriesforgood/status/2102521570044342339
+      a: Simply pasted the lyrics and the audio file and told it to make a cutesy animation. It returned pretty quickly with a basic animation. Bumped up reasoning to xhigh and told it to use p5 brushstrokes and more interesting scenes, and 45 minutes later I got this.
+      url: https://x.com/other__reality/status/2102522958216606162
+    - q: I assume you used claude code for this?
+      q_url: https://x.com/furriesforgood/status/2102524796126761174
+      a: Yeah. The main thread spun up 7 Opus 5.5 subagents and wrote the js for each scene in parallel, which finished pretty quickly. The longest part was actually rendering the p5 watercolor effect.
+      url: https://x.com/other__reality/status/2102525673541869969
+    - q: That is nuts. How much of your allowance did it use?
+      q_url: https://x.com/ethan_tan/status/2102532522521526325
+      a: About 50% of my 5 hour but only about 10% of my weekly on my Max 5x plan if I’m counting right. 5.5 is surprisingly efficient.
+      url: https://x.com/other__reality/status/2102549980259164576
+  time_spent: About 45 minutes for the second generation
+  cost: About half of a 5-hour window (about 10% of the weekly limit) on a Claude Max 5x plan
+source_repo: https://github.com/JohnHeibel/PDoomVideo
+version_of: im-upping-my-p-doom
+inferred: [audio.tracks]
+evidence: source-repo
+i_am_the_artist: false
+status: listed

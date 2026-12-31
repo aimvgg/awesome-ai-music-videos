@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Suno song with Opus 5.5 watercolor video
+artist:
+  name: John Knopf
+  x: johnknopf
+video:
+  url: https://x.com/johnknopf/status/2103170666187117006
+  duration_s: 206
+  aspect: 16:9
+kind: [music-video]
+tags: [watercolor, one-prompt]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: One prompt plus a Suno song; Opus built a watercolor renderer from scratch, drew each scene from the lyrics and rendered the video in under an hour.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled Suno song
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5 music video with designed faces
+artist:
+  name: w̸͕͂͂a̷͔̗͐t̴̙͗e̵̬̔̕r̴̰̓̊m̵͙͖̓̽a̵̢̗̓͒r̸̲̽ķ̷͔́͝
+  x: anthrupad
+video:
+  url: https://x.com/anthrupad/status/2099554347348873719
+  duration_s: 57
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5]
+  notes: Opus 5 made another music video, this time with faces it designed, each showing a different emotion. Follow-up to an earlier Opus 5 video.
+  sources:
+    claude-opus-5:
+      from: post
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

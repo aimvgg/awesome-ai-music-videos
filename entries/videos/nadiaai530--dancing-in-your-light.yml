@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dancing In Your Light
+artist:
+  name: NadiaAi
+  x: nadiaai530
+video:
+  url: https://x.com/nadiaai530/status/2105904751284265183
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: Music video made with MVLAND's Music to Video Studio; promo hashtags in the post.
+audio:
+  tracks:
+    - title: Dancing In Your Light
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Doja Cat - Woman, luxury fashion film MV (OiiOii)
+artist:
+  name: Natalia
+  x: AIwithNatalia
+video:
+  url: https://x.com/AIwithNatalia/status/2083817138981081199
+  duration_s: 175
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [oiioii]
+  notes: "Doja Cat's 'Woman' re-imagined as a luxury fashion film with OiiOii's AI Music Video feature: one prompt, one song, a few shots tweaked in the editor."
+audio:
+  tracks:
+    - title: Woman
+      artist: Doja Cat
+      role: music
+      source: existing
+prompt:
+  shared: partial
+  text: |
+    A fearless fashion empire founder building her global luxury brand,from the design studio to the runway, boardroom, magazine covers, and flagship store openings. Every scene flows like one continuous journey as she confidently takes over the fashion world, surrounded by luxury, elegance, and power.
+process:
+  answers:
+    - a: |-
+        Concept I used:
+        A fearless fashion empire founder building her global luxury brand,from the design studio to the runway, boardroom, magazine covers, and flagship store openings. Every scene flows like one continuous journey as she confidently takes over the fashion world, surrounded by luxury, elegance, and power.
+
+        @OiiOii_AI brought this vision to life with its new Music Video feature. All it took was a single prompt and the song to transform this concept into a cinematic, high fashion AI music video ,no editing or production team required.
+      url: https://x.com/AIwithNatalia/status/2083817362239742164
+    - a: |-
+        Here's how I made it:
+
+        • Added the music
+        • Wrote a detailed concept prompt
+        • Generated the video
+        • Tweaked a few shots in the editor
+
+        What impressed me most was how well @OiiOii_AI understood the pacing, luxury aesthetic, and powerful CEO vibe without needing dozens of revisions.
+      url: https://x.com/AIwithNatalia/status/2083817608793481315
+    - a: |-
+        SCRIPT:
+
+        0:00 – 0:18 | Intro
+        Sunrise inside an ultra-luxury penthouse overlooking the city. Fast close-ups of sketches, luxury fabrics, perfume, jewelry, designer heels, handbags, watches, and elegant outfits. The protagonist gets dressed, applies the finishing touches, grabs a leather portfolio, and walks confidently through her penthouse. The camera follows her into a private elevator that opens directly into the headquarters of her fashion empire.
+
+        0:19 – 0:42 | Verse 1
+
+        She walks through a vibrant luxury fashion studio while everyone immediately focuses on her. Designers present sketches, seamstresses work on couture gowns, models wait for fittings, photographers prepare campaigns, assistants rush beside her. She confidently adjusts garments, approves designs, signs documents, gives brief instructions, and keeps walking. Every decision is made with confidence while the camera never stops moving.
+        0:43 – 1:07 | Chorus
+
+        The studio flows naturally into backstage at an international runway show. Makeup artists finish the models, stylists make final adjustments, flashing lights come alive. She gives one confident nod and the show begins. Models walk the runway wearing her collection while photographers capture every moment. She moves from backstage to the front row where fashion editors, celebrities, and executives greet her with admiration. The energy is fast, glamorous, and powerful.
+
+        1:08 – 1:30 | Verse 2
+        She exits the runway through a private hallway into the executive floor of her headquarters. Giant digital displays showcase her global fashion brand. She leads a board meeting, signs a multimillion-dollar partnership, reviews marketing campaigns, approves flagship store designs, and confidently addresses investors. The sequence ends with her unveiling a new luxury flagship store as cameras flash and the media applauds.
+
+        1:31 – 1:54 | Chorus
+
+        Momentum keeps building. She seamlessly moves through luxury environments: magazine cover photoshoot, exclusive showroom, celebrity fitting, fashion week interview, private jet terminal, flagship boutique opening, luxury hotel lobby, rooftop photoshoot. Every location connects naturally through doors, elevators, hallways, and whip-pan transitions so the video feels like one continuous journey instead of separate clips.
+        1:55 – 2:28 | Bridge / Outro
+
+        Nighttime rooftop celebration overlooking a glowing skyline. Influential women, designers, executives, models, photographers, and celebrities celebrate the success of the collection. Between celebration moments, quick cinematic flashes revisit the day's biggest achievements—the design studio, runway, boardroom, flagship launch, magazine covers, interviews, and global brand campaigns. The final shot slowly pulls back as the protagonist stands confidently at the center of everyone, city lights behind her, with her luxury fashion empire dominating the skyline.
+
+        Visual Direction
+        Keep the protagonist in almost every shot.
+
+        Change environments every 2–3 seconds while maintaining smooth transitions.
+
+        Continuous camera movement with tracking shots, whip pans, elevators, doors, and hallways connecting scenes.
+        Premium luxury aesthetic featuring black, burgundy, navy, gold, marble, glass, chrome, and warm city lights.
+
+        Confident body language, strong eye contact, powerful walking, commanding gestures.
+
+        Editorial fashion photography, cinematic lighting, shallow depth of field, subtle lens flares, realistic textures, and ultra-high detail.
+
+        The overall feeling should be luxurious, ambitious, fast-paced, elegant, and iconic—like a Vogue campaign blended with a blockbuster fashion film.
+      url: https://x.com/AIwithNatalia/status/2083817689722593535
+people: [Doja Cat]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

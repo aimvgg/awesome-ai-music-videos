@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: CODE LOVE
+artist:
+  name: 𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2108784330222850396
+  duration_s: 256
+  aspect: other
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [capcut-dreamina]
+  tools: [capcut]
+  notes: Voice by the artist, lyrics by the artist and Grok, video from Grok Imagine edited in CapCut, instrumental by the artist, Grok and Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: CODE LOVE
+      artist: DBug0o
+      role: vocals
+      source: recorded
+    - title: CODE LOVE
+      artist: DBug0o
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: vocals
+      tool: suno
+      did: Voice recorded in Suno Studio
+      source: https://x.com/DBug0o/status/2109068479672328449
+    - part: song
+      did: Instrumental shaped with Grok; Ardour and Audacity for the audio edit
+      source: https://x.com/DBug0o/status/2109068479672328449
+    - part: motion
+      model: grok-imagine
+      did: Video from Grok Imagine
+      source: https://x.com/DBug0o/status/2108789085506609466
+    - part: edit
+      tool: capcut
+      did: "Cut and synced by hand in CapCut: no bot, no agent, no lyric-sync software"
+      source: https://x.com/DBug0o/status/2108789085506609466
+  answers:
+    - a: |-
+        No bot. No agent. No lyric-sync software.
+        Just me, Imagine, CapCut, and the edit.
+      url: https://x.com/DBug0o/status/2108789085506609466
+    - a: |-
+        Suno Studio.
+        Voice recorded in Suno.
+        Instrumental shaped with Grok.
+        Ardour and Audacity for the edit.
+      url: https://x.com/DBug0o/status/2109068479672328449
+    - a: |-
+        Grok is not connected to Suno.
+        Not linked.
+        Yes, Grok can see the lyrics if I share them.
+        No, Grok can't sync them.
+        The sync is my edit.
+      url: https://x.com/DBug0o/status/2109076734037377070
+evidence: artist-post
+i_am_the_artist: false
+status: listed

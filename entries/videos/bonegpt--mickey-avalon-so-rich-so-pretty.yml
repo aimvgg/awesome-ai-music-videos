@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Mickey Avalon - So Rich, So Pretty
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2098879307993039279
+  duration_s: 207
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Song by Mickey Avalon (tagged) set to AI visuals from the Slop Cannon founder's account.
+audio:
+  tracks:
+    - title: So Rich, So Pretty
+      artist: Mickey Avalon
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Mickey Avalon]
+inferred: [made_with.generators]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

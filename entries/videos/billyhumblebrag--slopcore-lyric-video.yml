@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slopcore (lyric video)
+artist:
+  name: billy
+  x: billyhumblebrag
+video:
+  url: https://x.com/billyhumblebrag/status/2103607022637752692
+  duration_s: 178
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [original-song, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude]
+  notes: Claude wrote lyrics and the prompt, Suno made the track, and Claude Code synced the visuals using an existing track repo. Audio help from Kujar3.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/billyhumblebrag/status/2103883125583716409
+    claude:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/billyhumblebrag/status/2103883125583716409
+audio:
+  tracks:
+    - title: Slopcore
+      artist: billy
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: lyrics
+      model: claude
+      did: Claude wrote the lyrics and the style prompt
+      source: https://x.com/billyhumblebrag/status/2103883125583716409
+    - part: song
+      tool: suno
+      did: Suno made the track
+      source: https://x.com/billyhumblebrag/status/2103883125583716409
+    - part: edit
+      model: claude
+      did: Claude Code, pointed at a repo from earlier tracks, worked out how to sync the video to it
+      source: https://x.com/billyhumblebrag/status/2103883125583716409
+  answers:
+    - a: oh its claude for lyrics and promt, then suno for the track, and then i pointed claude code at one of the repos for the existing tracks and it figured out how to sync it up.
+      url: https://x.com/billyhumblebrag/status/2103883125583716409
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

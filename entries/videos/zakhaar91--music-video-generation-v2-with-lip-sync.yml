@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video generation V2 with lip sync (Opus 5.5)
+artist:
+  name: Vasi
+  x: Zakhaar91
+video:
+  url: https://x.com/Zakhaar91/status/2105406027323826200
+  duration_s: 400
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, midjourney-image]
+  generators: [midjourney]
+  tools: [elevenlabs]
+  notes: Opus 5.5 orchestrated Midjourney images and ElevenLabs vocals; V2 adds lip sync. Prompt and thoughts promised later.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: vocals
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude-edited Valorant clip video from a reference
+artist:
+  name: lucass 🤠
+  x: luucasdev_
+video:
+  url: https://x.com/luucasdev_/status/2109437690605142115
+  duration_s: 27
+  aspect: 16:9
+kind: [hype-edit]
+tags: [beat-sync, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  notes: The artist pointed Claude at a folder of Valorant clips and a reference video; in 3 prompts it cut the clips, added beat-synced glows and on-screen text.
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - role: music
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        imagina meter uma skillzona e arrumar e padronizar do jeito que tu quer.
+        eu so fiquei falando oq eu queria uns 15/20min e ele me mandou de volta em tipo 40min
+      url: https://x.com/luucasdev_/status/2109438073427861708
+    - a: mano vou tentar melhorar essa porra depois achei massa demais kkkkkkkkkkkkk, da pra pedir pra ele deixar o som do ace mais alto e varias coisas, mas o resultado com 3 prompt ficou absurdo, sozinho ele meteu uns brilho syncando com beat aumentado da musica
+      url: https://x.com/luucasdev_/status/2109438593844593137
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

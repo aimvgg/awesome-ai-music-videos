@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fully automatic anime dance MV (Claude Code or Codex prompt)
+artist:
+  name: 妖精アーヤ
+  x: aiehon_aya
+video:
+  url: https://x.com/aiehon_aya/status/2104405751938924830
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, one-prompt, uncertain, anime-style]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [gpt-image-2-5, claude, wan-3-0]
+  frameworks: [canvas, python, playwright]
+  generators: [magnific, topview]
+  tools: [ffmpeg, playwright]
+  notes: "Paste-in prompt: GPT Image 2.5 poses via Magnific MCP, Wan 3.0 dance via TOPVIEW MCP, chroma-key cutout, numpy song, HTML Canvas motion graphics, Playwright and ffmpeg render."
+  sources:
+    claude-code:
+      from: post
+    claude:
+      from: post
+    wan-3-0:
+      from: post
+audio:
+  tracks:
+    - title: Untitled 30s track
+      role: music
+      source: generated
+      generator: code
+prompt:
+  shared: full
+  text: |
+    あなたは映像制作のエンジニアです。次の手順で、キャラが踊る30秒のダンスMV（1920×1080・60fps・音つき）を作ってください。
+
+    ■前提
+    ・画像生成：Magnific MCP（GPT Image 2.5）
+    ・動画生成：TOPVIEW MCP（Wan 3.0）
+    ・PCに Python・ffmpeg・Playwright（Chrome）が入っていること。無ければ入れ方を案内して
+    ・キャラの設定画：【ここに画像のパス】（正面の全身が入ったもの）
+    ・曲の雰囲気：【例：120BPMのスウィングしたジャズポップ】
+
+    ■手順
+    1. ポーズ画像を2枚作る
+    Magnific で GPT Image 2.5・1:1・2K。設定画を参照画像にして、プロンプトは短い日本語で：
+    「参照画像のキャラと衣装をそのままに、ダンスの決めポーズを9つ描く。3×3のマス目に1人ずつ全身、同じ大きさで足先まで入れる。ポーズは全部ちがう。背景はすべて均一なクロマキー用の緑一色。線や記号は描かない」
+    ポーズを変えてもう1枚（計18ポーズ）。できたら私に見せて、キャラが崩れていないか確認する
+
+    2. ダンス動画を1本作る
+    TOPVIEW で Wan 3.0・taskType omni_reference・9:16・480p・30秒。参照画像は1の2枚（Image1・Image2）。プロンプトに必ず入れる：
+    ・ワンショット・固定カメラ。最初から最後まで動かさない
+    ・全身が常に画面に収まる。頭から靴の先まで切れない
+    ・背景は最初から最後まで均一な緑一色（#00FF00）。床・影・記号・文字は描かない
+    ・画面に写るのは1人だけ
+    ・BGMなし・字幕なし
+    ・Image1 の9ポーズ → Image2 の9ポーズの順に、拍ごとにポーズを決めながら踊る
+    課金が発生する場合は、投げる前に金額を私に確認する
+
+    3. 破綻チェック
+    ffmpeg で1秒4コマ（タイムスタンプ入り）のコンタクトシートを作り、全コマを見る。怪しい所は1秒30コマで確認。脚が1本に見える／手や足が画面の外で切れる／顔が崩れる／記号や線が出る、の区間を秒で一覧にする
+
+    4. 切り抜き（Python）
+    ・透明度＝緑の強さ（G − max(R,B)）。30未満は不透明、90以上は透明
+    ・縁の緑かぶりを消す
+    ・いちばん大きい塊の10％未満の塊は消す（離れた記号や線）
+    ・透明部分を外側に7px広げて白いフチ
+    ・1.25倍にして WebP の連番（コマ番号付き）で保存
+
+    5. 曲（Python・numpy）
+    曲の雰囲気どおりに30秒ぶん合成。BPMを決めて、拍の位置をほかの工程と共有する
+
+    6. モーショングラフィックス（HTML Canvas・1920×1080・60fps）
+    ・8拍ごとに背景の場面を切り替える。モチーフと色はキャラの衣装から取る
+    ・切り抜いたキャラを中央に重ね、影や色ずれで背景から浮かせる
+    ・3で外した区間は使わず、残りを拍の頭でつなぐ。つなぎ目に白いフラッシュ
+    ・同じダンスを0.5秒ずつずらして3人並べる場面を1つ入れる
+    ・window.renderFrame(i) で1コマを描いて返す作りにする
+
+    7. 書き出し
+    Playwright（ヘッドレスChrome）で1コマずつPNGを取り、ffmpeg で曲と合わせて MP4（H.264）に。何コマかを並べて確認してから渡す
+
+    ■最後に報告してほしいこと
+    ・完成した MP4 の場所
+    ・外した区間とその理由
+    ・使った生成のクレジット
+inferred: [process.prompts]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jacob Cuckson & The AI Doomers - It's The End of The World As We Know It
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2098942193494794419
+  duration_s: 65
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, cover-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Parody band music video made in Slop Cannon, to a take on R.E.M.'s 'It's the End of the World as We Know It'.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: It's The End of The World As We Know It
+      artist: R.E.M. (original), AI parody
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

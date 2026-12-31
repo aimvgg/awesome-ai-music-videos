@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MVLAND Studio Mode AI music video
+artist:
+  name: Romana
+  x: Romi2656
+video:
+  url: https://x.com/Romi2656/status/2105904531556991444
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: MVLAND Music to Video Studio Mode with two refinement passes; tool promo post.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video from scratch (Suno, GPT Image 2.5, Seedance 2.5)
+artist:
+  name: Maya
+  x: MayaMaxwel_
+video:
+  url: https://x.com/MayaMaxwel_/status/2109183140304732487
+  duration_s: 8
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-image-2-5, seedance-2-5]
+  notes: Song from Suno, images from GPT Image 2.5, shots animated with Seedance 2.5.
+  sources:
+    seedance-2-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: Maya
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

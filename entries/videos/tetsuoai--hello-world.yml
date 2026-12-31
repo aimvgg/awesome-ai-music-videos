@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: hello, world
+artist:
+  name: tetsuo
+  x: tetsuoai
+video:
+  url: https://x.com/tetsuoai/status/2108694357247480087
+  duration_s: 252
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, grok]
+  tools: [blender]
+  notes: Melody of 'Titan' by Scott Buckley played by ear, layered in Suno. Frames from a local video model (48+ GPU hours); Grok and Opus built overlays and post; piano scene path-traced in Blender.
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/tetsuoai/status/2108714952655884463
+    suno:
+      from: reply
+      url: https://x.com/tetsuoai/status/2108714952655884463
+audio:
+  tracks:
+    - title: hello, world
+      artist: tetsuo
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        The song carries the melody of "Titan" by Scott Buckley. Played on piano roll by ear, then, pads, vocals, synths, bass, and more layered in using Suno.
+
+        Every frame of video came from a local video model that melted two of my GPUs for over 48 hours straight. I was out of heavy usage. Grok Imagine would have been the better option here.
+
+        Grok and Opus cooked the overlays and handled the post-processing.
+
+        The piano-video below is a render of the piano piece from the inside of a grand. It reads the MIDI, everything is path-traced in Blender. Cooked with Grok + Opus 5.5.
+      url: https://x.com/tetsuoai/status/2108714952655884463
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

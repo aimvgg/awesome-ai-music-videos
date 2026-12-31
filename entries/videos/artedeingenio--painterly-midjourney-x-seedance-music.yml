@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Painterly Midjourney x Seedance music video
+artist:
+  name: OscarAI
+  x: Artedeingenio
+video:
+  url: https://x.com/Artedeingenio/status/2096246780190969952
+  duration_s: 187
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image, seedance-2-5]
+  generators: [midjourney]
+  tools: [capcut]
+  notes: Painterly Midjourney style stills animated with Seedance 2.5, song by Suno, final edit in CapCut. Breakdown for subscribers only.
+  sources:
+    seedance-2-5:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

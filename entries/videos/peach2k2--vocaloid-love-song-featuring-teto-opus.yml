@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Vocaloid love song featuring Teto (Opus 5.5 one-shot)
+artist:
+  name: « 2k2 »
+  x: peach2k2
+video:
+  url: https://x.com/peach2k2/status/2103355673656619152
+  duration_s: 25
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, anime-style, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: The artist asked Opus 5.5 to compose a Vocaloid love song featuring Kasane Teto and says it one-shotted it; replies joke about art and upload.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Opus 5.5
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [audio.tracks, made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

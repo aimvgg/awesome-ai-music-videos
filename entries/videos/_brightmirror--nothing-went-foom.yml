@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NOTHING WENT FOOM
+artist:
+  name: Bright Mirror
+  x: _brightmirror
+video:
+  url: https://x.com/_brightmirror/status/2104078568137675107
+  duration_s: 300
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, claude-fable-5-1]
+  notes: Made with Claude Opus 5.5; the artist wrote ~70% of lyrics, iterating variations with Fable 5.1. Anti-doomer anthem.
+  sources:
+    claude-opus-5-5:
+      from: post
+    claude-fable-5-1:
+      from: reply
+      url: https://x.com/_brightmirror/status/2105005910787846497
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        Ty! 
+        Roughly 70% is written by me, but it's also a constant process of asking Fable 5.1, "What could be a better line here?", "Give 10 variations of this line", "Do the syllables match?", etc to get the right lyrics. 
+
+        So, without iterating with AI, the writing won't be as good.
+      url: https://x.com/_brightmirror/status/2105005910787846497
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

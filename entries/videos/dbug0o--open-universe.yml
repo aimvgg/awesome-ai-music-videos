@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Open Universe
+artist:
+  name: 𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2109430834671337799
+  duration_s: 254
+  aspect: 9:16
+kind: [music-video]
+tags: [original-song, vertical]
+rating: general
+made_with:
+  method: hybrid
+  agent: other
+  models: [grok-imagine]
+  generators: [slop-cannon]
+  tools: [capcut]
+  notes: The artist's voice and lyrics, instrumental by the artist with Grok and Suno; a Grok bot plugged into slop.cc built the video; images from Imagine; final edit in CapCut.
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Open Universe
+      artist: DBug0o
+      role: vocals
+      source: recorded
+    - title: Open Universe
+      artist: DBug0o x Grok
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: I use CapCut to add transitions where I feel the model missed the mark. I play with a few effects so the video moves with the music and the viewer stays locked to the beat. I also fix the small problems the generation sometimes leaves behind. Final touch.
+      url: https://x.com/DBug0o/status/2109740661679313273
+    - a: Sampled! With the structure and speed of a hardstyle mix, it's all about the rhythm, heavy bass, and chopped vocals..there isn't really any room for traditional singing.
+      url: https://x.com/DBug0o/status/2110066145575289127
+    - a: |-
+        About 12–13 hours wall-clock. The bot didn’t make the generation itself faster ..it just took over the part that used to force me to stay in the loop: writing, revising, relaunching, checking every scene, every glitch, every clone.
+
+        Before, those 12 hours were fully occupied. Now the bot runs that, and I can do other things at the same time. Same calendar time, way less of *my* time stuck in the grind.
+
+        That’s the real leverage. The bot managed the repetitive work so the creative decisions stay mine.
+      url: https://x.com/DBug0o/status/2110154868274974811
+evidence: artist-post
+i_am_the_artist: false
+status: listed

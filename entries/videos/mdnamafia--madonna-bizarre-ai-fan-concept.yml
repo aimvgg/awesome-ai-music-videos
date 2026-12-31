@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Madonna - Bizarre (AI fan concept)
+artist:
+  name: "|M|| MDNA MAFiA ||M|"
+  x: MDNAMafia
+video:
+  url: https://x.com/MDNAMafia/status/2101722529660350495
+  duration_s: 49
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Labelled an AI fan concept music video for a Madonna song; tools not stated.
+audio:
+  tracks:
+    - title: Bizarre
+      artist: Madonna
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Madonna]
+unknown: [made_with.method, made_with.generators, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Domo Arigato Mr. Grokoto
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2086303810499076366
+  duration_s: 328
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Mr. Roboto parody with a plot, made in Slop Cannon by its founder; the artist added Will Stancil and Grok characters.
+audio:
+  tracks:
+    - title: Mr. Roboto (parody)
+      artist: Styx (original)
+      role: music
+      source: generated
+prompt:
+  shared: none
+people: [Will Stancil]
+inferred: [entry]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

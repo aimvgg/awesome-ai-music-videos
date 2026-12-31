@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Vee in the Candy/Unseen World (MiniMax H3)
+artist:
+  name: Aymducking │ Ai creator
+  x: aymducking
+video:
+  url: https://x.com/aymducking/status/2104119156958216432
+  duration_s: 87
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3, seedream, nano-banana]
+  generators: [tapnow]
+  notes: "Dance-vibe music video of character Vee: video MiniMax H3, music MiniMax Music 2.6, images Seedream and Nano Banana, in a TapNow workflow."
+audio:
+  tracks:
+    - title: Unseen World
+      artist: aymducking
+      role: music
+      source: generated
+      generator: minimax-music
+prompt:
+  shared: none
+process:
+  guide: [https://app.tapnow.ai/tapflow/view/e7e809f5]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: i don't got a linkedin i just link up
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2109838129704443940
+  duration_s: 98
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, mascot, remix, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  tools: [chatgpt]
+  notes: Rap remix with the character Muse in a Mandelbulb and cyberdelic world, made on slop.cc; the artist shares the prompt, says he had GPT help write it, and that it emulates jtevesobs's style.
+audio:
+  tracks:
+    - title: i don't got a linkedin i just link up
+      role: music
+      url: https://www.youtube.com/watch?v=ITfng0VRjr0
+prompt:
+  shared: full
+  text: |
+    Cyberdelic visionary art, recursive Mandelbulb geometry, chrome DMT entities, alien baroque temples, techno-mystical imagery, infinite fractal depth, glossy ray-traced CGI, psychedelic coral and lavender palette.
+process:
+  answers:
+    - q: |-
+        how do I getting cool effects like this on https://slop.cc? 
+
+        I would love to use it for my next video coming out ... those bg effects are awesome
+      q_url: https://x.com/bradmillscan/status/2110010176430305460
+      a: |-
+        my prompt: 
+
+        its a rap remix with our main character muse having a transcendental experience : - Mandelbulb / Mandelbox fractals — those infinitely detailed 3D structures with repeating towers, curls, and cavities. - Recursive geometry — shapes made of smaller copies of themselves, repeating forever. - Cyberdelic — psychedelia mixed with computers, AI, chrome, and digital consciousness. - Techno-mysticism — machines presented as gods, temples, or spiritual beings. - Machine elves / DMT entities — intricate, bizarre beings associated with psychedelic imagery. - Alien baroque — extravagant, ornate, otherworldly structures. - Biomorphic surrealism — forms that look halfway between organisms and architecture. - Infinite zoom — the animation style where you keep traveling deeper into repeating structures. For your video prompts, this gets right to it: “Cyberdelic visionary art, recursive Mandelbulb geometry, chrome DMT entities, alien baroque temples, techno-mystical imagery, infinite fractal depth, glossy ray-traced CGI, psychedelic coral and lavender palette.”
+      url: https://x.com/boneGPT/status/2110024248857182478
+    - q: beautiful prompt, how'd you come up with it? Did you ask GPT to make a prompt out of a visual style you were thinking of?
+      q_url: https://x.com/bradmillscan/status/2110044467348857331
+      a: |-
+        yeah, i was trying to emulate @jtevesobs without asking his secrets to get cool fractal stuff
+
+        if i was rolling it again i'd prob put more glitch words in there to get closer but i think he's just a madman with the references https://x.com/jtevesobs/status/2109747345533338098
+      url: https://x.com/boneGPT/status/2110045474187247783
+  prompt_post: https://x.com/boneGPT/status/2110024248857182478
+inferred: [made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

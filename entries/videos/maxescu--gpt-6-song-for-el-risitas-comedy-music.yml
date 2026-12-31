@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: GPT-6 song for El Risitas (comedy music video)
+artist:
+  name: Alex Patrascu
+  x: maxescu
+video:
+  url: https://x.com/maxescu/status/2096581674293137894
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-6]
+  generators: [higgsfield]
+  notes: 30s comedy music-video sequence in six shots; made in Higgsfield Supercomputer running GPT-6, music by Lyria 3.5. Prompt shared in full.
+  sources:
+    higgsfield:
+      from: reply
+      url: https://x.com/maxescu/status/2096581677979939148
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: lyria
+prompt:
+  shared: full
+  text: |
+    global_rule: No music beyond the supplied track, diegetic SFX only.
+
+    [Generation Goal]
+    Generate one continuous 30-second comedy music-video sequence cut into six shots. The central subject is PACO, an original fictional Spanish singer and comic entertainer, and the primary event is that PACO sings the verse of the supplied song to a packed seaside restaurant terrace, breaking into his own helpless wheezing laughter between phrases while the diners crack up with him. The clip is only ever PACO and the audience. He is already singing in the very first frame, with no intro.
+
+    [Reference Material Roles]
+    [IMAGE REFERENCE] defines PACO's face, head shape, body build and clothing. Do not use its grey studio background, flat studio lighting, standing pose or multi-panel layout. Do not reproduce a turnaround, panels, or more than one copy of him.
+    [VIDEO REFERENCE] defines ONLY the physical comedy performance style and the laugh: leaning forward over a surface, sharp chopping hand gestures, a sudden flat slap on a table, the head thrown slightly back with eyes squeezed shut and mouth stretched wide, the right hand hovering and trembling near the mouth during the laugh, the wipe of the mouth with the back of the hand, the torso rocking forward and back, the shoulders bouncing on residual chuckles, pointing a finger at the audience while laughing, and the final wide shrug with the arm flung out. Do not use the pe
+process:
+  answers:
+    - a: |-
+        Made in @higgsfield_ai Supercomputer running GPT-6
+        Music: Lyria 3.5
+
+        PROMPT:
+        global_rule: No music beyond the supplied track, diegetic SFX only.
+
+        [Generation Goal]
+        Generate one continuous 30-second comedy music-video sequence cut into six shots. The central subject is PACO, an original fictional Spanish singer and comic entertainer, and the primary event is that PACO sings the verse of the supplied song to a packed seaside restaurant terrace, breaking into his own helpless wheezing laughter between phrases while the diners crack up with him. The clip is only ever PACO and the audience. He is already singing in the very first frame, with no intro.
+
+        [Reference Material Roles]
+        [IMAGE REFERENCE] defines PACO's face, head shape, body build and clothing. Do not use its grey studio background, flat studio lighting, standing pose or multi-panel layout. Do not reproduce a turnaround, panels, or more than one copy of him.
+        [VIDEO REFERENCE] defines ONLY the physical comedy performance style and the laugh: leaning forward over a surface, sharp chopping hand gestures, a sudden flat slap on a table, the head thrown slightly back with eyes squeezed shut and mouth stretched wide, the right hand hovering and trembling near the mouth during the laugh, the wipe of the mouth with the back of the hand, the torso rocking forward and back, the shoulders bouncing on residual chuckles, pointing a finger at the audience while laughing, and the final wide shrug with the arm flung out. Do not use the person, face, identity, clothing, hairstyle, room, table, furniture, framing or scene from [VIDEO REFERENCE]. Only the motion and the rhythm of the laughter are taken from it.
+        [AUDIO REFERENCE] is the sole audio and defines the exact Spanish vocal PACO performs and its phrasing and timing.
+
+        [Audio]
+        The output audio is PACO singing the supplied Spanish vocal live through the restaurant's speakers. His voice is that of a weathered older Andalusian man: warm, gravelly and raspy with real character and age, never a smooth clean modern studio voice. Natural open-air room tone from the terrace sits around it. Between the sung phrases he breaks into his own laughter, which is high-pitched, breathless and wheezing, gasping in rhythm like air escaping, then falling into a low rattling chuckle before he recovers and sings on. Underneath there is quiet natural diner ambience, cutlery, and warm genuine belly laughter from the tables that swells when he laughs. The vocal is clear and undistorted with no doubling, echo artefacts or clipping. No added score, no second singing voice.
+
+        [Subjects and Relationships]
+        PACO is a stocky man in his late forties with a broad friendly face, olive skin, slicked-back dark hair and a thick black moustache, big expressive eyebrows and a huge open laugh. He wears a cream ribbed knit sweater over a red collared polo shirt, dark brown trousers and brown leather shoes, and stays fully clothed in every shot. PACO is the only performer and the only person who sings. The diners are an ordinary restaurant audience of families and couples who laugh and react but never sing and never take a solo line.
+
+        [Scene]
+        A busy Spanish restaurant terrace right on the sea at golden hour. Whitewashed walls, terracotta floor tiles, wooden beams strung with warm bulbs, long tables with white cloths and wine glasses. A small raised wooden stage with a microphone on a stand and a small wooden side table beside it. Beyond the low terrace wall the Mediterranean stretches out with the low sun on the water. The room is full of families and couples eating, laughing and watching him.
+
+        [Event Script]
+        0 to 5 seconds: opening state, PACO already mid-line at the microphone in a medium shot, alone on the stage, leaning forward with one hand on the side table, the other hand making sharp chopping gestures in the air as he tells the story, eyebrows knitted, the sea burning behind him.
+        5 to 10 seconds: hard cut to a tight close-up as he breaks off the sung line into a high wheezing laugh, head tipping back, eyes squeezed completely shut, mouth stretched wide, his right hand hovering and trembling near his mouth, shoulders bouncing with the breath of it.
+        10 to 15 seconds: hard cut to the diners at a long table, a family helpless with laughter, an older woman wiping her eyes, a man holding onto his friend's shoulder as he laughs, a teenager doubled over, everyone reacting differently at their own pace.
+        15 to 20 seconds: hard cut to a medium shot as PACO recovers, wiping his mouth with the back of his hand, taking a big gasping breath and coming straight back onto the sung line, then bringing his open right hand down in a hard flat slap on the side table on the beat, rocking his torso forward with the impact so the glasses jump.
+        20 to 25 seconds: hard cut to a different part of the audience closer to the stage, faces lit warm by the bulbs, people clapping loosely at their own tempo, a small boy copying PACO's gestures, two women laughing with their heads together, a man banging the table.
+        25 to 30 seconds: hard cut to a close-up of PACO alone finishing the phrase, pointing a finger out at the laughing room, then flinging that arm out wide in a huge shrug and collapsing into the wheezing laugh again, shoulders bouncing, eyes shut, delighted with himself. End state: he is laughing helplessly, head back.
+
+        [Camera]
+        Every shot is operated by a real person with a shoulder-mounted camera: organic sway and micro-drift, small reframing corrections, slow zooms within shots. Shots run four to five seconds. Hard cuts only, no dissolves or fades. No impossible macro shots, no crane or drone moves.
+
+        [Lighting and Style]
+        Warm golden-hour sun low over the sea flaring into the lens, warm tungsten bulbs strung overhead, bounce off white tablecloths and whitewashed walls. PACO and the diners are lit from the front by the bulbs so faces read clearly and nobody falls into silhouette. Rich warm saturated colour, deep but soft shadows. Fine 35mm film grain, vintage lens character, gentle bloom, pronounced halation around the bulbs and the sun, subtle chromatic aberration, slight softness.
+
+        [Physics]
+        Every human movement is slow enough to stay anatomically stable. The laugh moves his whole torso and shoulders with real breath behind it. The table slap has real impact and the glasses on the table jump and rattle. Heads, arms, hands and faces keep a constant stable shape at all times and never stretch, warp or blend into clothing or the background. Nobody's hands or arms ever pass through, clip into or merge with another person's body or clothing. Nothing floats or hangs unsupported in mid-air. Bulbs sway slightly in the sea breeze, the sea moves behind. The diners react continuously and individually, never in unison. Mouth and jaw movement matches the supplied Spanish vocal exactly, syllable by syllable, and his mouth matches his own laughter when he laughs.
+
+        [Maintain Consistency]
+        Keep PACO's face and wardrobe, the terrace layout, the audience and the sea beyond consistent across all six shots. One continuous restaurant terrace throughout.
+
+        [Locks]
+        PACO is the only performer, the only person who sings and the only face held in focus on the stage. There are no dancers of any kind in this video and nobody performs on the stage except PACO. Nobody holds, lifts, mimes or throws a pan or any cookware, and no pans appear on the stage. The diners never sing a solo line. No second singer, no duplicates, no split panels, no studio backdrop. Everyone stays fully clothed. No on-screen text, captions, readable words, menu writing, brand names or logos anywhere. No birds, no seagulls, no animals, no winged creatures.
+      url: https://x.com/maxescu/status/2096581677979939148
+people: [Juan Joya Borja (El Risitas)]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

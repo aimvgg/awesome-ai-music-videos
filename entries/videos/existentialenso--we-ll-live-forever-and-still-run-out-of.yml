@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: we'll live forever (and still run out of time)
+artist:
+  name: Thorne
+  x: ExistentialEnso
+video:
+  url: https://x.com/ExistentialEnso/status/2102599211212554616
+  duration_s: 340
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "One-shot prompt: Opus 5.5 made the music video for the artist's earlier Suno song; some jank and subtitle desync late."
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/ExistentialEnso/status/2102647383200768306
+audio:
+  tracks:
+    - title: we'll live forever (and still run out of time)
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

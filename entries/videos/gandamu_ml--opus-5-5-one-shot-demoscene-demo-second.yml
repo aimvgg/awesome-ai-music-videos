@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 one-shot demoscene demo (Second Reality music)
+artist:
+  name: gandamu
+  x: gandamu_ml
+video:
+  url: https://x.com/gandamu_ml/status/2102919394775220530
+  duration_s: 383
+  aspect: 16:9
+kind: [demoscene, music-video]
+tags: [one-prompt, beat-sync, retro, real-time, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Single prompt asking for a 1990s demoscene demo in C/C++ and OpenGL set to Purple Motion's Second Reality S3M track; 880KB executable, under 3% of weekly quota.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Second Reality
+      artist: Purple Motion
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    the prompt:
+    I would like you to create a kickass, impressive 1990s style demoscene demo using this S3M track as the music. Prior to getting to work, please see how to best play and analyze the S3M track. This will be important since synchronization of effects and appropriateness of scenes to the musical vibe (and this song does have a variety of sections with different attitude) is essential to a great demoscene demo. Also prior to getting started, please research what kinds of effects, physics, etc. would be good to use in combination. Please use C/C++ -- with appropriate demoscene/embedded/console gamedev sensibilities to avoid needlessly bloating compile times -- with OpenGL. In some cases, blitting to surfaces in realtime may be appropriate.. while in others, using OpenGL or even shaders is appropriate as well. It should be planned and polished to be spectacular and shocking. This is Claude's way of really showing off to the world that it kicks ass.
+process:
+  steps:
+    - part: idea
+      did: Purple Motion's 2ND_PM.S3M placed in a folder, and about 2 minutes typing one prompt
+      source: https://x.com/gandamu_ml/status/2103067064634101901
+    - part: beat-map
+      model: claude-opus-5-5
+      did: "The prompt: first work out how to play and analyze the S3M, then research effects and physics to fit it"
+      source: https://x.com/gandamu_ml/status/2102920889767485554
+    - part: render
+      model: claude-opus-5-5
+      did: C/C++, blitting pixels for some effects and OpenGL for others
+      source: https://x.com/gandamu_ml/status/2103135094328467946
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus worked for 3 hours 10 minutes, under 3% of the weekly quota
+      source: https://x.com/gandamu_ml/status/2103067064634101901
+  answers:
+    - a: |-
+        the prompt:
+        I would like you to create a kickass, impressive 1990s style demoscene demo using this S3M track as the music. Prior to getting to work, please see how to best play and analyze the S3M track. This will be important since synchronization of effects and appropriateness of scenes to the musical vibe (and this song does have a variety of sections with different attitude) is essential to a great demoscene demo. Also prior to getting started, please research what kinds of effects, physics, etc. would be good to use in combination. Please use C/C++ -- with appropriate demoscene/embedded/console gamedev sensibilities to avoid needlessly bloating compile times -- with OpenGL. In some cases, blitting to surfaces in realtime may be appropriate.. while in others, using OpenGL or even shaders is appropriate as well. It should be planned and polished to be spectacular and shocking. This is Claude's way of really showing off to the world that it kicks ass.
+      url: https://x.com/gandamu_ml/status/2102920889767485554
+    - a: Also impressive is that took <3% of my weekly usage quota. I had this and an unrelated task running overnight and it only bumped my usage up 3%.
+      url: https://x.com/gandamu_ml/status/2102921606326800416
+    - a: |-
+        880KB, plus the 620KB S3M (audio) file
+        Almost fits on a floppy. I didn't ask it to prefer small size, so I'm sure it could make it much smaller.
+      url: https://x.com/gandamu_ml/status/2102961428563157098
+    - a: |-
+        by Purple Motion!  yes
+
+        I placed 2ND_PM.S3M in a directory, ran Claude, and spent about 2 minutes typing the prompt. Opus 5 then worked for 3 hours 10 minutes.
+        This is just a "Look, it can really do this" post. I chose proven music so if it failed, I'd know it was Opus's fault.
+      url: https://x.com/gandamu_ml/status/2103067064634101901
+    - a: |-
+        I think it's a simple task for it now. My prompt said it should blit pixels for some of it but could use OpenGL for some stuff.
+        If it made a software rasterizer for everything it could end being even cooler though.
+      url: https://x.com/gandamu_ml/status/2103135094328467946
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat Realtime Creator Challenge music video
+artist:
+  name: Jessica Collins
+  x: AIwithJessica
+video:
+  url: https://x.com/AIwithJessica/status/2077926938707128467
+  duration_s: 159
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, real-time, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [freebeat]
+  notes: Made live in Freebeat's realtime mode as a challenge entry; beat-synced visuals; workflow shown in the video.
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

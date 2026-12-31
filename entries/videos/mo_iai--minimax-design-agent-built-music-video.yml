@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MiniMax Design agent-built music video
+artist:
+  name: MO
+  x: MO_IAI
+video:
+  url: https://x.com/MO_IAI/status/2090201384981275126
+  duration_s: 15
+  aspect: other
+kind: [music-video]
+tags: [one-prompt]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [minimax-design]
+  notes: "MiniMax Design agent built the whole workflow itself: canvas, music, lyrics and final video from one request."
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

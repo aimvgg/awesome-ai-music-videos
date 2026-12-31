@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Qi Li Xiang (Jay Chou) Monet-style MV (Opus 5.5)
+artist:
+  name: 花叔
+  x: AlchainHust
+video:
+  url: https://x.com/AlchainHust/status/2109133024239714779
+  duration_s: 302
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  notes: Two-sentence prompt plus the huashu-art-motion skill; Claude Code found the concert-version audio itself; two versions, under 1M tokens.
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: 七里香 (Qi Li Xiang)
+      artist: Jay Chou
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    用莫奈的绘画风格， 给周杰伦的七里香做一个MV /huashu-art-motion
+    仔细思考，按歌曲节奏做一个版本即可。做完后不需要审校和迭代。仔细斟酌每一个意向、画面、动效、运镜，我希望和这首歌的节点完美契合。
+people: [Jay Chou]
+inferred: [made_with.method, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

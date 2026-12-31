@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 1-minute J-pop MV with Kling AI MCP
+artist:
+  name: Bairan
+  x: OxBairan
+video:
+  url: https://x.com/OxBairan/status/2097997532337176803
+  duration_s: 61
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [kling]
+  generators: [kling-app]
+  notes: Full 1-minute J-pop music video with two consistent characters from the Kling MCP Elements library, built in one workflow including music and editing.
+  sources:
+    kling:
+      from: post
+    kling-app:
+      from: post
+audio:
+  tracks:
+    - title: Untitled J-pop
+      artist: Kling MCP
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

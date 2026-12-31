@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Su Shi's life MV to Shuidiao Getou (Opus 5.5)
+artist:
+  name: 陆三金
+  x: threeaus
+video:
+  url: https://x.com/threeaus/status/2103336149351838165
+  duration_s: 263
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [documentary, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 produced a 6,300-frame animation of Su Shi's life from a long prompt and Faye Wong's recording; generated lyric captions and annotations.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: 水调歌头·明月几时有
+      artist: Faye Wong
+      role: vocals
+      source: existing
+prompt:
+  shared: none
+people: [Faye Wong]
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

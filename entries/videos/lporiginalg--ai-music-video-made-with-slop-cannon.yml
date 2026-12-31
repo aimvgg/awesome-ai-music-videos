@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI music video made with Slop Cannon
+artist:
+  name: I,Hypocrite
+  x: lporiginalg
+video:
+  url: https://x.com/lporiginalg/status/2097142887251062807
+  duration_s: 469
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Made with Slop Cannon (slop.cc) using credits from boneGPT; the artist polished it before posting.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Feral Couture
+artist:
+  name: Marco
+  x: ai_artworkgen
+video:
+  url: https://x.com/ai_artworkgen/status/2086489538780897469
+  duration_s: 122
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, original-song]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3, midjourney-image, nano-banana-pro]
+  generators: [hailuo-app, midjourney, magnific]
+  tools: [capcut]
+  notes: Suno trap track split into 15s segments; each uses a Midjourney character sheet, audio clip and environment refs in Hailuo H3; edited in CapCut. Images via Midjourney, Nano Banana Pro and 'GPT-2'.
+  sources:
+    midjourney:
+      from: reply
+      url: https://x.com/ai_artworkgen/status/2086489561723740549
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Feral Couture
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: stills
+      model: midjourney-image
+      did: Midjourney, Nano Banana Pro and GPT Image made the character sheet and environment images
+      source: https://x.com/ai_artworkgen/status/2086489647014945130
+    - part: song
+      tool: suno
+      did: The Suno track, split into 15-second segments
+      source: https://x.com/ai_artworkgen/status/2086489634448843057
+    - part: lip-sync
+      model: minimax-hailuo-3
+      did: "Each segment in Hailuo: a character sheet, the audio clip and up to 7 environment images, each tagged with @"
+      source: https://x.com/ai_artworkgen/status/2086489634448843057
+    - part: motion
+      model: minimax-hailuo-3
+      did: The prompt directs the camera cuts and the singer's attitude
+      source: https://x.com/ai_artworkgen/status/2086489634448843057
+    - part: edit
+      tool: capcut
+      did: The best parts of each take cut together in CapCut; a segment that split a lyric was recut and rerun
+      source: https://x.com/ai_artworkgen/status/2086489634448843057
+  answers:
+    - a: |-
+        Character Adapted from this series
+
+        // Created with @midjourney
+      url: https://x.com/ai_artworkgen/status/2086489561723740549
+    - a: |-
+        Creating the Videos in @Hailuo_AI
+
+        The first thing I always do with my tracks is split them into 15s segments.
+        Hailuo allows 9 references in total (image/video/audio).
+
+        I always include:
+
+        1 x character sheet
+        1 x audio clip
+        up to 7 environment ref images
+
+        →  upload all of your reference images
+        →  upload your audio segment (.mp3) - 15s max
+
+        Make sure to include the [@] to each asset reference at the beginning - that way you can talk about them in your prompt without referencing them again!
+
+        Then, in your prompt you can direct the camera to cut multiple times (based on the look you want). You can also direct the model to inject certain character traits to your performance - i.e. more sass and attitude, etc.
+
+        The clips that I did generate, more often than not were amazing and really in sync to the audio clips, but you will have instances where the visuals on part of a generation just work better (so I just edit those in @capcutapp when building the music video with all the final clips).
+
+        N.B. if the 15-second cuts that you create for the track happen to cut off lyrics, you can also recut the full audio track so that you get clean sections of lyrics being sung, and then re-run those and obviously edit in the new clips to the final cut version!
+      url: https://x.com/ai_artworkgen/status/2086489634448843057
+    - a: |-
+        THAT'S A WRAP!
+
+        I hope you've found this helpful.
+
+        I think it is absolutely insane that you can get this many awesome shots and dope lip sync from a few starting images and an audio clip!
+
+        Images: @midjourney + Nano Banana Pro / GPT-2 (via @magnific AI Tool Suite)
+        Video: @Hailuo_AI
+        Music: @suno
+        Edit: @capcutapp
+
+        Follow me @ai_artworkgen for more.
+
+        If you loved this, please don't forget to bookmark it and share the post below so others can benefit from it too!
+      url: https://x.com/ai_artworkgen/status/2086489647014945130
+evidence: artist-post
+i_am_the_artist: false
+status: listed

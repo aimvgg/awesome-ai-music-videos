@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MVLAND Studio Mode AI music video
+artist:
+  name: Ruby Ai
+  x: HeyRu0by
+video:
+  url: https://x.com/HeyRu0by/status/2106389968947949853
+  duration_s: 31
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: "Promo post for MVLAND Music to Video Studio Mode: shaped the concept and refined scenes until the visuals matched."
+prompt:
+  shared: none
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: EDM music video with Opus 5.5, Midjourney and ElevenLabs
+artist:
+  name: Vasi
+  x: Zakhaar91
+video:
+  url: https://x.com/Zakhaar91/status/2105182521944404460
+  duration_s: 276
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  generators: [midjourney]
+  notes: First attempt at an EDM video using Opus 5.5, Midjourney and ElevenLabs; no lip sync.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

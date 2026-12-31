@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ONLY IN THE DARK
+artist:
+  name: Malika Ai
+  x: ch_h234
+video:
+  url: https://x.com/ch_h234/status/2109192173862486113
+  duration_s: 55
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: The artist's own song turned into a dark, dreamy MV with MVLAND Music to Video Studio Mode.
+audio:
+  tracks:
+    - title: ONLY IN THE DARK
+      artist: Malika Ai
+      role: music
+      source: existing
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

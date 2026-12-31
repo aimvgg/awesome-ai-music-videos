@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Tonight, Tonight (Smashing Pumpkins cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2108214279438479761
+  duration_s: 255
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, sloptoberfest, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon edition for Sloptoberfest.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Tonight, Tonight
+      artist: Smashing Pumpkins (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

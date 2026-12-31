@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anything's a Board
+artist:
+  name: The Flapslack Show
+  x: flapslack
+video:
+  url: https://x.com/flapslack/status/2109819284352327749
+  duration_s: 161
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Skateboard video generated locally on a PC, about 200 to 250 clips; features a Tony Hawk caricature. Challenge to turn something ridiculous into a skate video.
+prompt:
+  shared: none
+process:
+  answers:
+    - a: I do most of mine local. Except for the Trump one I spent 100 on that because it was around 8 minutes.
+      url: https://x.com/flapslack/status/2109982376830910812
+people: [Tony Hawk]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

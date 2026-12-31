@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Seedance 2.5 music video (JSFILMZ)
+artist:
+  name: JSFILMZ
+  x: JSFILMZ0412
+video:
+  url: https://x.com/JSFILMZ0412/status/2090873424935592271
+  duration_s: 129
+  aspect: 4:5
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [capcut-dreamina]
+  notes: Seedance 2.5 long video mode on Dreamina; the AI-made music is streaming on Amazon Music; full video on YouTube with 33K views.
+  sources:
+    seedance-2-5:
+      from: post
+    capcut-dreamina:
+      from: post
+audio:
+  tracks:
+    - artist: JSFILMZ
+      role: music
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Full resolution made with Seedance 2.5 long video mode @dreamina_ai https://youtu.be/7DCEmM2wOhQ
+      url: https://x.com/JSFILMZ0412/status/2090873999639052770
+evidence: artist-post
+i_am_the_artist: false
+status: listed

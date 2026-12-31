@@ -1,0 +1,94 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Don't Go Quiet On Me (mech interp song)
+artist:
+  name: Neel Nanda
+  x: NeelNanda5
+video:
+  url: https://x.com/NeelNanda5/status/2106797715825086605
+  duration_s: 262
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [p5js, p5-brush, javascript]
+  repos: [neelnanda-io/dont-go-quiet-on-me]
+  tools: [demucs]
+  notes: Opus 5.5 wrote, composed and made the video for a song about the story of mech interp; repo has all the code and Claude skills.
+  sources:
+    claude-opus-5-5:
+      from: post
+    p5js:
+      from: page
+      url: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    p5-brush:
+      from: page
+      url: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    demucs:
+      from: page
+      url: https://github.com/neelnanda-io/dont-go-quiet-on-me
+audio:
+  tracks:
+    - title: Don't Go Quiet On Me
+      artist: Neel Nanda
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: full-song
+          model: suno-v6
+          tool: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: research
+      model: claude-opus-5-5
+      did: Agents read Neel's papers and posts, checked every reference against primary sources and verified each quote against saved texts.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Three LLM judges scored concepts and drafts blind in a tournament. Drafts passed audits and a fact-check before Neel chose.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: vocals
+      did: Short ElevenLabs Music sketches tested the finalist lyrics, and two transcribers checked which words a listener could hear.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: song
+      tool: suno
+      model: suno-v6
+      did: Suno v6 sang 13 styles. Every take got vocal QA and forced alignment, and Neel picked the orchestral ballad by ear.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: beat-map
+      tool: demucs
+      did: A beat grid at 133.35 BPM and lyrics force-aligned to the Demucs vocal stem became one timing file for the video.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: graphics
+      tool: p5-brush
+      did: 67 shots drawn in p5.js and p5.brush, with small reproductions of grokking, superposition and induction heads as figures.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: edit
+      did: QA flagged text overlaps and fast reads, Gemini watched each cut, and A/V sync and photosensitivity checks ran.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+    - part: render
+      did: 6,288 frames at 24 fps in headless Chrome, about 10 to 20 minutes with 5 workers on an M4 Pro.
+      source: https://github.com/neelnanda-io/dont-go-quiet-on-me
+  answers:
+    - a: |-
+        Video: https://youtu.be/xhTMRykVb8I
+        All the code: https://github.com/neelnanda-io/dont-go-quiet-on-me
+        The Claude skills to make your own: https://github.com/neelnanda-io/dont-go-quiet-on-me/tree/main/skills
+        Lyrics: https://github.com/neelnanda-io/dont-go-quiet-on-me/blob/main/lyrics.txt
+        A cheatsheet of all the references: https://neelnanda-io.github.io/dont-go-quiet-on-me/
+
+        Thanks to @donaldjewkes for the inspiration and original prompt!
+      url: https://x.com/NeelNanda5/status/2106797728277930187
+source_repo: https://github.com/neelnanda-io/dont-go-quiet-on-me
+evidence: source-repo
+i_am_the_artist: false
+status: listed

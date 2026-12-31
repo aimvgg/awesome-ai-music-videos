@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video for data center haters
+artist:
+  name: Justine Moore
+  x: venturetwins
+video:
+  url: https://x.com/venturetwins/status/2105693224832794884
+  duration_s: 98
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video aimed at people who post about hating data centers.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

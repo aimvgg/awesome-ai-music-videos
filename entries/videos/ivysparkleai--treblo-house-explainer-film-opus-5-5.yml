@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Treblo house explainer film (Opus 5.5)
+artist:
+  name: Ivy Sparkle✨
+  x: IvySparkleAI
+video:
+  url: https://x.com/IvySparkleAI/status/2107065771658543294
+  duration_s: 151
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, ai-themed, beat-sync, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "Ten Treblo house tracks, one human pick; Opus 5.5 got one brief to turn the song into a film: built motion, synced words, rendered, checked and fixed its own work."
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: treblo
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

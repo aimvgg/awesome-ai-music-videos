@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Run That Back
+artist:
+  name: zeal
+  x: zealcaiden
+video:
+  url: https://x.com/zealcaiden/status/2112977032632291660
+  duration_s: 118
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: generative
+  agent: codex
+  models: [gpt-6-astra]
+  generators: [slop-cannon]
+  notes: Made on 6 Sep 2026 in one Codex Desktop session with GPT-6 Astra, 101 messages from the artist. Astra pitched the hooks and drafted the lyrics; the artist rewrote lines, and those edits became scenes. Suno sang it with the artist's own voice at 40%. Codex's built-in image tool made 41 stills from the artist's photo, screenshots of the homies and real logos, and 21 became keyframes. Slop Cannon's MCP sign-in failed, so Astra staged all 15 scenes in Slop Cannon Studio through Chrome. The artist set the timings and rerolled a few scenes.
+audio:
+  tracks:
+    - title: Run That Back
+      artist: zeal
+      role: music
+      source: generated
+      generator: suno
+      prompt: minimalist hip-hop, fast-paced spoken rap, dry deadpan male vocals, tight rhythmic delivery, punchy drums, driving bass, short spoken responses, vocals on the first beat, immediate hook, no intro, no singing, no harmonies, no drawn-out syllables
+process:
+  prompts:
+    - stage: idea, the brief (condensed from the artist's first messages)
+      tool: Codex with GPT-6 Astra
+      text: hip hop, hook on the first line, 'how much water you use?' pixar quality. I'm getting yelled at about how datacenters use infinity water by a blue hair girl holding up an ms-now clip. then I serenade a cute little nvidia gpu on stage. water users float in the sky with their usage in plain english/numbers, AI, golf, power, homes, then farms shows up comically huge.
+    - stage: song, final style
+      tool: Suno
+      text: minimalist hip-hop, fast-paced spoken rap, dry deadpan male vocals, tight rhythmic delivery, punchy drums, driving bass, short spoken responses, vocals on the first beat, immediate hook, no intro, no singing, no harmonies, no drawn-out syllables
+    - stage: stills, edit that makes Farms dwarf the other water users
+      tool: Codex built-in image tool
+      text: 'Edit the supplied 16:9 cinematic animated arena image. KEEP the enormous Farms island, its detailed crops and irrigation, exact glowing text "108,620B" with smaller "liters" beneath and "Farms" on its front, stage with tiny ZEAL and GPU, arena, camera angle and lighting. ONLY change the four little worlds at lower-left: drastically SHRINK all four to extremely tiny distant low-detail cyan glowing POINTS. AI is the smallest point, almost invisible, only a faint blue-white sparkle. Golf, Power and Homes are marginally bigger glowing specks, still no distinguishable geometry, no labels. At 1672px wide, AI should read about 2-3 pixels plus tiny glow; other points about 5-8 pixels plus subtle bloom. Emphasize the enormous difference via loss of detail in smaller objects, not by inserting explanatory text.'
+    - stage: motion, Slop Cannon scene direction (scene 1, 5.7 s)
+      tool: Slop Cannon Studio
+      text: "SCENE 01 · 5.7s. One continuous locked-off two-shot, zero internal cuts. References: OPENING DUO for composition, ZEAL for human likeness only. ZEAL is the athletic adult brunette human man on frame RIGHT facing left; STRANGER is the blue-haired woman on frame LEFT facing right. No guitar or GPU in this scene. LOCAL 0.0–3.4s: she continues an angry visual rant, phone raised near him; he lowers his gaze, scrunches his eyebrows and brings one hand to his forehead. LOCAL 3.4–5.7s: hold his exasperated facepalm while her angry gestures continue. ZEAL remains silent and his mouth remains closed. No pan, zoom, cut, new angle, speech bubble or captions. Keep the supplied song intact."
+  steps:
+    - part: idea
+      tool: codex
+      model: gpt-6-astra
+      did: The artist gave the beats in plain chat; Astra turned them into a 15-scene storyboard timed to the song.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: lyrics
+      tool: codex
+      model: gpt-6-astra
+      did: Astra pitched four hooks. "Run that back" won because it flips from doubt to "say that again" to "play it again."
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: lyrics
+      did: The artist rewrote lines and the edits became scenes, like the goat and the DATA CENTERS back tattoo.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: song
+      tool: suno
+      did: Suno sang the final lyrics from a minimalist spoken-rap style prompt, with the artist's own voice at 40%.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: stills
+      tool: codex
+      did: Codex's image tool made 41 stills from the artist's photo, screenshots of the homies and real logos; 21 became keyframes.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: agent-run
+      tool: codex
+      model: gpt-6-astra
+      did: Slop Cannon's MCP sign-in failed, so Astra drove Slop Cannon Studio in Chrome and staged all 15 scenes.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: motion
+      tool: slop-cannon
+      did: Each scene got a timed direction with named references; the artist dragged the timings and rerolled a few.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+    - part: motion
+      tool: slop-cannon
+      did: For clean logos like NVIDIA, give the scene only the exact instruction for what must appear, then reroll.
+      source: https://x.com/zealcaiden/status/2112996282650574967
+  time_spent: One day, 6 Sep 2026, in one Codex session with 101 messages from the artist
+evidence: artist-post
+i_am_the_artist: true
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The False Messiah's Hair (LEGO AI music video)
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+video:
+  url: https://x.com/drew_ponder/status/2085588476536476086
+  duration_s: 216
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: LEGO-style AI satire of Donald Trump; lyrics version also posted. Tools not stated.
+audio:
+  tracks:
+    - title: The False Messiah's Hair
+      role: music
+      url: https://open.spotify.com/track/2ZMhFPpFBSTZ6RWolfyMka?si=54038279e0d24d15
+prompt:
+  shared: none
+people: [Donald Trump]
+unknown: [made_with.generators, audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

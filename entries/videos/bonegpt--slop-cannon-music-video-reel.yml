@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slop Cannon music video reel
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2086472589338116148
+  duration_s: 130
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Founder post advertising music videos for sale with a 2 minute reel made with Slop Cannon.
+prompt:
+  shared: none
+inferred: [entry, made_with.generators]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

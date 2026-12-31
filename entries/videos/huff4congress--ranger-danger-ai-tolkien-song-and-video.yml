@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ranger Danger (AI Tolkien song and video)
+artist:
+  name: Huff
+  x: Huff4Congress
+video:
+  url: https://x.com/Huff4Congress/status/2083607750651576484
+  duration_s: 233
+  aspect: other
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: AI-generated Tolkien-themed song and music video; tools not stated. Replies suggest Huff made it and has not yet released it.
+prompt:
+  shared: none
+inferred: [audio.tracks]
+unknown: [made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

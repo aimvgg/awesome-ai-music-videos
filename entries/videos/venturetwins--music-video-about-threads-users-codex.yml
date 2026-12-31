@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video about Threads users (Codex, Fal, Suno, MiniMax H3)
+artist:
+  name: Justine Moore
+  x: venturetwins
+video:
+  url: https://x.com/venturetwins/status/2106956083709554870
+  duration_s: 119
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: generative
+  agent: codex
+  models: [gpt-6-astra, minimax-hailuo-3]
+  generators: [fal]
+  notes: Astra wrote the lyrics, Suno made the song, Codex used a Fal key to generate MiniMax H3 video and stitch it together in a few hours.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: lyrics
+      model: gpt-6-astra
+      did: Astra talked through the idea and wrote the lyrics
+      source: https://x.com/venturetwins/status/2107133319020532016
+    - part: song
+      tool: suno
+      did: Codex orchestrated the song and sent the artist to Suno to make and download it
+      source: https://x.com/venturetwins/status/2107133319020532016
+    - part: motion
+      model: minimax-hailuo-3
+      did: Codex used a Fal key to make the video with MiniMax H3 and stitch it together
+      source: https://x.com/venturetwins/status/2107133319020532016
+  answers:
+    - a: |-
+        Chatted with Astra about the idea and had it create the lyrics. 
+
+        Then I had Codex orchestrate the broader song. 
+
+        It sent me to Suno to generate and download the music, and then it used a Fal API key to generate the video (MiniMax H3) and stitch it all together.
+      url: https://x.com/venturetwins/status/2107133319020532016
+evidence: artist-post
+i_am_the_artist: false
+status: listed

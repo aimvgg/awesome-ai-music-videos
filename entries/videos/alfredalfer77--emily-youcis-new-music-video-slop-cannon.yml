@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Emily Youcis new music video (Slop Cannon)
+artist:
+  name: Emily Youcis
+  x: AlfredAlfer77
+video:
+  url: https://x.com/AlfredAlfer77/status/2093885737200459883
+  duration_s: 32
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Complete Slop Cannon generation of the artist's new music video.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

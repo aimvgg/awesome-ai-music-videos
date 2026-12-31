@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank - Regulate (Warren G and Nate Dogg cover)
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2096253605363802315
+  duration_s: 249
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody, mascot]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon]
+  notes: Hank Hill cartoon voice cover of Regulate with King of the Hill style animation made in Slop Cannon; Claude wrote the prompts.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Regulate
+      artist: Warren G ft. Nate Dogg (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: partial
+  text: |
+    "Generate some king of the hill style animated hoes" "Make them have more variety in hair color" "Make one of them kinda ugly"
+evidence: artist-post
+i_am_the_artist: false
+status: listed

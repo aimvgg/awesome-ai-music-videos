@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Gal MV hook with lip-sync (MiniMax Design, H3)
+artist:
+  name: AI Girl's Photo Studio
+  x: AI_GIRL_DESIGN
+video:
+  url: https://x.com/AI_GIRL_DESIGN/status/2089834728773874151
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [minimax-design]
+  notes: 15s gal-style MV hook made in MiniMax Design with its music-video-subtitle-generator skill; images generated there, song made separately.
+audio:
+  tracks:
+    - role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    キラキラきゃぴきゃぴのギャルが、超カワイイ顔とハンドポーズをセットで切り替えながら、曲のリズムに合わせてリップシンク。ギャル騒ぎのような15秒MVフックにして。音楽とアクションに合わせた派手なエフェクトも入れてね。
+evidence: artist-post
+i_am_the_artist: false
+status: listed

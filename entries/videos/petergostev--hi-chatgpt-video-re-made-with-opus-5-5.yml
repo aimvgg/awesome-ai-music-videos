@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hi ChatGPT (video re-made with Opus 5.5)
+artist:
+  name: Peter Gostev
+  x: petergostev
+video:
+  url: https://x.com/petergostev/status/2106088414785225121
+  duration_s: 211
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, gpt-4-5]
+  notes: "Song made over a year earlier: lyrics by GPT-4.5, music by Suno v4; the video was re-made with Opus 5.5."
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v4:
+      from: post
+audio:
+  tracks:
+    - title: Hi ChatGPT
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v4]
+      url: https://www.youtube.com/watch?v=IYt5CJY3QRA
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

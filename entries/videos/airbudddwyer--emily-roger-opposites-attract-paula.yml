@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Emily & Roger - Opposites Attract (Paula Abdul cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2104303030246019188
+  duration_s: 228
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, cartoon]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon]
+  notes: Slop Cannon edition with cartoon characters Emily and Roger.
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2104345281965814077
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Opposites Attract
+      artist: Paula Abdul (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

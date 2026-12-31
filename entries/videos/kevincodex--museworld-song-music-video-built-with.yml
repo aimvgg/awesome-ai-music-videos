@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MuseWorld song music video built with Codex
+artist:
+  name: Kevin
+  x: kevincodex
+video:
+  url: https://x.com/kevincodex/status/2106757628017975589
+  duration_s: 78
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  agent: codex
+  models: [gpt-6-1-sol]
+  notes: Built with Codex alone on GPT-6.1-Sol xhigh for $1.16, paid through a Tempo wallet.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

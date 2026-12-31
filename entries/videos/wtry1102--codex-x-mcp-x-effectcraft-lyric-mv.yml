@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Codex x MCP x EffectCraft lyric MV
+artist:
+  name: WTR
+  x: wtry1102
+video:
+  url: https://x.com/wtry1102/status/2107126498557858173
+  duration_s: 111
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [kinetic-typography, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  agent: codex
+  models: [gpt-6-astra]
+  generators: [effectcraft]
+  notes: Codex with Astra drove EffectCraft (After Effects-compatible app in ArtCraft) over MCP from a character sheet, video footage and an MP3; text and keyframes stay editable.
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

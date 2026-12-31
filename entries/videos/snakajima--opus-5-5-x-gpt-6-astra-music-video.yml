@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 x GPT-6 Astra music video
+artist:
+  name: Satoshi Nakajima @MulmoCast
+  x: snakajima
+video:
+  url: https://x.com/snakajima/status/2109863248552206567
+  duration_s: 31
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, gpt-6-astra]
+  repos: [receptron/jinglescript]
+  notes: Made with Opus 5.5, GPT-6 Astra and JingleScript (open source); song source is a JingleScript JSON (The Entertainer) convertible to MP3 or MIDI.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: The Entertainer
+      role: music
+      source: generated
+      generator: code
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        曲のソースコードはこちら。JingleScript(オープンソース)を使えば、MP3やMIDIへの変換も容易です。CC BY 4.0なので、自由に使っていただいて結構です。
+        https://github.com/receptron/jinglescript/blob/main/examples/piano/the-entertainer.json
+      url: https://x.com/snakajima/status/2109867261674885154
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

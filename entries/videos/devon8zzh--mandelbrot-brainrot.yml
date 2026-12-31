@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Mandelbrot Brainrot
+artist:
+  name: Devon
+  x: Devon8zzh
+video:
+  url: https://x.com/Devon8zzh/status/2109186787570774441
+  duration_s: 380
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  agent: other
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Concept, lyrics and AI art made with an agent called Caesar; music by ElevenLabs Music; video in Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Mandelbrot Brainrot
+      role: music
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Genuinely laid in my bed using the call feature for this one, gave Caesar the production budget and told it Mandelbrot brainrot, right about the wiring and the scaffolding but man it’s like alchemy you toss the right ingredients in and gold or diamonds might just come flying out!
+      url: https://x.com/Devon8zzh/status/2109254489698083083
+evidence: artist-post
+i_am_the_artist: false
+status: listed

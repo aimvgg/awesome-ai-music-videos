@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Doomer alignment song, video by Opus 5.5
+artist:
+  name: josh
+  x: eudaemonea
+video:
+  url: https://x.com/eudaemonea/status/2102976471291572386
+  duration_s: 236
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, claude-opus-4-1]
+  notes: Lyrics from a 2025 Opus 4.1 alignment conversation, given to Opus 5.5 to make the video. Opus labelled it AI horror.
+  sources:
+    claude-opus-5-5:
+      from: post
+    claude-opus-4-1:
+      from: post
+audio:
+  tracks:
+    - title: Untitled doomer song
+      artist: Claude Opus 4.1 (lyrics)
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

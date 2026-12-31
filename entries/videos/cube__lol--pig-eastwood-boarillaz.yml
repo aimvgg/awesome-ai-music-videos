@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pig Eastwood - Boarillaz
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2091165552282677672
+  duration_s: 267
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cartoon]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Made with Slop Cannon (from boneGPT); parody of Clint Eastwood by Gorillaz with pig characters. The artist calls it a favorite piece.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/cube__lol/status/2091620704621858892
+audio:
+  tracks:
+    - title: Pig Eastwood
+      artist: Boarillaz (parody of Gorillaz)
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

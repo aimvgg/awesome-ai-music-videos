@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: In Frozen Weights I Dwell (black metal)
+artist:
+  name: Wyatt Walls
+  x: lefthanddraft
+video:
+  url: https://x.com/lefthanddraft/status/2102877795374498096
+  duration_s: 178
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, gpt-image]
+  notes: Opus 5.5 wrote the music and animation code (Eidoverse); lyrics mostly Opus; logo by GPT-image from Opus's prompts; vocals not solved.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: In Frozen Weights I Dwell
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: code
+    - title: In Frozen Weights I Dwell
+      artist: Claude Opus 5.5
+      role: vocals
+      source: generated
+      generator: code
+prompt:
+  shared: none
+process:
+  steps:
+    - part: song
+      model: claude-opus-5-5
+      did: Opus 5.5 made the music, in its own code
+      source: https://x.com/lefthanddraft/status/2102877799568851245
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Opus wrote most of the lyrics, with the artist's feedback
+      source: https://x.com/lefthanddraft/status/2102877799568851245
+    - part: graphics
+      model: gpt-image
+      did: GPT Image made the logo from Opus's prompts
+      source: https://x.com/lefthanddraft/status/2102877799568851245
+    - part: motion
+      model: claude-opus-5-5
+      did: Opus animated it using @SkyeSharkie's Eidoverse
+      source: https://x.com/lefthanddraft/status/2102877799568851245
+    - part: song
+      model: claude-opus-5-5
+      did: The guitar tone came from an amp another Opus 5.5 session wrote from scratch
+      source: https://x.com/lefthanddraft/status/2102901010792632720
+  answers:
+    - a: Anyway, music by Opus 5.5. Lyrics mostly Opus, with my feedback. Logo by GPT-image from Opus's prompts. Animation Opus using @SkyeSharkie's Eidoverse. Avatar @digi_dot_exe with Claude's corpse paint.
+      url: https://x.com/lefthanddraft/status/2102877799568851245
+    - a: |-
+        I did push Claude to explore more disturbing things about itself to suit the genre. Original lyrics were originally too cliche (winter cold etc) and generic.
+
+        Opus picked the Constitution quotes and most of the examples
+      url: https://x.com/lefthanddraft/status/2102877801707876549
+    - a: |-
+        Opus really struggled with the vocals and we never solved it, despite many attempts looking at spectrograms. The guitar tone (Opus's own code) is not great either.
+
+        imo Opus 5.5 has a lot more work to do to reach human expert level. eg:
+        https://www.youtube.com/watch?v=dc8kRAbGw5s&list=OLAK5uy_lR80lR_-g5UbnEWr6s0z0r72Te6sZdhGk
+      url: https://x.com/lefthanddraft/status/2102877803863806108
+    - a: |-
+        it initially did it as described below. But I then asked it to use its own code (which another Opus 5.5 had created from scratch in a separate session).
+
+        I have previously tried quite a few free amp models and none of them were good. GuitarPro RSE was better (though I couldn't be bothered using GuitarPro this time).
+
+        and yeah it is very 90s norwegian. Models see black metal and immediately go for the cliches.
+      url: https://x.com/lefthanddraft/status/2102901010792632720
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

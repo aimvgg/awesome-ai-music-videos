@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Liquidation Grin
+artist:
+  name: Cryptonic
+  x: Cryptonic_1200
+video:
+  url: https://x.com/Cryptonic_1200/status/2108973450492547538
+  duration_s: 207
+  aspect: 16:9
+kind: [music-video]
+tags: [sloptoberfest]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Sloptoberfest entry; Slop Cannon staff replied in thread.
+audio:
+  tracks:
+    - title: Liquidation grin
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Yugure no Densha (Evening Train) anime music video
+artist:
+  name: なまなり あい
+  x: AiNamanari33743
+video:
+  url: https://x.com/AiNamanari33743/status/2105669431007522970
+  duration_s: 43
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [tapnow]
+  notes: Anime music video made with TapNow for the TapNow CPP program.
+prompt:
+  shared: none
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

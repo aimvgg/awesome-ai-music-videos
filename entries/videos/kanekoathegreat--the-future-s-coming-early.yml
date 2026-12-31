@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Future's Coming Early
+artist:
+  name: KanekoaTheGreat
+  x: KanekoaTheGreat
+video:
+  url: https://x.com/KanekoaTheGreat/status/2109683891317694922
+  duration_s: 297
+  aspect: 9:16
+kind: [music-video]
+tags: [beat-sync, vertical, long-agent-run]
+rating: general
+made_with:
+  method: code-rendered
+  agent: other
+  models: [claude-opus-5-5]
+  notes: Song about SpaceX and Tesla written by the poster and made with Suno; Grok Bot built the video with Opus 5.5 from a folder of photos, cutting every shot to the beat.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: The Future's Coming Early
+      artist: KanekoaTheGreat
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: YMF - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2097312642717159650
+  duration_s: 213
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Rap track by the Cannon Boyz duo posted to boneGPT; Slop Cannon inferred from the @boneGPT tag.
+audio:
+  tracks:
+    - title: YMF
+      artist: Cannon Boyz
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

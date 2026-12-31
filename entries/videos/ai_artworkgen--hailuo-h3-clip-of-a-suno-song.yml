@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hailuo H3 clip of a Suno song
+artist:
+  name: Marco
+  x: ai_artworkgen
+video:
+  url: https://x.com/ai_artworkgen/status/2083955876403040551
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [hailuo-app]
+  notes: "15s clip of a Suno song. Inputs: 15s audio clip, character sheet, booth environment reference, simple prompt with camera cuts at timestamps. Full video linked in a reply."
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled Suno song
+      artist: ai_artworkgen
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: partial
+process:
+  answers:
+    - a: |-
+        Thanks brother. With Hailuo. I actually just uploaded an audio clip of 15 seconds. It didn't seem to want to take the blank video route that SeeDance does. Yeah I literally just provided an mp4 15 second clip, - the character sheet
+        - an environment reference of her in the booth
+        - simple prompt with some camera cuts to timestamps to give it a nice vibe
+         
+        N.B. I've also tested adding the lyrics that she's supposed to lip sync into the prompt as well but to be fair I think the model's so good at audio recognition that we probably don't even need the lyrics!!! Nuts!!
+      url: https://x.com/ai_artworkgen/status/2084521869089116300
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

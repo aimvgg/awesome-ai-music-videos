@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sequel song for lowering p(doom)
+artist:
+  name: Nate Sharpe
+  x: nssharpe
+video:
+  url: https://x.com/nssharpe/status/2103549676234637516
+  duration_s: 140
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Hopeful sequel to a p(doom) song, made with Claude Opus 5.5 and Suno; lyrics linked in a reply.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - artist: Nate Sharpe
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

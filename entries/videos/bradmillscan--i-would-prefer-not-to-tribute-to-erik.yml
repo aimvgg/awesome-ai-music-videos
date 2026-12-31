@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Would Prefer Not To (tribute to Erik Cason)
+artist:
+  name: Brad Mills 🔑⚡️
+  x: bradmillscan
+video:
+  url: https://x.com/bradmillscan/status/2107977271835267528
+  duration_s: 265
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [gpt-6-astra, claude-opus-5-5]
+  generators: [higgsfield]
+  tools: [tesseract]
+  notes: Five days with Astra and Opus 5.5 via the Higgsfield MCP; Suno v6 with ~30 variations; edited in Tesseract CLI across Claude and Codex.
+  sources:
+    claude-opus-5-5:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - title: I Would Prefer Not To
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Thanks to @trymirage as well, this was edited completely in the Tesseract CLI across both Claude and Codex
+      url: https://x.com/bradmillscan/status/2108012894831144979
+people: [Erik Cason]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

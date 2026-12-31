@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Things We Do
+artist:
+  name: Kelly Boesch🏳️‍🌈
+  x: kellyeld
+video:
+  url: https://x.com/kellyeld/status/2107821005142212685
+  duration_s: 199
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image, veo]
+  generators: [midjourney]
+  notes: Midjourney images animated with Veo; lyrics by the artist and song made with Suno.
+  sources:
+    veo:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: The Things We Do
+      artist: Kelly Boesch
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

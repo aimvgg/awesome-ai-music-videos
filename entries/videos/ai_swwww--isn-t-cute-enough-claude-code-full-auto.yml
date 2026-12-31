@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Isn't Cute Enough? (Claude Code full-auto MV)
+artist:
+  name: さわ|AI画像生成で月3桁継続中
+  x: AI_swwww
+video:
+  url: https://x.com/AI_swwww/status/2106489746344358222
+  duration_s: 136
+  aspect: 9:16
+kind: [music-video]
+tags: [beat-sync, kinetic-typography, vertical]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [seedance-2-0, gpt-image, claude]
+  frameworks: [python]
+  generators: [higgsfield]
+  tools: [elevenlabs]
+  notes: "Claude Code ran everything: lyrics, ElevenLabs Music song and voice lines, lyric timing from a transcript, GPT poses, 9 Seedance 2.0 dance clips on Higgsfield, 82 cuts auto-edited in Python."
+  sources:
+    claude-code:
+      from: post
+    claude:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: elevenlabs
+    - role: voiceover
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

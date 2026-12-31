@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rare Earth (techno remix) by Robot Ninja Apocalypse
+artist:
+  name: Jade Q Wang
+  x: qiqing
+video:
+  url: https://x.com/qiqing/status/2104241160487338005
+  duration_s: 130
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, retro]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, nano-banana-pro, seedance-2-5]
+  frameworks: [javascript]
+  generators: [cloudflare-workers-ai]
+  notes: Suno techno cover of her 2011 recording with her voice model. Opus 5.5 chose among ~10 models via Cloudflare API; JavaScript-forward art style; DDR-optimized; 17 revisions.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/qiqing/status/2104314652138393756
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: reply
+      url: https://x.com/qiqing/status/2104314652138393756
+    suno:
+      from: reply
+      url: https://x.com/qiqing/status/2104241169983242647
+audio:
+  tracks:
+    - title: Rare Earth
+      artist: Robot Ninja Apocalypse
+      role: music
+      source: generated
+      generator: suno
+    - title: Rare Earth
+      artist: Jade Wang
+      role: vocals
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: song
+      tool: suno
+      did: Suno made a techno cover of the 2011 recording, then a model of the singer's voice to sing it back in
+      source: https://x.com/qiqing/status/2104241169983242647
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus 5.5 got a reworked P(doom) prompt and API access to every model on Cloudflare, and chose who did what
+      source: https://x.com/qiqing/status/2104241169983242647
+    - part: stills
+      did: Opus made reference images in one image model, judged them good but not great, and switched to another
+      source: https://x.com/qiqing/status/2104241169983242647
+  answers:
+    - a: |-
+        Implementation Details:
+
+        Audio: I had Suno make a techno cover of my 2011 recording, then make a model of my voice and add my voice back in. Suno’s voice model of me has managed to capture some of my weird little imperfections in my singing even if it’s not exact.
+
+        Video: I used a modified version of @donaldjewkes  prompt, except I gave Opus 5.5 access to the full buffet of models available on Cloudflare via API, told them I trust their judgement on who’s good at what, and they made the implementation decisions.
+
+        I was impressed with the way Opus 5.5 would generate some reference images in one image gen model, decide that they were good but not great, and then use a different one. And I didn't have participate in that decision nor set up dozens of API keys in anticipation of this. And my Cloudflare dashboard shows usage across ten different models.
+
+        https://developers.cloudflare.com/ai/models/
+      url: https://x.com/qiqing/status/2104241169983242647
+    - a: |-
+        I gave Claude Code cloud a Cloudflare API key, and said, you have plenty of credits and access to the whole buffet. Have at it bro. 
+
+        And I saw Claude generate something with Nano Banana Pro, decided it wasn't as ideal for the style they wanted, switch to Seedance 2.5, try something with Grok, and took their favorite.
+
+        The invoice says 10 different models are used under the hood.
+      url: https://x.com/qiqing/status/2104314652138393756
+evidence: artist-post
+i_am_the_artist: false
+status: listed

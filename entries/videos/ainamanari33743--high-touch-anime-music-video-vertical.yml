@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: High Touch (anime music video, vertical)
+artist:
+  name: なまなり あい
+  x: AiNamanari33743
+video:
+  url: https://x.com/AiNamanari33743/status/2096913272184406083
+  duration_s: 97
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, anime-style, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3-max]
+  generators: [oiioii]
+  notes: First vertical full-song anime MV; MiniMax H3 Max in OiiOii used for part of the production.
+audio:
+  tracks:
+    - title: ハイタッチ
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

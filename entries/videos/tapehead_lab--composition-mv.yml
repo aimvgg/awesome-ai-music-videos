@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: composition (MV)
+artist:
+  name: tapehead.lab
+  x: tapehead_Lab
+video:
+  url: https://x.com/tapehead_Lab/status/2085304883847258179
+  duration_s: 107
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3, midjourney-image]
+  generators: [midjourney]
+  notes: Music by Suno, visuals by Midjourney, video generation by MiniMax H3. The artist also posted the full MV on YouTube.
+  sources:
+    midjourney:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: composition
+      role: music
+      source: generated
+      generator: suno
+      url: https://youtu.be/E_H29OtrY-U
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

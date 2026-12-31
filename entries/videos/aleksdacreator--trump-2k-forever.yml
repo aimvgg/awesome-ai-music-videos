@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: TRUMP / 2K FOREVER
+artist:
+  name: Aleksandr Da Creator 🇺🇸👌🏼
+  x: AleksDaCreator
+video:
+  url: https://x.com/AleksDaCreator/status/2096639836354494712
+  duration_s: 104
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video titled TRUMP / 2K FOREVER.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+people: [Donald Trump]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

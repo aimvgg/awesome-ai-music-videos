@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anime with Claude-written lyrics and Suno song
+artist:
+  name: るい
+  x: ruinolab
+video:
+  url: https://x.com/ruinolab/status/2103120880796873091
+  duration_s: 50
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, kinetic-typography, anime-style]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, minimax-hailuo-3]
+  notes: Given only character settings, Claude directed ~40 beat-level cuts (generated with MiniMax H3, every frame reviewed), wrote lyrics and the Suno prompt, and made lyric motion and effects.
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Opus 5.5 (lyrics)
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        Claudeがやったこと
+        拍単位のカット割り約40本（1本あたり4~7分）を生成して全コマ見て採否、作詞とSunoへの指示、文字の動きと質感はClaude作
+      url: https://x.com/ruinolab/status/2103135617567924603
+evidence: artist-post
+i_am_the_artist: false
+status: listed

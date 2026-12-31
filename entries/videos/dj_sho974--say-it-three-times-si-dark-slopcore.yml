@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Say it three times (SI Dark Slopcore)
+artist:
+  name: DJ SHO
+  x: DJ_SHO974
+video:
+  url: https://x.com/DJ_SHO974/status/2108881443976040517
+  duration_s: 232
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, gpt-image-2-5, wan-3-0]
+  generators: [higgsfield]
+  notes: "Song by Suno V6; Claude Opus 5.5 with Wan 3.0 and GPT Image 2.5 on Higgsfield. Concept: a forgotten model found on a torrent."
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/DJ_SHO974/status/2109236808038916448
+    claude-opus-5-5:
+      from: post
+    wan-3-0:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - title: Say it three times
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Thanks. You need claude code with opus 5.5 and a video generative ai if possible
+      url: https://x.com/DJ_SHO974/status/2109236808038916448
+evidence: artist-post
+i_am_the_artist: false
+status: listed

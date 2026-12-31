@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Suno song turned into an OiiOii music video
+artist:
+  name: kold Coffee
+  x: sipteaandcoffee
+video:
+  url: https://x.com/sipteaandcoffee/status/2090734265273303327
+  duration_s: 42
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [oiioii]
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

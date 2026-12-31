@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Directed by Muse Wonder in the Slop Cannon
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2109696019810173035
+  duration_s: 114
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [muse-wonder]
+  generators: [slop-cannon]
+  notes: Video directed by the Muse Wonder model inside Slop Cannon; quotes the Muse Wonder announcement.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+inferred: [entry]
+unknown: [made_with.models, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

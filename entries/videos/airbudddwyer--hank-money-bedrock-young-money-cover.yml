@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Money - Bedrock (Young Money cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2103900547460088236
+  duration_s: 288
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, cartoon, mascot, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon]
+  notes: AI cover with cartoon character Hank Hill made with Slop Cannon, which Claude drove; asked how every part came out right, the artist answered that Claude did it.
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2103903692961542301
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Bedrock
+      artist: Young Money (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - q: Bro what how did you get every part perfect
+      q_url: https://x.com/boneGPT/status/2103903258288832898
+      a: Claude just be doin that
+      url: https://x.com/AirBuddDwyer/status/2103903692961542301
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

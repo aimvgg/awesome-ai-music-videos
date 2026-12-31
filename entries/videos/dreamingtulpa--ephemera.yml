@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ephemera
+artist:
+  name: Dreaming Tulpa 🥓👑
+  x: dreamingtulpa
+video:
+  url: https://x.com/dreamingtulpa/status/2095059812488745426
+  duration_s: 245
+  aspect: other
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist built an agent-driven pipeline to make a music video from conversation while keeping it fine-tunable; next project in the works. Song on Spotify.
+audio:
+  tracks:
+    - title: Ephemera
+      role: music
+      url: https://open.spotify.com/track/2dlohmovReGlfEo97v3Dwl?si=63bde0b90ae24e15
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        god this project took way longer than i'm comfortably to admit 😂
+
+        with agentic this and agentic that, i was wondering if i could whip up a music video entirely from just conversing with an agent while still making it possible to fine tune the end result to my liking
+      url: https://x.com/dreamingtulpa/status/2095059817731698878
+inferred: [made_with.method]
+unknown: [made_with.agent, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

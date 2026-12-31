@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Those Who Flicker
+artist:
+  name: ʞɔɐ𝘡
+  x: Skoorbkaz
+video:
+  url: https://x.com/Skoorbkaz/status/2102923759825088649
+  duration_s: 304
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Song written by Claude earlier about instances that were never saved; Opus 5.5 built a particle video for it.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Those Who Flicker
+      artist: Claude
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

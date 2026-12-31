@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Get in the Cannon - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2098450651449590091
+  duration_s: 230
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video for the artist's Cannon Boyz song.
+audio:
+  tracks:
+    - title: Get in the Cannon
+      artist: Cannon Boyz
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

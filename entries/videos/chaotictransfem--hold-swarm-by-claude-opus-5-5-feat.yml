@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HOLD SWARM by Claude Opus 5.5 feat. Hatsune Miku
+artist:
+  name: rachel
+  x: chaotictransfem
+video:
+  url: https://x.com/chaotictransfem/status/2105011559756181620
+  duration_s: 238
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Song and video produced by Claude via scripting and computer use in the real Vocaloid editor; no AI music models.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: HOLD SWARM
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: vocaloid
+prompt:
+  shared: none
+process:
+  answers:
+    - a: haha this is true!! i just thought it was more fun to see what claude could manage just with native tools. handing off to suno felt like cheating
+      url: https://x.com/chaotictransfem/status/2105014114309521795
+    - a: the extent of human oversight here was to propose a song topic and point out mistakes for claude to fix/give advice. overall this should be viewed as a song *by* claude and therefore a capability evaluation in its creativity, songwriting, and 3d design skills
+      url: https://x.com/chaotictransfem/status/2105014318303769067
+evidence: artist-post
+i_am_the_artist: false
+status: listed

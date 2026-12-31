@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video on how to optimize CUDA kernels
+artist:
+  name: Elliot Arledge
+  x: elliotarledge
+video:
+  url: https://x.com/elliotarledge/status/2104096029847277687
+  duration_s: 190
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: One-shot by Opus 5.5, which wrote the lyrics and made the song with ACE-Step 1.5 on a local 3090.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: CUDA kernels song
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: ace-step
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

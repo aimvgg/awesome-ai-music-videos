@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hosanna
+artist:
+  name: Chris
+  x: ChrisGPT
+video:
+  url: https://x.com/ChrisGPT/status/2109570757579649086
+  duration_s: 76
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-fable-5-5]
+  frameworks: [threejs]
+  tools: [elevenlabs]
+  notes: Fable 5.5 wrote a religious musical introducing itself; Suno for music, ElevenLabs for vocals, Three.js video synced to the whole song.
+  sources:
+    claude-fable-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Hosanna
+      artist: Fable 5.5
+      role: music
+      source: generated
+      generator: suno
+    - title: Hosanna
+      artist: Fable 5.5
+      role: vocals
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+process:
+  answers:
+    - q: i doubt this is fable 5.5
+      q_url: https://x.com/argofowl/status/2109585415225434191
+      a: It is indeed fable 5.5
+      url: https://x.com/ChrisGPT/status/2109691617393496337
+evidence: artist-post
+i_am_the_artist: false
+status: listed

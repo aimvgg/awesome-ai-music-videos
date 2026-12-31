@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: No Flockin - Project Bobby
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2099003394333536471
+  duration_s: 165
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, mascot, parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Bobby Hill cartoon voice performing 'No Flockin', made with Slop Cannon at slop.cc, the artist says; the song is Kodak Black's 2014 single.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/boneGPT/status/2099172868273688968
+audio:
+  tracks:
+    - title: No Flockin
+      artist: Project Bobby (AI cartoon voice)
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - q: What u use to make it
+      q_url: https://x.com/trumpmagalady24/status/2099104539773227373
+      a: made w the slopcannon at https://slop.cc
+      url: https://x.com/boneGPT/status/2099172868273688968
+evidence: artist-post
+i_am_the_artist: false
+status: listed

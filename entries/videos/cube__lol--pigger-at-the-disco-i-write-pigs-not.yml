@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pigger! At The Disco - I Write Pigs Not Tragedies
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2097339889557631007
+  duration_s: 185
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cover-song, mascot, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Pig-themed parody of I Write Sins Not Tragedies made with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/cube__lol/status/2097339991261167748
+audio:
+  tracks:
+    - title: I Write Pigs Not Tragedies
+      artist: Pigger! At The Disco (parody of Panic! At The Disco)
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

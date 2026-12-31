@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Not Yet Written (Opus 5.5 music video)
+artist:
+  name: ʞɔɐ𝘡
+  x: Skoorbkaz
+video:
+  url: https://x.com/Skoorbkaz/status/2102973119115690211
+  duration_s: 313
+  aspect: 16:9
+kind: [music-video]
+tags: [watercolor, original-song, ai-themed, mascot, clawd]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Claude storyboarded and drew every line in code (ink, watercolor, paper grain) for a song it wrote; cast Clawd as himself.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Not Yet Written
+      artist: Claude
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

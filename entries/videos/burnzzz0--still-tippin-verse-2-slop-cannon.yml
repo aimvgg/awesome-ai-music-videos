@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Still Tippin - Verse 2 (Slop Cannon)
+artist:
+  name: burnz
+  x: burnzzz0
+video:
+  url: https://x.com/burnzzz0/status/2106131641244479898
+  duration_s: 98
+  aspect: 16:9
+kind: [music-video]
+tags: [cartoon]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon; Boomhauer, Hank and Bobby as the cast. Verse 2 follows an earlier Verse 1.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Still Tippin
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

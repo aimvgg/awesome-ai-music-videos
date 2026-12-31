@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 code motion graphics music video
+artist:
+  name: theWEVR
+  x: thewevr
+video:
+  url: https://x.com/thewevr/status/2106772719614234885
+  duration_s: 200
+  aspect: 16:9
+kind: [music-video, motion-graphics]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  notes: Claude Code spent about 2 hours, 2% of weekly quota on the $100 plan; given a song, a repo and a prompt.
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: existing
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

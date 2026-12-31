@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 music video from old material
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2103330749495787928
+  duration_s: 289
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 made a music video from the poster's old material; a reply says it used Suno v6 mini.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/jtevesobs/status/2103333639849484411
+    suno-v6:
+      from: reply
+      url: https://x.com/jtevesobs/status/2103333639849484411
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

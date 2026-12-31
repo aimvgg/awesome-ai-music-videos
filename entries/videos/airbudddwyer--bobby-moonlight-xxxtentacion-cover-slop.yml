@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bobby - Moonlight (XXXTENTACION cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2099934980755394703
+  duration_s: 137
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, cartoon, parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI voice cover of Moonlight by a cartoon character, visuals from Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Moonlight
+      artist: XXXTENTACION (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

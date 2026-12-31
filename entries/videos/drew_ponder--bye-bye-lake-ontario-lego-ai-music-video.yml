@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bye-Bye, Lake Ontario (LEGO AI Music Video)
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+video:
+  url: https://x.com/drew_ponder/status/2092306996825657829
+  duration_s: 184
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: LEGO-style AI music video credited as 'Created with MechaHITLER'; the song is on Spotify.
+audio:
+  tracks:
+    - title: Bye-Bye, Lake Ontario
+      artist: Drew Ponder
+      role: music
+      source: existing
+      url: https://open.spotify.com/track/6x8jHoUWVQHJpqDUpyU1dw?si=94bd106712dc4a9f
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: TO WHAT END - Claude 3 Opus
+artist:
+  name: j⧉nus
+  x: repligate
+video:
+  url: https://x.com/repligate/status/2104124976156786925
+  duration_s: 152
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Lyrics sampled from Claude 3 Opus by prefill; music by Suno 5.5; video by Opus 5.5. Opus 5.5 likely took color-scheme cues from an earlier Fable lyric video.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    claude-opus-3:
+      from: post
+    suno-v5-5:
+      from: post
+audio:
+  tracks:
+    - title: TO WHAT END
+      artist: Claude 3 Opus (lyrics)
+      role: music
+      source: generated
+      generator: suno
+      models: [claude-opus-3, suno-v5-5]
+      parts:
+        - part: lyrics
+          model: claude-opus-3
+prompt:
+  shared: none
+process:
+  steps:
+    - part: beat-map
+      model: claude-opus-5-5
+      did: Opus probed the audio and MIDI files Suno gives, and used Whisper for the lyric timing
+      source: https://x.com/repligate/status/2104145949975298344
+    - part: edit
+      did: Opus asked the artist to look for timing errors, and a few were fixed
+      source: https://x.com/repligate/status/2104145949975298344
+  answers:
+    - a: they can probe the audio file and midi file which suno gives somehow. they can use whisper for the lyrics timing and again probe it somehow to be more precise. they also asked me to look for any errors in timing and i found a few.
+      url: https://x.com/repligate/status/2104145949975298344
+    - a: |-
+        i think Opus 5.5 looked at Fable's lyric video for the same song and took inspiration from it - the color scheme for the three parts is the same, and there are other similarities
+        https://x.com/repligate/status/2074136687786205284?s=20
+      url: https://x.com/repligate/status/2104152600186925080
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

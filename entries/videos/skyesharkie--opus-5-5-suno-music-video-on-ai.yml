@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 Suno music video on AI discourse
+artist:
+  name: Utah teapot 🫖
+  x: SkyeSharkie
+video:
+  url: https://x.com/SkyeSharkie/status/2105967770592792906
+  duration_s: 329
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  tools: [blender]
+  notes: Opus 5.5 reflected on AI political discourse for a Suno track using eidoverse-video and Blender; poster did not direct the story.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: "contact sheet and spectrogram for showing models without video input:"
+      url: https://x.com/SkyeSharkie/status/2105968218661961833
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

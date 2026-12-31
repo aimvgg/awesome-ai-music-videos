@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 semi-based music video
+artist:
+  name: Kian Kyars
+  x: neuralkian
+video:
+  url: https://x.com/neuralkian/status/2106481451797823920
+  duration_s: 217
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Posted as a reply to @claudeai; inspired by an Elliot Arledge video.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

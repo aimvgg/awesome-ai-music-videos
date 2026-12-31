@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Ridin Spinners (Three 6 Mafia cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2101367878243021124
+  duration_s: 250
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, cartoon, mascot, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI cover with cartoon character Hank Hill, made with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Ridin' Spinners
+      artist: Three 6 Mafia (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "SLOPHOUSE ROCK presents: I'm Just A Bot"
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2100260063424163999
+  duration_s: 156
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, one-prompt, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Schoolhouse Rock style parody of I'm Just a Bill; one-shot in Slop Cannon, song by Suno 6.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/boneGPT/status/2100261505811824920
+    suno:
+      from: reply
+      url: https://x.com/boneGPT/status/2100607339229295029
+    suno-v6:
+      from: reply
+      url: https://x.com/boneGPT/status/2100607339229295029
+audio:
+  tracks:
+    - title: I'm Just A Bot
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

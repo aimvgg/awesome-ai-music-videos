@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pachelbel's Canon in D, music video drawn in JavaScript
+artist:
+  name: Kevin Ngo
+  x: kevin_t_ngo
+video:
+  url: https://x.com/kevin_t_ngo/status/2106446696821747953
+  duration_s: 226
+  aspect: 1:1
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [javascript]
+  notes: Opus 5.5 drew every frame with JavaScript for Pachelbel's Canon in D.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Canon in D
+      artist: Pachelbel
+      role: music
+      source: existing
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

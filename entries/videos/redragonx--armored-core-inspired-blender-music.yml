@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Armored Core inspired Blender music video
+artist:
+  name: NΞON PHOΞNIX
+  x: RedragonX
+video:
+  url: https://x.com/RedragonX/status/2106243570445476270
+  duration_s: 137
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  tools: [blender]
+  notes: Music video built in Blender with Opus 5.5, inspired by Armored Core; the full version was still rendering.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

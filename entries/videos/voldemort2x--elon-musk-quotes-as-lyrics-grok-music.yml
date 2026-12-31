@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Elon Musk quotes as lyrics, Grok music video
+artist:
+  name: SPACELESS
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2091259876756324809
+  duration_s: 305
+  aspect: other
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: The artist made the song from Musk's quotes; Grok made the music video.
+audio:
+  tracks:
+    - title: Untitled song from Musk quotes
+      artist: SPACELESS
+      role: music
+      source: generated
+prompt:
+  shared: none
+people: [Elon Musk]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

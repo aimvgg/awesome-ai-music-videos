@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Faint (Linkin Park lyric video, Opus 5.5)
+artist:
+  name: yedoost
+  x: iyedoost
+video:
+  url: https://x.com/iyedoost/status/2104272184067686546
+  duration_s: 163
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 built a lyric video for Linkin Park's Faint in a couple of hours.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Faint
+      artist: Linkin Park
+      role: music
+      source: existing
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

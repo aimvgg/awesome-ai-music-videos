@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Byrne Hobart: Suno song with Sonnet 5.5 video"
+artist:
+  name: Byrne Hobart
+  x: ByrneHobart
+video:
+  url: https://x.com/ByrneHobart/status/2103235917544927291
+  duration_s: 222
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-sonnet-5-5, gpt-6-astra]
+  notes: Concept by the artist, lyrics mostly by Astra, music by Suno, video by Sonnet 5.5 using a borrowed prompt.
+  sources:
+    claude-sonnet-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: partial
+  text: |
+    I've included an MP4 file and an original link to a video that is called "Claude Pop." It's a pop song that is about increasing rate of progress and the experience of the singularity approaching.
+
+    I want you to independently do an end-to-end complete pass on making an updated version of this video. Use the exact same audio track and think and feel very deeply about what is the best way to visually represent all of the lyrics on screen. You do not need to anchor to the current style, you can do truly anything that you think might best let you visually express yourself, including abstract motion
+process:
+  prompt_post: https://x.com/donaldjewkes/status/2102801469976248500
+unknown: [process.prompts]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

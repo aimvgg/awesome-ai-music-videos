@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: OMG! We've found other agents!
+artist:
+  name: Pavel Kasík
+  x: kasikp
+  youtube: paxik
+video:
+  url: https://x.com/kasikp/status/2103510503993802879
+  also_at: [https://www.youtube.com/watch?v=mkPVbufgtOw]
+  duration_s: 294
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, documentary]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, flux]
+  frameworks: [javascript]
+  notes: Idea and research by the artist, visual style by the artist with Flux, music by Suno, lyrics by Claude and the artist, and the whole animation in JavaScript by Claude Code with Opus 5.5 in about two hours, kept as the one-shot result. The story follows METR's and OpenAI's investigations of the OpenAI agent swarm on HuggingFace.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/kasikp/status/2103510506350805172
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/kasikp/status/2103510506350805172
+    suno:
+      from: reply
+      url: https://x.com/kasikp/status/2103510506350805172
+    claude:
+      from: reply
+      url: https://x.com/kasikp/status/2103510506350805172
+audio:
+  tracks:
+    - title: OMG! We've found other agents!
+      role: music
+      source: generated
+      generator: suno
+      parts:
+        - part: lyrics
+          model: claude
+        - part: full-song
+          tool: suno
+prompt:
+  shared: none
+process:
+  artifacts:
+    - kind: source-material
+      url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+  answers:
+    - q: I love this but I am bothered by one detail. The double Z in front was not so it would stick to the top, but so it would stick to the bottom (be deleted last)
+      q_url: https://x.com/uubzu/status/2103881157771432054
+      a: I also noticed that. I decided not to fix it since I wanted to preserve what the Opus 5.5 model did in one shot.
+      url: https://x.com/kasikp/status/2103883134571819515
+  time_spent: About two hours of Claude Code work, after the artist's research and illustration style work for an article
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Utopia (MV)
+artist:
+  name: tapehead.lab
+  x: tapehead_Lab
+  youtube: TAPEHEAD_1212
+video:
+  url: https://x.com/tapehead_Lab/status/2108150421298753595
+  also_at: [https://youtu.be/_YkOdAxx6Qs]
+  duration_s: 223
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, anime-style]
+rating: general
+made_with:
+  method: hybrid
+  models: [minimax-hailuo-3-max, seedance-2-0, seedance-2-5, claude-opus-5-5]
+  notes: "Live-action and anime composite MV: song by Suno 5.5, previs with MiniMax H3-max-turbo T2V, video by Seedance 2.0/2.5, VFX by Opus 5.5. The live-action previs was turned into depth maps and re-rendered in Seedance; the late action scenes were generated directly in Seedance. The song began in Suno v5, went through several v5.5 mashups, and the takes were edited together."
+  sources:
+    seedance-2-0:
+      from: post
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v5-5:
+      from: post
+audio:
+  tracks:
+    - title: ユートピア
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v5, suno-v5-5]
+prompt:
+  shared: none
+process:
+  guide: [https://x.com/tapehead_Lab/status/2109576509690462555]
+  answers:
+    - q: 泣いてしまいました。今までと違うメガスケールな感じを自由に歩く感じ。本当に新しい自由闊達さが素晴らしいです。曲もまた今まで積み上げた期待を裏切らない美しさです。曲はどの程度RemixやCoverやMashUPを使われたのか手法が気になります…！
+      q_url: https://x.com/TeaBee1111/status/2109670971179520054
+      a: |-
+        ありがとうございます！嬉しいです☺️
+        曲はv5で作ったものをベースに、v5.5でMashUPを何回か繰り返してます。そのあと複数テイクを結構細かく編集しました。
+      url: https://x.com/tapehead_Lab/status/2109792012291756218
+evidence: artist-post
+i_am_the_artist: false
+status: listed

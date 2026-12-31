@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 90s street culture anime MV (MiniMax Design)
+artist:
+  name: Sarah
+  x: SyntheSarah
+video:
+  url: https://x.com/SyntheSarah/status/2090293524050719143
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, kinetic-typography]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [minimax-design]
+  notes: Streetwear anime MV blending manga panels, poster walls and bold typography, made with MiniMax Design using H3.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

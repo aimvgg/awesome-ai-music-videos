@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: a timeless story (Slop Cannon)
+artist:
+  name: burnz
+  x: burnzzz0
+video:
+  url: https://x.com/burnzzz0/status/2103121358968230201
+  duration_s: 64
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Replies say made with Slop Cannon; other replies reference Alexandr Wang, Mark Zuckerberg and Muse. 417k views.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/burnzzz0/status/2103121470721503443
+prompt:
+  shared: none
+people: [Alexandr Wang]
+inferred: [entry]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

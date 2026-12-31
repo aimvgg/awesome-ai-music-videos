@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Plate tectonics and continental drift
+artist:
+  name: Kevin Ngo
+  x: kevin_t_ngo
+video:
+  url: https://x.com/kevin_t_ngo/status/2108208479358026208
+  duration_s: 141
+  aspect: 1:1
+kind: [music-video]
+tags: [documentary, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [python, blender-python]
+  tools: [blender]
+  notes: Animated in Python, rendered in Blender; made with Claude Opus 5.5 and Suno v6.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

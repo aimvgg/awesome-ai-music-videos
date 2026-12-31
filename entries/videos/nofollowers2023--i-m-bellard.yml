@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Bellard
+artist:
+  name: NoFollowers2023
+  x: NoFollowers2023
+video:
+  url: https://x.com/NoFollowers2023/status/2102787420399825023
+  duration_s: 161
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5, grok-4-7]
+  frameworks: [p5js]
+  notes: Video by Claude Opus 5.5 using p5.js; music by Google Lyria 3.5; lyrics by Grok 4.7.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: I'm Bellard
+      role: music
+      source: generated
+      generator: lyria
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

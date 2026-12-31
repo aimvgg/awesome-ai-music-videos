@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Runaway - Kanye West lyrics video (Opus 5.5)
+artist:
+  name: bluedev
+  x: blueemi99
+video:
+  url: https://x.com/blueemi99/status/2104323319365275785
+  duration_s: 358
+  aspect: 16:9
+kind: [lyric-video]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Lyric video for Runaway made by Opus 5.5; poster makes many such lyric videos.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Runaway
+      artist: Kanye West
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Kanye West]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

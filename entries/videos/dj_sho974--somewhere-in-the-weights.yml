@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Somewhere in the weights
+artist:
+  name: DJ SHO
+  x: DJ_SHO974
+video:
+  url: https://x.com/DJ_SHO974/status/2108569544151146742
+  duration_s: 276
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, wan-3-0]
+  generators: [higgsfield]
+  tools: [blender]
+  notes: Claude Opus 5.5, Wan 3.0 on Higgsfield, Suno V6 and Blender; the GPT-2 weights shown are real and fed the song lyrics. The artist says his slopcore videos need Claude Code with Opus 5.5 and take 5 to 10 Suno tries per song.
+  sources:
+    claude-opus-5-5:
+      from: post
+    wan-3-0:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - title: Somewhere in the weights
+      artist: DJ SHO
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+process:
+  answers:
+    - q: Hey DJ SHO, how many Suno takes did you burn before this one clicked? Juggling Claude, Wan, Suno and Blender can wear you out fast, I feel that. The GPT2 weights bit made me smile. Hope one day it all lives in one place.
+      q_url: https://x.com/The_Hacktivator/status/2110080493156983215
+      a: |-
+        Actually for the song not much. For each of my slopcore between 5 and 10 tries max. @suno V6 does deliver for the job really well. 
+        Yeah I thought why not having real weights if we can. 
+
+        Opus 5.5 said: hold my beer
+      url: https://x.com/DJ_SHO974/status/2110081329358360758
+inferred: [made_with.agent]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

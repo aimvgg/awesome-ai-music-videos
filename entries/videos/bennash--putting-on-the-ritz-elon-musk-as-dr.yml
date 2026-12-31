@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Putting on the Ritz (Elon Musk as Dr. Frankenstein)
+artist:
+  name: Ben Nash
+  x: bennash
+video:
+  url: https://x.com/bennash/status/2093769318806749668
+  duration_s: 119
+  aspect: 16:9
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Made with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Putting on the Ritz
+      role: music
+prompt:
+  shared: none
+people: [Elon Musk, Jelly Roll]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

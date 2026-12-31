@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: PC-98 style remake on Donald's workflow
+artist:
+  name: Pleometric
+  x: pleometric
+video:
+  url: https://x.com/pleometric/status/2103082510607610023
+  duration_s: 157
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, kinetic-typography, retro, one-prompt, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  notes: Same workflow as the donaldjewkes video with small changes and the artist's PC-98 gallery; a video model supplies complex scenes, Claude composites, adds typography and beat-matches.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: partial
+process:
+  answers:
+    - a: Basically the same prompt he used with some minor modifications and pointing Opus to my pc-98 image gallery
+      url: https://x.com/pleometric/status/2103083611545051240
+    - a: |-
+        for this workflow, both here and in Donald's original, the model is doing three things.
+
+        First, it's generating assets with models and essentially "tracing" over generated references. It's using them to understand motion and sometimes it's just a generative output.
+
+        Then it's compositing these into a scene and finally, it's overlaying the typography work and beat matching.
+      url: https://x.com/pleometric/status/2103096167013728621
+    - a: Donald’s workflow is an orchestration of SD2.5 outputs for motion reference and in some cases just straight up a filter pass on top of it. The pure code animations have a notably different look, which in here you can see in the typography work
+      url: https://x.com/pleometric/status/2103107138545738048
+inferred: [made_with.models]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Kid's doodles turned into a music video (Opus 5.5)
+artist:
+  name: Coolbat
+  x: coolbat1999
+video:
+  url: https://x.com/coolbat1999/status/2103127192591065595
+  duration_s: 227
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 turned a child's drawings into animated MV in two conversations.
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

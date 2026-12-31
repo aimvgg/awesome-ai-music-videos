@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: fuck a pitch man
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2109309429212701127
+  duration_s: 118
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Lyric post turned into a Slop Cannon video.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/boneGPT/status/2109310028096413979
+prompt:
+  shared: none
+unknown: [made_with.models, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

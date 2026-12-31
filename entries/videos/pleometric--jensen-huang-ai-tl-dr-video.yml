@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jensen Huang AI tl;dr video
+artist:
+  name: Pleometric
+  x: pleometric
+video:
+  url: https://x.com/pleometric/status/2044848640473092418
+  duration_s: 33
+  aspect: 1:1
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Credited to the poster; the original may be by @arankomatsuzaki.
+prompt:
+  shared: none
+people: [Jensen Huang]
+inferred: [entry, artist]
+unknown: [audio.tracks, made_with.generators, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

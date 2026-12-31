@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Blade Runner style MiniMax H3 local music video test
+artist:
+  name: Alex
+  x: alexfredo87
+video:
+  url: https://x.com/alexfredo87/status/2086509099550736632
+  duration_s: 256
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  repos: [NikoDemon80/ComfyUI-H3-Motion-Context]
+  tools: [comfyui]
+  notes: Local MiniMax H3 with a 4-step Turbo LoRA at 480p via ComfyUI; aiming at a one-click workflow for whole music videos.
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Yes, I’m using ComfyUI. You can use this script for now it works pretty well https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context
+      url: https://x.com/alexfredo87/status/2086523406590058512
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

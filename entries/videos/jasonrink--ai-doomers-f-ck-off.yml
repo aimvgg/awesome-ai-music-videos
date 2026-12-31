@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI Doomers, F**CK OFF!
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2101370714582331506
+  duration_s: 203
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  notes: Industrial metal music video with music from Suno and video from Seedance 2.5, protesting compute caps and safety enforcement.
+  sources:
+    seedance-2-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: AI Doomers, F**CK OFF!
+      artist: Jason Rink
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

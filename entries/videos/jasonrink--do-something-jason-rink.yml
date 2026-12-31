@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Do Something! (Jason Rink)
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2090459871925694642
+  duration_s: 192
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, original-song]
+rating: general
+made_with:
+  method: generative
+  agent: claude-code
+  models: [claude]
+  generators: [slop-cannon]
+  notes: Made in a couple of hours with Slop Cannon run by Claude Code; two shots re-rolled manually and a few shots reused from Episode 2 as b-roll.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/JasonRink/status/2090466437680763079
+    claude:
+      from: reply
+      url: https://x.com/JasonRink/status/2090466437680763079
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Do Something!
+      artist: Jason Rink
+      role: music
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Yes. All Slop Cannon produced except 2 shots I re-rolled manually and I ended up just pulling a few shots from Episode 2 as b-roll to cover some edits, shots that weren't great. Used Claude Code to run Slop Cannon.
+      url: https://x.com/JasonRink/status/2090466437680763079
+people: [Will Stancil]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

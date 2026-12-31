@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DJ NPC - Embrace the Slop [Slop Cannon edition]
+artist:
+  name: JB
+  x: jbro_1776
+video:
+  url: https://x.com/jbro_1776/status/2101519436125475303
+  duration_s: 292
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon edition video for the track Embrace the Slop by DJ NPC.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Embrace the Slop
+      artist: DJ NPC
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

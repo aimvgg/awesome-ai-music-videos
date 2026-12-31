@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Gothic dark fantasy anime MV (MiniMax Design)
+artist:
+  name: Gilbert Odera | Your AI Plug
+  x: yourPlugAI
+video:
+  url: https://x.com/yourPlugAI/status/2090710705406189919
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video, motion-graphics]
+tags: [anime-style, kinetic-typography, one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [minimax-design]
+  notes: One-line MV concept given to MiniMax Design, whose agent built the full prompt and typography; rendered with MiniMax H3. 15 seconds.
+audio:
+  tracks:
+    - title: Orchestral dark trap
+      role: music
+      source: generated
+prompt:
+  shared: full
+  text: |
+    Generate a 15-second dark fantasy gothic MV in the style of anime characters, stained glass ruins, vintage alchemy sketchbooks, film grain, faded parchment, gold and deep crimson color scheme, English ornate dynamic serif font, orchestral dark trap rhythm
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

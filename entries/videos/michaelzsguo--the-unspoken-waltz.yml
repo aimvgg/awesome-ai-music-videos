@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Unspoken Waltz (不说出口的华尔兹)
+artist:
+  name: Michael Guo
+  x: Michaelzsguo
+video:
+  url: https://x.com/Michaelzsguo/status/2108759419995422977
+  duration_s: 216
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, minimax-hailuo-3]
+  notes: Song generated with open model YuE2; visuals made afterwards by Opus 5.5 driving a local MiniMax H3. Opus also changed the meter from 6/8 to 3/4.
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/Michaelzsguo/status/2108872680921305270
+audio:
+  tracks:
+    - title: 不说出口的华尔兹 (The Unspoken Waltz)
+      role: music
+      source: generated
+      generator: yue
+prompt:
+  shared: partial
+  text: |
+    A haunting, melancholic cinematic waltz unfolds in a slow, graceful 3/4 rhythm. A solo violin carries a deeply emotional, yearning melody, with long, expressive notes, delicate vibrato, and sweeping legato phrases. Warm, lush orchestral strings gradually emerge beneath it, creating rich harmonic layers of longing, nostalgia, and restrained passion. Gentle pizzicato bass and subtle orchestral accompaniment maintain the hypnotic waltz pulse. The melody rises and falls in dramatic, bittersweet crescendos, alternating between intimate silence and soaring emotional intensity. Vintage film-score warmth, elegant orchestration, romantic tension, and an atmosphere of unspoken love and heartbreaking beauty.
+unknown: [audio.tracks, process.prompts]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

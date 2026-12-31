@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Context Window
+artist:
+  name: billy
+  x: billyhumblebrag
+video:
+  url: https://x.com/billyhumblebrag/status/2103208608615772612
+  duration_s: 186
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Lyrics by Opus 5.5, music by Suno v6 mini with Opus prompting the style, video by Opus 5.5, one try after asking about the P(doom) video.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - title: Context Window
+      artist: Claude
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+    - title: Context Window
+      artist: Claude
+      role: vocals
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: I wish I had a super specific prompt to share but I was asking claude about the upping your p(doom) video and where it came from, and then asked if it could have a go at wordplay heavy lyrics for a rap on a similar topic and put this out first try
+      url: https://x.com/billyhumblebrag/status/2103208610775904750
+evidence: artist-post
+i_am_the_artist: false
+status: listed

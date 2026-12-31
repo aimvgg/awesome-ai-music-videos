@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slop in the Cannon - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2094248655268327529
+  duration_s: 158
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Original Cannon Boyz track made with Slop Cannon (tagged to its founder).
+audio:
+  tracks:
+    - title: Slop in the Cannon
+      artist: Cannon Boyz
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MONEY, MONEY, MONEY (Festival Remix) by Opus 5.5
+artist:
+  name: Walker⚡️
+  x: WalkerAmerica
+video:
+  url: https://x.com/WalkerAmerica/status/2106876944662790596
+  duration_s: 194
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Remix of carlabitcoin's 'MONEY, MONEY, MONEY' music video made by Opus 5.5 with minimal effort; original on YouTube.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: MONEY, MONEY, MONEY (Festival Remix)
+      role: music
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

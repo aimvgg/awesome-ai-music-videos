@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lyrics motion graphics video from attached music
+artist:
+  name: Sam Aoteman
+  x: samaote
+video:
+  url: https://x.com/samaote/status/2103510974796124569
+  duration_s: 30
+  aspect: 16:9
+kind: [lyric-video, motion-graphics]
+tags: [kinetic-typography, beat-sync]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 Max given an attached song and a trending motion-designer showreel prompt, adapted for lyrics.
+prompt:
+  shared: full
+  text: |
+    make a dynamic lyrics motion graphics video based on the attached music, perfectly syncing the lyrics and animation to the vocals and beat. make it feel like an incredible motion designer’s showreel for a résumé. go all out.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

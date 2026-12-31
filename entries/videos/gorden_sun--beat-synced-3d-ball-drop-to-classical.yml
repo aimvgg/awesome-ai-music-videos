@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Beat-synced 3D ball drop to classical instrumentals (three.js, Opus 5.5)
+artist:
+  name: Gorden Sun
+  x: Gorden_Sun
+video:
+  url: https://x.com/Gorden_Sun/status/2105302007896797351
+  duration_s: 59
+  aspect: 16:9
+kind: [hype-edit, 3d-scene]
+tags: [beat-sync, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [threejs]
+  notes: Opus 5.5 built a beat-synced 3D ball-drop animation in three.js to several classic instrumental pieces; scenes switch with the music.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Classic instrumental pieces (several, unnamed)
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    卡点的3D球体下坠的动画视频：对标专业的Blender做的效果，音乐是多首经典的纯音乐，场景按音乐切换，3D球体下坠时在3D场景的物件中弹跳，按音乐的节奏点亮物件。带一些幽默的元素。
+    使用three.js制作，不要使用Blender制作
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

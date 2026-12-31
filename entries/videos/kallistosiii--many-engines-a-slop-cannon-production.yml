@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Many Engines (a Slop Cannon production)
+artist:
+  name: Kallistos III
+  x: kallistosiii
+video:
+  url: https://x.com/kallistosiii/status/2106109099092156665
+  duration_s: 154
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Jammy track and video made in Slop Cannon; the artist has experiments to push the sound further.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

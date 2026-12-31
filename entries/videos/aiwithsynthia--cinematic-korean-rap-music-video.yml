@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cinematic Korean rap music video (Seedance 2.5 on Higgsfield)
+artist:
+  name: Synthia
+  x: AIwithSynthia
+video:
+  url: https://x.com/AIwithSynthia/status/2104412786570981576
+  duration_s: 30
+  aspect: other
+kind: [music-video]
+tags: [lip-sync, one-prompt]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [higgsfield]
+  notes: Seedance 2.5 on Higgsfield; prompt shared in full with backstage, stage and multi-location shots and generated rap beat audio.
+  sources:
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: capcut-dreamina
+      models: [seedance-2-5]
+prompt:
+  shared: full
+  text: |
+    Create a ultra-realistic cinematic rap music video featuring a confident young Korean woman in her early 20s with long dark-brown hair tied in a high ponytail. She wears a black cropped jacket, fitted white top, dark cargo pants, black sneakers, silver earrings, and a black wristwatch.
+
+    Open backstage at a massive concert venue as she walks toward the stage, headphones around her neck, surrounded by lights, equipment and crew. Cut to her performing confidently under intense stage lights as a huge crowd raises phones and reacts to the beat.
+
+    Transition through multiple visually distinct locations: a rainy neon-lit city street, an elevated runway surrounded by skyscrapers, a sunlit grassy field, an atmospheric old street at night, and a futuristic concert stage. Keep her character, face, hairstyle and overall styling consistent while naturally adapting her outfit to each environment.
+
+    Show energetic performance shots, confident walking, close-ups of her eyes and expressions, rhythmic hand gestures, slow-motion hair movement, dramatic low-angle shots, wide crowd shots, and smooth cinematic camera movements synchronized with the rap beat.
+
+    Use hard cuts, match cuts, whip pans, low-angle tracking shots, handheld performance footage, subtle slow motion, realistic lens flares and dynamic lighting. Build toward a final wide shot of her performing onstage as thousands of phone lights illuminate the audience.
+
+    Ultra-realistic live-action quality, authentic skin texture, realistic fabric and hair physics, detailed environments, cinematic depth of field, natural motion blur, high-end music-video cinematography, energetic rap atmosphere.
+
+    Audio: original energetic rap beat, deep bass, crisp drums, atmospheric synths, crowd chants and natural stage ambience. No narration, no subtitles, no logos, no watermark, no cartoon or CGI appearance.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

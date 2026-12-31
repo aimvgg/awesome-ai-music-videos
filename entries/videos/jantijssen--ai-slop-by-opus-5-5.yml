@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI SLOP by Opus 5.5
+artist:
+  name: Janneman
+  x: jantijssen
+video:
+  url: https://x.com/jantijssen/status/2102861462461124755
+  duration_s: 208
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, seedance-2-5]
+  tools: [tesseract]
+  notes: "Opus 5.5 wrote the song about AI slop and directed the video: music from Suno v6, shots from Seedance 2.5, edited with Tesseract."
+audio:
+  tracks:
+    - title: AI SLOP
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

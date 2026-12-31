@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bank Account (21 Savage) - The Will Stancil Show
+artist:
+  name: Emily Youcis
+  x: AlfredAlfer77
+video:
+  url: https://x.com/AlfredAlfer77/status/2089870157581549999
+  duration_s: 230
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cover-song]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [slop-cannon]
+  notes: Music video for 21 Savage's Bank Account built with Minimax H3 via Slop Cannon; framed as 'The Will Stancil Show'.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Bank Account
+      artist: 21 Savage
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Will Stancil]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

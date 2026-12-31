@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Thai-language realistic MV (Opus 5.5 and AZ8 CLI)
+artist:
+  name: くろ@なんか刺さるAI美女
+  x: ai6vyy
+video:
+  url: https://x.com/ai6vyy/status/2103415770973958400
+  duration_s: 90
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, lip-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  repos: [852wa/JIZURA]
+  generators: [az8, chatgpt]
+  notes: "90s, 33-cut live-action style MV: Claude Opus 5.5 planned and generated via the AZ8 CLI, no hand-written prompts; character sheet from ChatGPT, song from Suno, lyric animation from JIZURA."
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled Thai-language song
+      artist: ai6vyy
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Life of CodeRabbit's rabbit
+artist:
+  name: Indra
+  x: IndraVahan
+video:
+  url: https://x.com/IndraVahan/status/2103183939745751083
+  duration_s: 129
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: cursor
+  models: [claude-opus-5-5]
+  notes: One-shotted with Opus 5.5 xhigh in Cursor for about $200; song made with Suno. Follows the donaldjewkes long-prompt format.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/IndraVahan/status/2103425976185377176
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

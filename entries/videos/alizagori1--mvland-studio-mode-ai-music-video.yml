@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MVLAND Studio Mode AI music video
+artist:
+  name: Lucia Ai
+  x: alizagori1
+video:
+  url: https://x.com/alizagori1/status/2106395182635549079
+  duration_s: 33
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: MVLAND Music to Video Studio Mode with refinement passes; template promo post.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

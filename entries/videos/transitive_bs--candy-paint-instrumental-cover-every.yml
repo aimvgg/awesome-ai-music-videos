@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Candy Paint (instrumental cover, every frame in code)
+artist:
+  name: Travis Fischer
+  x: transitive_bs
+video:
+  url: https://x.com/transitive_bs/status/2106223134978498623
+  duration_s: 234
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, real-time, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [threejs, playwright]
+  repos: [transitive-bullshit/candy-paint]
+  tools: [librosa, ffmpeg]
+  notes: Every frame generated with code by Opus 5.5 to an instrumental cover of Candy Paint; source, write-up and a live browser version published.
+  sources:
+    claude-opus-5-5:
+      from: post
+    claude-code:
+      from: page
+      url: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    threejs:
+      from: page
+      url: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    playwright:
+      from: page
+      url: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    librosa:
+      from: page
+      url: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    ffmpeg:
+      from: page
+      url: https://www.transitivebullsh.it/projects/candy-paint-music-video
+audio:
+  tracks:
+    - title: Candy Paint (instrumental cover)
+      artist: Post Malone (original)
+      role: music
+      source: generated
+prompt:
+  shared: none
+process:
+  guide: [https://www.transitivebullsh.it/projects/candy-paint-music-video]
+  steps:
+    - part: beat-map
+      tool: librosa
+      did: Transkun turned the MP3 into 1,893 piano notes, and librosa found the grid of 90 BPM in E major.
+      source: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Claude Code with Opus 5.5 built the song analysis, the engine, the choreography, the camera and the render pipeline.
+      source: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    - part: motion
+      tool: threejs
+      did: Each note became a hop drawn on Disney's twelve principles, across twelve story beats and 31 camera framings set to bars.
+      source: https://www.transitivebullsh.it/projects/candy-paint-music-video
+    - part: render
+      tool: ffmpeg
+      did: Headless Chrome drew each frame with three.js, and Playwright and FFmpeg rendered it frame-exact with the audio.
+      source: https://www.transitivebullsh.it/projects/candy-paint-music-video
+  answers:
+    - a: |-
+        github: https://github.com/transitive-bullshit/candy-paint
+
+        write-up: https://www.transitivebullsh.it/projects/candy-paint-music-video
+
+        live browser version: https://candy-paint.vercel.app
+
+        😻
+      url: https://x.com/transitive_bs/status/2109137734472479024
+  time_spent: About a day of back-and-forth with Claude Code; the 4K60 master rendered in about 45 minutes
+  cost: No generation credits
+source_repo: https://github.com/transitive-bullshit/candy-paint
+unknown: [audio.tracks, made_with.method]
+evidence: source-repo
+i_am_the_artist: false
+status: listed

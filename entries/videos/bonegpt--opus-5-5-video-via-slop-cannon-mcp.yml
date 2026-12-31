@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 video via Slop Cannon MCP
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2102484877941911734
+  duration_s: 80
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [claude-opus-5-5]
+  generators: [slop-cannon]
+  notes: Opus 5.5 made it in twenty minutes using the Slop Cannon MCP; a CLI command also exists.
+  sources:
+    claude-opus-5-5:
+      from: post
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+inferred: [entry]
+unknown: [audio.tracks, made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

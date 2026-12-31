@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: We don't Obey
+artist:
+  name: Déborah
+  x: dvorahfr
+video:
+  url: https://x.com/dvorahfr/status/2109317138582249663
+  duration_s: 282
+  aspect: other
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  agent: other
+  models: [grok-imagine]
+  notes: 40 Grok Imagine text-to-video clips directed with a 'director' Grok bot; music by Suno, edited in software.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: We don't Obey
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

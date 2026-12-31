@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Commodus Shrimp Jong Jesus
+artist:
+  name: Devon
+  x: Devon8zzh
+video:
+  url: https://x.com/Devon8zzh/status/2109596624502854099
+  duration_s: 523
+  aspect: 16:9
+kind: [music-video, short-film]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  agent: other
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Shrimp space opera with music by Suno; film made in Slop Cannon through conversations with an OpenAI assistant.
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Commodus Shrimp Jong Jesus
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: idea
+      did: Concept, art and direction by Caesar with Devon, made through conversations with OpenAI's dot
+      source: https://x.com/Devon8zzh/status/2109596876203057572
+    - part: song
+      tool: suno
+      did: Suno made the music
+      source: https://x.com/Devon8zzh/status/2109596876203057572
+    - part: motion
+      did: The film was made in Slop Cannon, with manual sign-ins and downloads
+      source: https://x.com/Devon8zzh/status/2109596876203057572
+  answers:
+    - a: "Music: Suno. Concept, art & direction: Caesar with Devon. Film: Slop Cannon, https://slop.cc. Thanks @boneGPT. Made through conversations with @OpenAI’s dot, plus manual sign-ins and downloads. The shrimp game is still in development."
+      url: https://x.com/Devon8zzh/status/2109596876203057572
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

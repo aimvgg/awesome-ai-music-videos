@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Japanese anime style MV from still images (Opus 5.5)
+artist:
+  name: Good FortuneX
+  x: pound75423
+video:
+  url: https://x.com/pound75423/status/2103722556918464968
+  duration_s: 64
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Anime-style MV made by Opus 5.5 from only still images; prompt is behind a link.
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks, process.prompts]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

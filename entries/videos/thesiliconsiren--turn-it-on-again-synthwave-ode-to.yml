@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Turn It On Again (synthwave ode to Omarchy)
+artist:
+  name: Silicon Siren
+  x: theSiliconSiren
+video:
+  url: https://x.com/theSiliconSiren/status/2107933762482798764
+  duration_s: 204
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, retro, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [claude-opus-5-5]
+  generators: [vidiq]
+  notes: Synthwave love song to Omarchy Linux; the artist says Opus 5.5, Suno and vidIQ helped and the video is AI generated.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Turn It On Again
+      artist: Silicon Siren
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+unknown: [made_with.generators]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

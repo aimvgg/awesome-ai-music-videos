@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Choosin' Texas (Ella Langley cover)
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2099209152945963012
+  duration_s: 232
+  aspect: other
+kind: [music-video]
+tags: [cover-song, cartoon, parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: AI cover with Hank Hill voiced as a cartoon; reply to jlgsawh.
+audio:
+  tracks:
+    - title: Choosin' Texas
+      artist: Ella Langley (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

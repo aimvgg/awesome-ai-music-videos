@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Premium pop music video (Seedance 2.5)
+artist:
+  name: Zara
+  x: ZaraIrahh
+video:
+  url: https://x.com/ZaraIrahh/status/2084992037313507340
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [astorie]
+  notes: 30s pop music video concept with a female and male artist, lip sync and chorus choreography, made with Seedance 2.5 on Astorie.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: full
+  text: |
+    Create a premium 30-second cinematic pop music video in 16:9 landscape with blockbuster production quality.
+
+    The video features one female pop superstar and one male pop singer with youthful, attractive faces, expressive eyes, natural skin texture, confident stage presence, and authentic chemistry. Both artists remain visually consistent throughout every shot.
+
+    The female artist wears a crystal-embellished blush corset, oversized pastel pink faux-fur jacket, glossy satin cargo pants, platform sneakers, layered diamond jewelry, shimmering body chains, glamorous editorial makeup, luminous skin, glossy lips, and flowing textured hair. The male artist wears an oversized powder-blue embellished trench coat, shimmering silver knit top, relaxed ivory trousers, crystal sneakers, tinted luxury sunglasses, layered silver chains, rings, bracelets, and premium pop-star accessories. Their outfits naturally react to wind and movement.
+
+    Both artists actively perform the song with perfect lip synchronization, realistic mouth movements, expressive facial expressions, confident body language, and emotional delivery. They frequently sing directly into the camera. During instrumental moments they naturally interact with each other through elegant movement and subtle choreography. Reserve full choreography only for the chorus with professional backup dancers.
+
+    Blend luxury pop music, Vogue fashion editorials, beauty campaigns, Y2K magazine aesthetics, and world-tour concert visuals. Every frame should resemble a global luxury fashion campaign while remaining fully photorealistic.
+
+    Use oversized editorial typography throughout the video with bold condensed fonts, magazine layouts, barcode graphics, registration marks, index numbers, halftone textures, paper overlays, handwritten notes, star icons, heart graphics, sparkles, waveform graphics, glossy gradients, and premium motion graphics. Typography should naturally integrate into architecture, LED screens, mirrors, glass, streets, reflections, and stage environments. Use uplifting pop phrases such as "FEEL THE LOVE", "STAY GOLDEN", "FOREVER YOUNG", "POP VIBES", "HEARTBEAT", "LIVE THE MOMENT", and "SHINE BRIGHT". Do not repeat the same layout twice.
+
+    Visual quality should resemble ARRI Alexa 65 with Cooke Anamorphic lenses, IMAX-quality cinematography, HDR color science, cinematic lens flares, volumetric haze, premium beauty lighting, elegant camera movement, shallow depth of field, ultra-realistic skin texture, blockbuster VFX, and luxury commercial production.
+
+    Scene 1 (0-5s)
+    Inside a luxurious pastel studio featuring giant LED walls, glossy reflective floors, sculptural lighting, mirrors, floating curtains, soft haze, and elegant fashion set design. The female artist opens the song singing directly into the camera while the mal
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "SLOPHOUSE ROCK: How to Make Slop"
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2100349587257217168
+  duration_s: 228
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cartoon, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Educational Slop Cannon animation in the style of Schoolhouse Rock about how to make slop.
+prompt:
+  shared: none
+unknown: [made_with.models, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

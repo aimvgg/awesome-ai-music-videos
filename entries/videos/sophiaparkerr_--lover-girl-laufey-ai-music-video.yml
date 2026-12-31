@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lover Girl (Laufey) AI music video
+artist:
+  name: Sophia
+  x: sophiaparkerr_
+video:
+  url: https://x.com/sophiaparkerr_/status/2083790853378830385
+  duration_s: 167
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [oiioii]
+  notes: Uploaded the song to OiiOii's MV feature, described a concept, picked Dynamic Performance 16:9, generated, tweaked a few scenes. Script and character sheets shared.
+audio:
+  tracks:
+    - title: Lover Girl
+      artist: Laufey
+      role: music
+      source: existing
+prompt:
+  shared: partial
+  text: |
+    Script:
+
+    0:00-0:18
+    Open in a bustling modern city. The girl walks confidently through crowded streets, but every reflective surface briefly shows her crush instead of herself. As she looks around, she catches quick glimpses of him on a passing train, across a crosswalk, and disappearing into a crowd. She smiles, wondering if she imagined it, and continues chasing the glimpses through the city.
+
+    0:18-0:36
+    She tries to distract herself by shopping, grabbing coffee, and browsing a bookstore, but he keeps appearing for just a second at a time. A magazine cover resembles him, a café window reflection becomes him, an elevator closes just before she reaches him. The world starts feeling playful and surreal rather than realistic.
+
+    0:36-0:55 (First Chorus)
+    The city transforms into her imagination. Every beat triggers seamless transitions through colorful locations: rooftops, flower streets, arcades, subway platforms, rooftop gardens, and neon intersections. He appears dancing, smiling, or walking ahead, always just out of reach. Friends and strangers become backup dancers as the city moves with the rhythm around her.
+
+    0:55-1:13
+    Back in reality, she's trying to act normal at work, texting, sketching, and riding the subway, but she keeps accidentally drawing hearts, typing his name, and spotting him in reflections, advertisements, and passing windows. Each time she turns, he's already gone. Her imagination keeps interrupting everyday life.
+
+    1:13-1:32
+    She follows another glimpse into inc
+process:
+  answers:
+    - a: |-
+        Here's how I made it:
+
+        Uploaded the audio
+        Described the music video concept
+        Picked Dynamic Performance in 16:9
+        Checked the generated timeline
+        Hit generate
+
+        After that, I only tweaked a few scenes. The AI handled the fast-paced, romantic vibe surprisingly well.
+      url: https://x.com/sophiaparkerr_/status/2083791338202657152
+    - a: |-
+        Script:
+
+        0:00–0:18
+        Open in a bustling modern city. The girl walks confidently through crowded streets, but every reflective surface briefly shows her crush instead of herself. As she looks around, she catches quick glimpses of him on a passing train, across a crosswalk, and disappearing into a crowd. She smiles, wondering if she imagined it, and continues chasing the glimpses through the city.
+
+        0:18–0:36
+        She tries to distract herself by shopping, grabbing coffee, and browsing a bookstore, but he keeps appearing for just a second at a time. A magazine cover resembles him, a café window reflection becomes him, an elevator closes just before she reaches him. The world starts feeling playful and surreal rather than realistic.
+
+        0:36–0:55 (First Chorus)
+        The city transforms into her imagination. Every beat triggers seamless transitions through colorful locations: rooftops, flower streets, arcades, subway platforms, rooftop gardens, and neon intersections. He appears dancing, smiling, or walking ahead, always just out of reach. Friends and strangers become backup dancers as the city moves with the rhythm around her.
+
+        0:55–1:13
+        Back in reality, she's trying to act normal at work, texting, sketching, and riding the subway, but she keeps accidentally drawing hearts, typing his name, and spotting him in reflections, advertisements, and passing windows. Each time she turns, he's already gone. Her imagination keeps interrupting everyday life.
+
+        1:13–1:32
+        She follows another glimpse into increasingly dreamlike places: a colorful carnival, a rooftop party, a vintage cinema, and a glowing tunnel of lights. Every doorway, mirror, and spinning camera move becomes a seamless transition into the next environment. The line between fantasy and reality completely disappears.
+
+        1:32–1:51 (Second Chorus)
+        Everything becomes one giant celebration inside her imagination. Confetti, dancers, bright city lights, moving billboards, colorful smoke, and fast choreography surround her. She keeps seeing him laughing and inviting her forward, but every time she's about to reach him, the scene transforms into another exciting location.
+
+        1:51–2:13
+        During "I wait by the phone..." she sits with her phone for only a moment before her imagination immediately takes over. Concert lights appear around her, she sees him backstage, then on stage, then watching from the audience. She rushes through curtains and hallways trying to reach him as every corridor seamlessly changes into another dream world.
+
+        2:13–2:45 (Final Chorus & Ending)
+        The pace reaches its peak with rapid transitions between every location from earlier, now blending together effortlessly. The entire city feels alive, with reflections, screens, windows, and crowds constantly revealing him. As the final lines play, the fantasy suddenly stops. She's standing at a crosswalk in the real city. Across the street, she finally sees him for real. They exchange a genuine smile. The light turns green, they begin walking toward each other, and just before they meet, the video cuts to black.
+      url: https://x.com/sophiaparkerr_/status/2083791465365553510
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

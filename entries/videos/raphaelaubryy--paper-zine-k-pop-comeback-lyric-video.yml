@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Paper-zine K-pop comeback lyric video
+artist:
+  name: Raphael aubry
+  x: RaphaelAubryy
+video:
+  url: https://x.com/RaphaelAubryy/status/2103500173909356632
+  duration_s: 36
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [kinetic-typography, beat-sync]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [p5-brush, javascript]
+  notes: "Remake of the first 35s with Opus 5.5: cut-paper ransom-note lyrics stamped on the beat, painted with p5.brush; no video gen or After Effects. Built on the Clawd kit by other__reality."
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Uptown Funk, but the CEOs showed up
+artist:
+  name: The SI Maximalist
+  x: thesimaximalist
+video:
+  url: https://x.com/thesimaximalist/status/2107975131209560515
+  duration_s: 123
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+audio:
+  tracks:
+    - title: Uptown Funk
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Elon Musk, Jensen Huang, Mark Zuckerberg, Sam Altman]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

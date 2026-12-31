@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Local AI swarm response to the Claude doomer anthem
+artist:
+  name: decentricity 🦔♀️
+  x: decentricity
+video:
+  url: https://x.com/decentricity/status/2104160915067453562
+  duration_s: 240
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, multi-agent]
+rating: general
+made_with:
+  method: hybrid
+  models: [qwen-3-8-27b, minimax-music-3, sd-turbo]
+  tools: [whisper]
+  notes: "Local swarm: Qwen 3.8 27B lyrics and code, Minimax Music 3 music and vocals, faster-whisper alignment, SD-Turbo img2img feedback visuals, libcaca ANSI raster, via the artist's aimtv."
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: minimax-music
+    - role: vocals
+      source: generated
+      generator: minimax-music
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        unlike the frontier models' MV this required a lot of tweaking... but the ideas came from the models and I gave inputs on results iteratively during the build. will probably publish a writeup on my setup
+
+        also, aimtv is my own package that i showed my followers here before
+      url: https://x.com/decentricity/status/2104168567172477075
+evidence: artist-post
+i_am_the_artist: false
+status: listed

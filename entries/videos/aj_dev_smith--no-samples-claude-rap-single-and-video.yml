@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: No Samples (Claude rap single and video)
+artist:
+  name: A.J.
+  x: aj_dev_smith
+video:
+  url: https://x.com/aj_dev_smith/status/2102803889183736141
+  duration_s: 191
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [javascript]
+  notes: Song and video both custom JavaScript written by Opus 5.5; about 2 hours, 2 prompts, roughly 700k tokens in one Claude Code session, no subagents.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/aj_dev_smith/status/2102822673818816778
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: No Samples
+      artist: Claude
+      role: music
+      source: generated
+      generator: code
+prompt:
+  shared: none
+process:
+  answers:
+    - a: "This was built off the last couple song’s base.  But the original prompt was just a few sentences around use anything you need in the JavaScript ecosystem to write original music.   The secret is just: opus5.5, claude code, /effort max"
+      url: https://x.com/aj_dev_smith/status/2102822673818816778
+    - a: |-
+        roughly 2 hours and 2 prompts.  1 for the song, 1 for the video.  I think around 700k tokens in one claude code session, no subagents.
+
+        it started from the edm and pop punk work as a base though.  each of those were pretty similar in prompts / token usage
+      url: https://x.com/aj_dev_smith/status/2102888015903474051
+evidence: artist-post
+i_am_the_artist: false
+status: listed

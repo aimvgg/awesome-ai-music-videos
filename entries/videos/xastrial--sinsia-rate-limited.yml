@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sinsia - RATE LIMITED
+artist:
+  name: Astrial
+  x: XAstrial
+video:
+  url: https://x.com/XAstrial/status/2109358473230049520
+  duration_s: 252
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  notes: "Inspired by anabology: Claude wrote the song, invented the artist Sinsia and directed the video overnight, about hitting the Claude usage limit."
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - title: RATE LIMITED
+      artist: Sinsia
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.generators, made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

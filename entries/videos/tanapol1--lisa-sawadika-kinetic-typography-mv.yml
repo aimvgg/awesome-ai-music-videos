@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LISA - SaWaDiKa kinetic typography MV
+artist:
+  name: มีแมวตรงโน้น
+  x: TaNapoL1
+video:
+  url: https://x.com/TaNapoL1/status/2106218137683362057
+  duration_s: 121
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: 41 plates over 2 minutes; no AI image generation, every frame is Claude's code plus public-domain archives it found; last frame loops to the first.
+audio:
+  tracks:
+    - title: SaWaDiKa
+      artist: LISA
+      role: music
+      source: existing
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

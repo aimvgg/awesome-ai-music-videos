@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank - Mother (Danzig cover) [Slop Cannon edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2095269211463409939
+  duration_s: 205
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI cover of Danzig's Mother in Hank Hill's voice; made from about 4-5 instructions to the Slop Cannon producer agent, no edits.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Mother
+      artist: Danzig (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: If the entire prompt had been "rip off the Danzig video" what would have happened? Does it know about Danzig? I edited nothing.
+      url: https://x.com/AirBuddDwyer/status/2095276196225249375
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Original song MV auto-made by Opus 5.5 from images
+artist:
+  name: MiraMusic
+  x: MiraMusic_AI
+video:
+  url: https://x.com/MiraMusic_AI/status/2104016022982590743
+  duration_s: 143
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, seedance-2-5, minimax-hailuo-3]
+  repos: [852wa/JIZURA]
+  generators: [higgsfield]
+  tools: [premiere-pro]
+  notes: "Opus 5.5 given only images, orchestrated via MCP: Seedance 2.5 and MiniMax H3 clips, Premiere driven from Higgsfield, lyric motion via JIZURA, plus the artist's skills."
+  sources:
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: reply
+      url: https://x.com/MiraMusic_AI/status/2104221798338576651
+    higgsfield:
+      from: reply
+      url: https://x.com/MiraMusic_AI/status/2104221798338576651
+audio:
+  tracks:
+    - title: Untitled original song
+      artist: MiraMusic
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  steps:
+    - part: motion
+      model: seedance-2-5
+      did: Opus called Seedance 2.5 and MiniMax H3 over MCP to generate the shots
+      source: https://x.com/miramusic_ai/status/2104221798338576651
+    - part: edit
+      tool: premiere-pro
+      did: Premiere was driven from Higgsfield
+      source: https://x.com/miramusic_ai/status/2104221798338576651
+    - part: agent-run
+      model: claude-opus-5-5
+      did: The artist's own past cuts and taste, packed as a skill; Opus conducted the whole
+      source: https://x.com/miramusic_ai/status/2104221798338576651
+  answers:
+    - a: |-
+        ありがとうございます！
+        おっしゃる通りです。MCPでSeedance2.5,MiniMaxH3を呼んで生成しています。
+        premiereの操作はhiggsfieldからです。
+        またこれまで自身が作ってきたMVなどのカットや好みをskill化してそれも通していますね。
+        Opusはあくまで全体の指揮といったところでしょうか。
+      url: https://x.com/MiraMusic_AI/status/2104221798338576651
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 pop punk single with music video
+artist:
+  name: A.J.
+  x: aj_dev_smith
+video:
+  url: https://x.com/aj_dev_smith/status/2102575577563570450
+  duration_s: 150
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, long-agent-run, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [javascript]
+  notes: "Everything seen and heard comes from JavaScript Claude wrote: no samples or libraries. Singing synthesized in code and checked with speech-to-text in a loop."
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/aj_dev_smith/status/2102786813140389901
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Untitled pop punk single
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: code
+    - title: Untitled pop punk single
+      artist: Claude Opus 5.5
+      role: vocals
+      source: generated
+      generator: code
+prompt:
+  shared: none
+process:
+  steps:
+    - part: vocals
+      model: claude-opus-5-5
+      did: The singing is shaped in code; Claude checked it with a local speech-to-text model and tweaked it in a loop
+      source: https://x.com/aj_dev_smith/status/2102584888524472804
+    - part: graphics
+      did: Every band member plays their instrument, frame by frame
+      source: https://x.com/aj_dev_smith/status/2102584888524472804
+    - part: song
+      model: claude-opus-5-5
+      did: Claude exported waveforms as PNGs and looked at them while mixing
+      source: https://x.com/aj_dev_smith/status/2102584888524472804
+  answers:
+    - a: |-
+        this absolutely blew me away.  there's so much to talk about but:
+        - the singing is shaped from code.  to make sure it was legible claude used a local speech -> text model to check the outputs and tweaked in a loop
+        - all band members actually play their instruments, frame by frame, as accurately as cartoonishly possible
+        - claude was literally exporting waveforms as pngs and looking at them as part of the mixing process
+        - there's a ton of easter eggs in the music video to find I'l l cover in another post
+      url: https://x.com/aj_dev_smith/status/2102584888524472804
+    - a: it writes code to pronounce words vowel by vowel. to check if it works, Claude runs it through a speech to text model to make sure the words transcribe correctly
+      url: https://x.com/aj_dev_smith/status/2102765043691790757
+    - a: yeah that’s because P(doom) uses an actual music generating model.   for this one Claude had to build a guitar amp and a voice from scratch in code.  it’s getting crazy good at that but it still wouldn’t match the quality of a model that one shots full songs
+      url: https://x.com/aj_dev_smith/status/2102765514460381432
+    - a: no libs just vanilla js.  try opus 5.5 with /effort set to max in claude code.  it creates a bunch of feedback loops so it can test what it does as it goes
+      url: https://x.com/aj_dev_smith/status/2102786813140389901
+inferred: [made_with.agent]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

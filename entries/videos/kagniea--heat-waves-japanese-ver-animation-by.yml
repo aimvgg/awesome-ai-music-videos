@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Heat Waves (Japanese Ver.) animation by Opus 5.5
+artist:
+  name: karan 🌻
+  x: kagniea
+video:
+  url: https://x.com/kagniea/status/2106240012593635647
+  duration_s: 51
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, cover-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: One-shot animation by Opus 5.5 at xhigh, inspired by other__reality's P(doom) video; set to a Japanese cover.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Heat Waves (Japanese Ver.)
+      artist: Lime & Kenka (orig. Glass Animals)
+      role: music
+      source: existing
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

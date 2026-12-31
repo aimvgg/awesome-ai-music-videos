@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Penguin accelerationism (Slop Cannon)
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2105478147693322728
+  duration_s: 239
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Post text is lyric-style verse about penguin accelerationism; the artist says he can't pace the Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+inferred: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

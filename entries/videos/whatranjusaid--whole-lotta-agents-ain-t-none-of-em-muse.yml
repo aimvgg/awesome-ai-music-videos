@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Whole lotta agents, ain't none of 'em Muse
+artist:
+  name: Ranju
+  x: whatRanjuSaid
+video:
+  url: https://x.com/whatRanjuSaid/status/2108688346486833431
+  duration_s: 202
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video in a Muse x boneGPT x Alexandr Wang collaboration.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/whatRanjuSaid/status/2108688731863691487
+prompt:
+  shared: none
+people: [Alexandr Wang]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

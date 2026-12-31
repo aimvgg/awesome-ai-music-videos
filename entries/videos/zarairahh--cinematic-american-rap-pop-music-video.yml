@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cinematic American rap-pop music video (Seedance 2.5)
+artist:
+  name: Zara
+  x: ZaraIrahh
+video:
+  url: https://x.com/ZaraIrahh/status/2093568027451064759
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [openart]
+  notes: "Made on OpenArt with Seedance 2.5: dual artist performances, nightlife look, Y2K graphics and beat-synced visuals."
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

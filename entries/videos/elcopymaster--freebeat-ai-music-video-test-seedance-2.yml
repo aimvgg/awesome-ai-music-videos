@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat AI music video test (Seedance 2.5)
+artist:
+  name: Rafa Gonzalez
+  x: ElCopyMaster
+video:
+  url: https://x.com/ElCopyMaster/status/2102505435299463522
+  duration_s: 68
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [freebeat]
+  notes: Freebeat Custom mode with Seedance 2.5, Auto Beat Sync and Singing Mode lip sync; affiliate review in Spanish.
+  sources:
+    seedance-2-5:
+      from: reply
+      url: https://x.com/ElCopyMaster/status/2102505532456411623
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        Para este ejemplo utilicé:
+
+        Custom → Video Model → Seedance 2.5
+
+        Freebeat puede encargarse automáticamente del proceso con Auto Beat Sync, sincronizando los cambios visuales con el ritmo de la canción.
+
+        Y con la misma música puedes explorar escenas, estilos y atmósferas completamente diferentes sin tener que empezar desde cero.
+
+        Aquí probé una estética más cálida y cinematográfica.
+      url: https://x.com/ElCopyMaster/status/2102505532456411623
+    - a: |-
+        Y aquí va otro ejemplo: un videoclip creado a partir de un simple prompt.
+
+        Solo describes la idea, el ambiente y la dirección visual que tienes en mente, y Freebeat transforma ese concepto en un videoclip completo.
+
+        De una idea escrita en unas pocas líneas a un resultado visual listo para explorar.
+      url: https://x.com/ElCopyMaster/status/2102505700215914936
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Suno song, 12-hour Opus 5.5 run with a Midjourney moodboard
+artist:
+  name: anabology
+  x: anabology
+  youtube: anabology
+video:
+  url: https://x.com/anabology/status/2103534482930491441
+  also_at: [https://www.youtube.com/watch?v=C3fxudvU-UU]
+  duration_s: 306
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [long-agent-run, original-song, multi-agent, beat-sync, ai-themed]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models:
+    - claude-opus-5-5
+    - midjourney-image
+    - seedance-2-5
+    - claude-haiku-4-5
+    - claude-fable-5-1
+  frameworks: [javascript, canvas, webgl-shaders]
+  generators: [midjourney]
+  tools: [demucs, ffmpeg, openrouter]
+  notes: Opus 5.5 in Claude Code, started from donald's prompt and a moodboard, ran research, lyrics, storyboard (141 shots), Midjourney plates, Seedance 2.5 clips and a custom JavaScript motion engine in headless Chromium; anabology picked the Suno take and approved the storyboard. Haiku 4.5 handled web search and Fable 5.1 the first 25 minutes.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/anabology/status/2104596455969144979
+    openrouter:
+      from: page
+      url: https://claudia.gallery/record/escape-velocity/readme/
+audio:
+  tracks:
+    - title: Escape Velocity
+      artist: anabology
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: full-song
+          model: suno-v6
+          tool: suno
+      url: https://suno.com/s/d1oGqZucN3h7GsI1
+prompt:
+  shared: full
+process:
+  prompts:
+    - stage: song
+      tool: suno
+      text: |-
+        Style of music: fashion show electroclash techno, 128 BPM, 4/4, dry analog kick, rolling acid bassline, cold detuned synth stabs, sweeping orchestral strings on the builds, deadpan female spoken-word verses, close and dry, clipped and confident, every word crisp and intelligible, euphoric sung female trance chorus with a supersaw lift and big clear vowels, crowd call-and-response shouts, stacked chanted vocals in the drop, a key change up into the last chorus, catwalk energy, cold, luxurious, optimistic, Berlin minimal austerity, clean modern mix
+        Exclude styles: rap, rock guitar, lo-fi, male lead vocal, mumbled vocals, big room EDM, dubstep
+    - stage: first still
+      tool: midjourney
+      text: close-up portrait of a young Caucasian American woman with pale skin and light freckles, a glossy black blunt jaw-length bob with heavy bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a thin headset microphone, a white cropped puff-sleeve shirt, a black pleated skirt with a harness belt and a hanging white garment tag, black knee boots, a thin headset microphone, sitting in the back seat of a driverless robotaxi at night, looking straight into the camera, passing city lights sliding across her face, dark leather seat, shallow depth of field, cinematic 35mm film still, no text, no letters, no logos --ar 16:9 --v 8.2 --raw --hd
+    - stage: first shot
+      tool: seedance-2-5
+      text: The scene from @Image1, moving in time with @Audio1. Close-up. The woman from @Image1 sits still in the back seat of the moving car at night, eyes closed. A red light slides slowly across her face from left to right. At one second she opens her eyes and looks straight into the lens. At four seconds she turns her head slowly to the side window as a white light sweeps across the glass and her face. The car rocks slightly. Locked camera, very slow push in. No cuts. Her mouth stays closed, face expressionless.
+  artifacts:
+    - kind: drive-folder
+      url: https://drive.google.com/drive/folders/1OKYaR5Kv5lOeIROUtigpPZtCWauUJ01y?usp=sharing
+    - kind: making-of-page
+      url: https://claudia.gallery/record/escape-velocity/readme/
+    - kind: suno-song
+      url: https://suno.com/s/d1oGqZucN3h7GsI1
+    - kind: source-prompt
+      url: https://x.com/donaldjewkes/status/2102801274173587569
+  guide:
+    - https://drive.google.com/drive/folders/1OKYaR5Kv5lOeIROUtigpPZtCWauUJ01y?usp=sharing
+    - https://claudia.gallery/record/escape-velocity/readme/
+  steps:
+    - part: research
+      model: claude-opus-5-5
+      did: Research agents gathered San Francisco tech history, and a separate verifier agent fact-checked every item.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Four lyric writers took different angles, judges scored them, a merger combined them and a critic went over it. 31 agents, $44.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: song
+      tool: suno
+      model: suno-v6
+      did: anabology picked the Suno v6 take by ear, 5:06 at 131.5 to 133.9 BPM.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: beat-map
+      tool: demucs
+      did: On a home RTX 3090 Ti, htdemucs split the stems and wav2vec2 aligned every word, the grid every later step sits on.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: idea
+      did: Her look lived in a written canon held in the prompt text, because reference images drifted.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Three director agents boarded the song, three judges scored them and a head director merged a 141-shot board. $95.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: stills
+      tool: midjourney
+      did: Midjourney v8.2 made 636 images from 188 prompts, each ending in the same style terms. 130 became plates.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: motion
+      tool: openrouter
+      model: seedance-2-5
+      did: 77 Seedance 2.5 clips from 91 submissions, 421 s at 720p for about $93, each fed its plate and the exact vocal window.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: lip-sync
+      did: A script measured drift against the real vocal and cut before it. 86% of sung seconds held sync, with LatentSync as the fallback.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: graphics
+      tool: javascript
+      did: One animator agent per chapter, an art director that reviewed rendered frames and fixers. 40 runs, 3,145 tool calls, $301.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: edit
+      did: anabology found v1 too grey. The print pass became a color halftone and grey clips were recolored from their Midjourney plates.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+    - part: render
+      tool: ffmpeg
+      did: 7,354 frames at 1920x1080 in about 63 minutes on a 4-core machine, a CRF 16 master.
+      source: https://claudia.gallery/record/escape-velocity/readme/
+      inferred: true
+  answers:
+    - q: whoa that is nuts - midjourney through the browser?
+      q_url: https://x.com/ethan_tan/status/2103575029321527546
+      a: Yep
+      url: https://x.com/anabology/status/2103575746119614715
+  prompt_post: https://claudia.gallery/record/escape-velocity/
+  time_spent: About 19 hours wall clock to the v2 master, with about 50 messages from the director (the post says 12 hours)
+  cost: About a third of a $200 Claude subscription plus about $90 of Seedance; about $626 of Claude at API list prices
+evidence: artist-post
+i_am_the_artist: false
+status: listed

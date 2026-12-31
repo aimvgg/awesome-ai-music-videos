@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: One Man's Slop is Another Man's Treasure (Cannon Boyz)
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2096974659904503995
+  duration_s: 184
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Cannon Boyz track made for the Slop Cannon community; tagged @boneGPT; part of a series of songs by Roll1er.
+audio:
+  tracks:
+    - title: One Man's Slop is Another Man's Treasure
+      artist: Cannon Boyz
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

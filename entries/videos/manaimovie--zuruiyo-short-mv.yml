@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Zuruiyo (Short MV)
+artist:
+  name: Mankyu | AI動画生成
+  x: manaimovie
+video:
+  url: https://x.com/manaimovie/status/2084645862811312250
+  duration_s: 21
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, lip-sync, original-song]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [pixai]
+  notes: Music by Suno v5.5, images by PixAI, video by MiniMax H3; anime lip-sync noted in replies.
+  sources:
+    suno:
+      from: post
+    suno-v5-5:
+      from: post
+audio:
+  tracks:
+    - title: ずるいよ
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v5-5]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Signal from the future
+artist:
+  name: SPACELESS
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2058765294785454480
+  duration_s: 338
+  aspect: other
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: 5-minute cinematic video made with Grok Imagine; music by Suno. Poster says it is a cinematic escape rather than a music video.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

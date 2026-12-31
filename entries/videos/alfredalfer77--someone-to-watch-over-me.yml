@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Someone To Watch Over Me
+artist:
+  name: Emily Youcis
+  x: AlfredAlfer77
+video:
+  url: https://x.com/AlfredAlfer77/status/2100011429633970425
+  duration_s: 410
+  aspect: 16:9
+kind: [short-film, music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Lumara Film Festival submission; replies describe a soulful MIDI piano score. Slop Cannon from search context.
+audio:
+  tracks:
+    - title: Someone To Watch Over Me
+      role: music
+      source: existing
+prompt:
+  shared: none
+inferred: [entry, made_with.generators]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

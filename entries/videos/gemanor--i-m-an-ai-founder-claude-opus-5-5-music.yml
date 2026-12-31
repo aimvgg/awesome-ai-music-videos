@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'M AN AI FOUNDER - Claude Opus 5.5 Music Video
+artist:
+  name: Gabriel L. Manor
+  x: gemanor
+video:
+  url: https://x.com/gemanor/status/2109548780160754152
+  duration_s: 158
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, parody, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Titled a Claude Opus 5.5 music video; a reply links a skill from another user's post.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+process:
+  guide: [https://x.com/emmanuel_2m/status/2107093594758893983]
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

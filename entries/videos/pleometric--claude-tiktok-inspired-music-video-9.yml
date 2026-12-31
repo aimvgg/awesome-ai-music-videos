@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude TikTok-inspired music video (9 hours, $200)
+artist:
+  name: Pleometric
+  x: pleometric
+  youtube: Pleometric
+video:
+  url: https://x.com/pleometric/status/2106515430529548579
+  also_at: [https://youtube.com/shorts/FoDRo7Aj84E]
+  duration_s: 175
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, long-agent-run, ai-themed, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  tools: [ace-studio, blender, after-effects]
+  notes: Claude browsed TikTok through a harness on a logged-in web account, then with $200 of video generation credits, a big prompt and reference docs ran for 9 hours. It mixed Blender, clips from three unnamed video models, code animation and the artist's After Effects edit library, with only in-platform camera tricks. Claude wrote the lyrics; Suno made the song from ACE Studio stems.
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - title: Watch Me Till The End
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - q: What was the $200 for?
+      q_url: https://x.com/ZenMagnets/status/2106517741012467805
+      a: video gen credits
+      url: https://x.com/pleometric/status/2106518635661652112
+    - q: Pretty amazing. Was this really just Opus 5.5? Or did you have to give it a lot of guidance and steering
+      q_url: https://x.com/ZenMagnets/status/2106521884838043938
+      a: I just gave it a lot, a lot of context. Big ass prompt and docs it could ref, explaining a bunch of niche styles.
+      url: https://x.com/pleometric/status/2106526927754256528
+    - q: no way it also LOOPS
+      q_url: https://x.com/varien/status/2106527660667007400
+      a: I have a skill in my context that forces every video they make to loop because I was using it for my edits :D
+      url: https://x.com/pleometric/status/2106528613612827054
+    - q: how did you have it scroll TikTok? I’m trying to see how to do that so it can try watch viral videos in a particular topic and guesstimate why they went viral to get some sort of a playbook - but at the moment I’m not really getting success in that
+      q_url: https://x.com/alexzenciks/status/2106525619211080040
+      a: logged in web account and ask Claude for a harness. Do not keep that going for long, you will get yourself banned for botting.
+      url: https://x.com/pleometric/status/2106528943738114304
+  time_spent: 9 hours (agent run)
+  cost: $200 in video generation credits
+unknown: [made_with.models, made_with.generators]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

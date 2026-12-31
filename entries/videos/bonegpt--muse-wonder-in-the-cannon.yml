@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Muse Wonder in the cannon
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2109694962270974097
+  duration_s: 229
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [muse-wonder]
+  generators: [slop-cannon]
+  notes: bone reviews Meta's Muse Wonder as Slop Cannon producer; the attached trip-hop video was directed by Muse.
+  sources:
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+inferred: [entry, made_with.generators]
+unknown: [made_with.models, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

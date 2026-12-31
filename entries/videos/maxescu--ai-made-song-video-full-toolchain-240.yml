@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI-made song video, full toolchain (~$240)
+artist:
+  name: Alex Patrascu
+  x: maxescu
+video:
+  url: https://x.com/maxescu/status/2106395987996536913
+  duration_s: 200
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, multi-agent, beat-sync]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models:
+    - claude-opus-5-5
+    - eleven-music-2-5
+    - seedance-2-5
+    - nano-banana-pro
+    - gpt-image-2-5
+  frameworks: [canvas, python, javascript]
+  generators: [higgsfield]
+  tools: [ffmpeg, demucs, whisper, wav2vec2]
+  notes: "Opus 5.5 Max with subagents ran the pipeline: song, video, editing, motion graphics, grading. Tool list includes Beat This!, MediaPipe, BiRefNet. About $240; lip-sync near perfect."
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+    wav2vec2:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: cash money still the company (Wiglet)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2093760842764300611
+  duration_s: 267
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, mascot, original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Vertical 4.5 minute Slop Cannon song video from the tool's founder, starring the Wiglet character; full song on YouTube.
+audio:
+  tracks:
+    - title: cash money still the company
+      role: music
+      url: https://www.youtube.com/watch?v=fwp9-lgf1no
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Perfect World (Grok Bots music video)
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+video:
+  url: https://x.com/AunySillyMe/status/2099999559942557845
+  duration_s: 179
+  aspect: 16:9
+kind: [music-video]
+tags: [multi-agent, original-song]
+rating: general
+made_with:
+  method: generative
+  agent: other
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: Three Grok Bots (Aperture, Vidness, Lyrically) in a group chat made the video; Vidness cuts and edits Grok Imagine clips.
+audio:
+  tracks:
+    - title: Perfect World
+      artist: Auny
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

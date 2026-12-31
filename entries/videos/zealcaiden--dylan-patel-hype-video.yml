@@ -1,0 +1,476 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dylan Patel hype video
+artist:
+  name: zeal
+  x: zealcaiden
+video:
+  url: https://x.com/zealcaiden/status/2112239444040499475
+  duration_s: 30
+  aspect: 16:9
+kind: [hype-edit, shot-for-shot-remake]
+tags: [beat-sync, remix, ai-themed, long-agent-run, multi-agent]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, wan-3-0]
+  frameworks: [python, canvas]
+  tools:
+    - arcmira
+    - yt-dlp
+    - ffmpeg
+    - demucs
+    - librosa
+    - whisper
+    - openrouter
+    - cloudflare-workers-ai
+  notes: A shot-for-shot remake of a 30 s LeBron James edit with Dylan Patel of SemiAnalysis swapped in. GPT Image 2.5 Sunburst drew a six-view character sheet and start and end frames, and Wan 3.0 swapped him into each basketball shot by video-to-video, both through OpenRouter. The scorebug, banners, newspaper and search tags are drawn in code. The middle is ten podcast clips, nine of Dylan and one of Jensen Huang, each found with an Arcmira search that is printed on screen. OpenCV and MediaPipe did the face tracking and mattes, SeedVR2 7B on Modal upscaled the six softest shots, and Deepgram Nova-3 on Workers AI and faster-whisper gave the word times.
+  agent_run:
+    model: claude-opus-5-5
+    human_messages: 167
+    turns: 3040
+    helper_agents: 24
+    tokens:
+      input: 6232
+      output: 2632295
+      cache_read: 652314872
+      cache_write: 17164040
+    file: guide/chat.json
+  sources:
+    claude-opus-5-5:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    wan-3-0:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    arcmira:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    yt-dlp:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    ffmpeg:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    demucs:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    openrouter:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/README.md
+    librosa:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/guide/02-libraries.md
+    whisper:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/guide/02-libraries.md
+    cloudflare-workers-ai:
+      from: page
+      url: https://github.com/zealous1/dylan-patel-hype-video/blob/master/guide/06-models.md
+audio:
+  tracks:
+    - title: How it go
+      artist: Yeat
+      role: music
+      source: existing
+    - title: Announcer lines
+      role: voiceover
+      source: recorded
+      generator: human
+  post: The reference edit's own mix plays throughout. Only the announcer's two lines were swapped, for the artist's phone voice memos placed by cross-correlation and EQ'd toward the original.
+  post_tools: [demucs]
+clips:
+  - from: https://www.youtube.com/watch?v=xWRPXY8vLY4&t=2006
+    at_s: 2006.3
+    len_s: 0.39
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on a16z, from the passage where he says "They got to 2 nanometer before Nvidia."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 20
+        query: nvidia
+        speakerIds: [ent_140776]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=cHgCbDWejIs&t=1942
+    at_s: 1942.6
+    len_s: 0.42
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on Matthew Berman, from the passage where he says "the solder balls connecting the chip and the board would crack."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 20
+        query: nvidia
+        speakerIds: [ent_140776]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=vvlE8-MzxyA&t=699
+    at_s: 699.4
+    len_s: 0.42
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on a16z, from the passage where he says "Like they're saying, don't buy Nvidia chips."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 20
+        query: nvidia
+        speakerIds: [ent_140776]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=mDG_Hx3BSUE&t=8582
+    at_s: 8582.5
+    len_s: 0.39
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on Dwarkesh Patel, from the passage where he says "Huawei has cracked software engineers."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 20
+        query: nvidia
+        speakerIds: [ent_140776]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=jw_o0xr8MWU&t=3908
+    at_s: 3908
+    len_s: 1.26
+    used: video
+    speaker: Jensen Huang
+    what: Jensen Huang at the NVIDIA GTC 2026 keynote, where he says "Dylan Patel had a quote. He accused me of sandbagging." Cut as a zoom-through.
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        query: semianalysis
+        speakerIds: [ent_122115]
+        limit: 3
+      in: https://www.youtube.com/watch?v=jIviHI7fqyc&t=3804
+      note: Found first by a web search for SemiAnalysis news. The keynote was then indexed with a transcript that labels Jensen, and this search finds the moment in another upload. The hype video cuts NVIDIA's own upload.
+  - from: https://www.youtube.com/watch?v=kBCpm1fYrnw&t=7965
+    at_s: 7965.8
+    len_s: 0.42
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on TBPN live from the Cisco AI Summit, from the passage where he says "sacks of meat are actually very cheap."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 20
+        query: nvidia
+        speakerIds: [ent_140776]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=aV26V1UvkJw&t=3286
+    at_s: 3286.3
+    len_s: 0.39
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on Dwarkesh Patel, from the passage where he says "north of $5 trillion of credit."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 10
+        query: trillion
+        speakerIds: [ent_140776]
+        channelIds: [UCXl4i9dYBrFOabk0xGmbkRA]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=_1f-o0nqpEI&t=17284
+    at_s: 17284
+    len_s: 0.42
+    used: video
+    speaker: Dylan Patel
+    what: 'Dylan on Lex Fridman #459, from the passage where he says "could build a power plant and a data center there"'
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 5
+        query: stargate
+        channelIds: [UCSHZKyawb77ixDdsGog4iWA]
+        after: 2024-01-01
+      note: That show has no speaker labels, so the search filters by channel instead of speaker.
+  - from: https://www.youtube.com/watch?v=pE3KKUKXcTM&t=2038
+    at_s: 2038
+    len_s: 0.81
+    used: video
+    speaker: Dylan Patel
+    what: Dylan with Asianometry on Dwarkesh Patel, from a passage where he calls Huawei cracked
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 10
+        query: huawei
+        speakerIds: [ent_140776]
+        channelIds: [UCXl4i9dYBrFOabk0xGmbkRA]
+        after: 2024-01-01
+  - from: https://www.youtube.com/watch?v=E5B0cS6XRkg&t=5202
+    at_s: 5202.5
+    len_s: 0.42
+    used: video
+    speaker: Dylan Patel
+    what: Dylan on Matthew Berman, from the passage where he says "adoption is insane."
+    found:
+      via: arcmira
+      call: arcmira.search
+      input:
+        limit: 10
+        query: insane
+        speakerIds: [ent_140776]
+        channelIds: [UCawZsQWqfGSbCI5yjkdVkTA]
+        after: 2024-01-01
+process:
+  prompts:
+    - stage: stills, character sheet
+      tool: GPT Image 2.5 Sunburst on OpenRouter
+      text: "Character reference sheet of the man in these photos (Dylan Patel: a South Asian man in his late twenties, short dark hair, trimmed beard, slim build). One wide image on a plain light grey background with six views in a row, evenly spaced, each fully inside its own panel with margin on every side: front face close-up; side profile face close-up facing left, the whole head in frame with clear empty space in front of the nose and chin, nothing cropped; back of the head; three-quarter view from the waist up; full-body standing view from the front, head to shoes; full-body standing view from directly behind, head to shoes, showing PATEL above a large 67 on the back of the jersey. Exactly the same face, hairline, beard and skin tone as the photos in every view, photoreal, even studio light. He wears a yellow basketball home jersey with purple trim, the SemiAnalysis wordmark across the chest in purple and the number 67 below it in purple, matching purple shorts; the back of the jersey reads PATEL and 67 in purple. No text labels."
+    - stage: stills, start frame for a swapped shot
+      tool: GPT Image 2.5 Sunburst on OpenRouter
+      text: "Edit the first image only. Replace the basketball player inside the red box with the man from the character sheet (second image, Dylan Patel: a South Asian man in his late twenties, short dark hair, trimmed beard, slim build): his face, hair, beard and skin tone, in the yellow jersey with SemiAnalysis and 67 in purple as on the sheet. Keep that player's exact pose, size, position and the ball. Remove the red box completely. Keep every other player, the crowd, the court, the camera framing, the lighting and every other graphic exactly as they are. Photoreal broadcast still."
+    - stage: motion, a swapped shot (back-down)
+      tool: Wan 3.0 on OpenRouter
+      text: "Edit the reference video. Keep the camera, every other player and every move exactly as they are. Replace the Lakers player wearing number 6 for the whole clip with the man from the character sheet (first reference image): his face exactly as in the two close-up headshots (second and third reference images): a long narrow face, dark eyebrows, short dark hair with no headband, and a short, neatly trimmed beard, never a full or bushy beard; medium-brown skin; a slimmer build than the original player. He wears the yellow jersey with SemiAnalysis and 67 on the front and PATEL above 67 on the back, in purple. The fourth and fifth reference images show exactly how he looks at the start and the end of the clip. Whenever his face turns toward the camera it must be this man's face and beard, not the original player's. He backs down the defender, spins and rises into the jump shot move for move with the number 6. Photoreal NBA broadcast footage, no new cuts."
+    - stage: motion, the datacenter hero
+      tool: Wan 3.0 on OpenRouter
+      text: The man from the character sheet, with the face and short trimmed beard of the two headshots, stands with his arms crossed in the centre aisle of a huge AI datacenter. He starts looking down at the floor, then slowly lifts his head and looks straight into the camera, and at the very end breaks into a big wide smile, exactly between the first and last frames. Arms stay crossed, he barely moves otherwise. Very slow camera push-in. Rack status lights blink softly. Photoreal cinematic footage, no cuts.
+  traces:
+    - kind: chat-summary
+      file: guide/08-chat.md
+  artifacts:
+    - kind: skills-repo
+      url: https://github.com/aimvgg/claude-video-editing-skills
+  guide:
+    - https://github.com/zealous1/dylan-patel-hype-video/blob/master/RECIPE.md
+    - https://github.com/zealous1/dylan-patel-hype-video/tree/master/guide
+  steps:
+    - part: research
+      tool: ffmpeg
+      did: Measured every cut, flash and flicker of the reference edit frame by frame before looking at it.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/analysis/transitions/measure.py
+    - part: research
+      tool: arcmira
+      did: Found each podcast beat with an Arcmira search, most on Dylan's speaker id, one episode per beat, and printed the search on screen.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/sources.json
+    - part: vocals
+      tool: demucs
+      did: Kept the original mix and replaced only the announcer's two lines with the artist's own recorded voice memos.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/audio/audit/build.py
+    - part: stills
+      tool: openrouter
+      did: GPT Image 2.5 Sunburst built a six-view character sheet, then a start and end frame for every swapped shot.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/starts/gen.mjs
+    - part: motion
+      tool: openrouter
+      model: wan-3-0
+      did: Swapped Dylan into each shot by video-to-video, with the slowed source span, the sheet and both frames as references.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/vid.mjs
+    - part: edit
+      tool: claude-code
+      did: Graded each generated take frame by frame to match the reference and redrew the scorebug and banners in code.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/lookmatch.py
+    - part: graphics
+      tool: claude-code
+      did: Rendered the newspaper as an HTML canvas page, frame by frame in headless Chrome.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/newspaper/render.mjs
+    - part: edit
+      tool: claude-code
+      did: Cut ten podcast clips, nine of Dylan and one of Jensen, into 7 s with a face-matched zoom-through and a halation wrap on a person matte.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/fastcuts/build.py
+    - part: motion
+      tool: openrouter
+      model: wan-3-0
+      did: Built the ending, the jersey from behind and a breathing side profile cut out by an Apple Vision matte, then the SemiAnalysis logo.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/profile/build.py
+    - part: render
+      tool: claude-code
+      did: Upscaled the six softest shots with SeedVR2 7B at 1440 on a rented H100 on Modal, then Lanczos to 1080.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/upscale-sweep/modal_seedvr2.py
+    - part: render
+      tool: ffmpeg
+      did: Assembled at 30 fps with a film look borrowed from the reference's flicker and a name-burn opener.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/master/render.py
+    - part: render
+      tool: ffmpeg
+      did: Checked every candidate for 902 frames, audio to the last frame, loudness and true peak before anyone watched it.
+      source: https://github.com/zealous1/dylan-patel-hype-video/blob/master/code/shots/fastcuts/lab/splice.sh
+  research:
+    file: guide/research-calls.json
+  storyboard:
+    file: guide/storyboard/storyboard.json
+    schema: reel-storyboard/1
+  attempts:
+    slots: 12
+    takes: 122
+    kept: 12
+  checkpoints:
+    - id: Swaps
+      at: 2026-10-17T06:35Z
+      changed: First Wan 3.0 take for every swapped shot, at real time
+    - id: C0
+      at: 2026-10-17T17:14Z
+      changed: First full render at 30 and 60 fps, with the original audio and the announcer muted
+    - id: C1
+      at: 2026-10-17T19:41Z
+      changed: Worn film pass at 30 fps
+    - id: C2
+      at: 2026-10-17T21:32Z
+      changed: The six softest shots upscaled with SeedVR2
+    - id: C2d
+      at: 2026-10-17T22:17Z
+      changed: "Audio D: the reference mix everywhere, with only the announcer's words in the artist's voice"
+    - id: C3
+      at: 2026-10-17T22:29Z
+      changed: Upscale C (7B at 1440) chosen over A, B and Lanczos
+    - id: C3-pod
+      at: 2026-10-18T00:19Z
+      changed: Four podcast sections, A to D, with every beat re-sourced through search
+    - id: C4
+      at: 2026-10-18T01:05Z
+      changed: Lowercase searches on the jersey and the profile
+    - id: C5
+      at: 2026-10-18T01:21Z
+      changed: The name2 opener burns DYLAN then PATEL into the first 0.6 s
+    - id: C5-pod
+      at: 2026-10-18T01:33Z
+      changed: Four ways to make Dylan pop on podcast section B2, P1 to P4
+    - id: C6
+      at: 2026-10-18T01:53Z
+      changed: Podcast section B2 with P2 halation
+    - id: C6-S2
+      at: 2026-10-18T02:21Z
+      changed: A cel-shaded Super Saiyan 2 aura with lightning on the hero's last 12 frames
+      shipped: true
+  taste_calls:
+    - call: Keep the basketball, change the person
+      why: The original works, so the craft stays and only the person changes
+      replaced: A from-scratch edit
+      quote: keep most of the basketball (make it dylan)
+      source: chat
+    - call: Overlays drawn in software, not by the video model
+      why: A model draws text and graphics differently every run, and code is exact
+      replaced: Generated scorebugs and banners
+      quote: honestly i think we can do that and the score box after the fact with software overlay. we just need to get clip right.
+      source: chat
+    - call: Get the light beard right
+      why: The likeness lives in the beard
+      replaced: Full, bushy beards in early takes
+      quote: rly important to get that light beard right with the face matching
+      source: chat
+    - call: Number 67 on every jersey
+      why: One jersey number everywhere
+      replaced: Mixed numbers
+      quote: all patel frames will be 67
+      source: chat
+    - call: Every search tag is the real search
+      why: A tag must be literally true, so three beats picked by hand were re-sourced through search
+      replaced: Three beats picked by hand at round timestamps
+    - call: Worn film look
+      why: It matches the reference's projector feel at its end
+      replaced: The Classic and Match looks
+    - call: 30 fps over 60
+      why: The newspaper reads clearer at 30, and RIFE in-betweens smeared text at 60
+      replaced: 60 fps
+      quote: Some of the newspaper stuff is remarkably clear on the 30, so that's why I'm going with that
+      source: chat
+    - call: Audio D
+      why: It keeps the song whole and swaps only the announcer's words
+      replaced: Muting the vocal stem (mixes A to C)
+      quote: honestly, I love audio D. I thought that sounded cooler on my laptop speakers.
+      source: chat
+    - call: Upscale C, SeedVR2 7B at 1440
+      why: Laplacian sharpness rose 2x to 2.6x per shot, with no seam
+      replaced: SeedVR2 3B, 7B at 1080, and Lanczos
+    - call: The name2 opener
+      why: Other names appear in the source, so his has to come first
+      replaced: A face flash, a logo burn and a broadcast intro
+      quote: there are other people's names that show up in the clip
+      source: chat
+    - call: Zoom-through B, then B2
+      why: It centers his face like the original, and the zoom carries into the next shot
+      replaced: Podcast sections A, C and D
+      quote: b is better... officially
+      source: chat
+    - call: P2 halation to make him pop
+      why: Halation wraps him without whitening the tags
+      replaced: P1, P3 and P4 (the agent's ranking had picked P4)
+      quote: b2b p2 is goated
+      source: chat
+    - call: A Super Saiyan aura on the hero, S2
+      why: One finish on the hero, on the kick at 20.4 s
+      replaced: Eye fire, energy eyes, S1 and S3
+      quote: I think I just want to go with the Super Saiyan one, man.
+      source: chat
+    - call: Lowercase searches
+      why: They read as real queries
+      replaced: Title-case tags
+      quote: make all the searches lowercase
+      source: chat
+    - call: Speaker first in each search tag
+      why: Changing only the query reads better than retyping the whole line
+      replaced: Query-first tags
+      quote: also maybe we put speaker first bc changing query by deleting everything is weird
+      source: chat
+    - call: The jersey shot stays video
+      why: The crossfade lost its feel when one side was a still
+      replaced: A still under the crossfade
+      quote: way less vibey when they're not both video
+      source: chat
+    - call: No counter on the end card
+      replaced: A counter rolling up to 156 videos and 37 channels
+      quote: don't even put the counter
+      source: chat
+    - call: 16:9 only
+      replaced: A vertical cut
+      quote: I don't think we're going to go vertical on this.
+      source: chat
+  cost_breakdown:
+    - what: Wan 3.0 video generation on OpenRouter
+      usd: 18.24
+      source: guide/models.json
+    - what: GPT Image 2.5 Sunburst stills on OpenRouter
+      usd: 2.45
+      source: guide/models.json
+    - what: Model tests (Hailuo 3 and GPT Image 2) on OpenRouter
+      usd: 0.85
+      source: guide/models.json
+    - what: SeedVR2 upscale GPU time on Modal
+      usd: 11.24
+      source: guide/chat.json
+    - what: RIFE 60 fps test GPU time on Modal
+      usd: 0.71
+      source: guide/chat.json
+    - what: Arcmira searches (estimate)
+      credits: 1000
+      source: guide/research-calls.json
+  time_spent: Two days, 16 to 17 Oct 2026 (Pacific), 167 messages from the artist
+  cost: $21.54 of logged image and video generation on OpenRouter plus $11.95 of logged GPU time on Modal (SeedVR2 and RIFE), $33.49 in all. Claude Code ran on a Claude subscription; its tokens would come to $277.98 at API list prices.
+source_repo: https://github.com/zealous1/dylan-patel-hype-video
+derived_from:
+  kind: remake
+  url: https://www.youtube.com/watch?v=_g0Bx6o58aE
+  title: LeBron James - How it go (NBA EDIT) 4k
+  creator: Zweng
+  kept: [cuts and timing, camera moves, film flicker, the song and audio bed]
+  replaced:
+    - LeBron James, now Dylan Patel
+    - the jersey, now SemiAnalysis 67
+    - the scorebug and banners
+    - the newspaper front page
+    - the announcer's two lines
+    - the middle, now ten podcast clips
+    - the ending's logo
+people:
+  - name: Dylan Patel
+    role: subject
+  - name: Jensen Huang
+    role: quoted
+evidence: source-repo
+i_am_the_artist: true
+status: listed

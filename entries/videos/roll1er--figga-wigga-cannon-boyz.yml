@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Figga Wigga - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2094779804994429218
+  duration_s: 143
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, mascot, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Cannon Boyz song video credited to boneGPT's Slop Cannon; part of a run of songs by the same artist.
+audio:
+  tracks:
+    - title: Figga Wigga
+      artist: Cannon Boyz
+      role: music
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

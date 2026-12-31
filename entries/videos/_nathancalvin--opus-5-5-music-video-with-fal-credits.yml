@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 music video with fal credits
+artist:
+  name: Nathan Calvin
+  x: _NathanCalvin
+video:
+  url: https://x.com/_NathanCalvin/status/2105062906291167432
+  duration_s: 142
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  generators: [fal]
+  notes: Used donaldjewkes's prompt with Opus 5.5, a couple of iteration rounds, about 2 hours and some fal credits.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

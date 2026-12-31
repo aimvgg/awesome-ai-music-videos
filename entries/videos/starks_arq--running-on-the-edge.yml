@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Running on the Edge
+artist:
+  name: Amir D
+  x: starks_arq
+video:
+  url: https://x.com/starks_arq/status/2103899473604923458
+  duration_s: 98
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Song about the artist's relationship with Claude; Opus 5.5 made the video using only code.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Running on the Edge
+      role: music
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

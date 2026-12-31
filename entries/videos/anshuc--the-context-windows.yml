@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Context Windows
+artist:
+  name: Anshu
+  x: anshuc
+video:
+  url: https://x.com/anshuc/status/2106131543752122774
+  duration_s: 200
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed, long-agent-run]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, qwen-image-2-1, soulx-singer]
+  frameworks: [blender-python, python]
+  tools: [blender]
+  notes: "Opus 5.5 made the band's video locally in 24 hours: Blender and Python 3D, Qwen-Image 2.1 images, GarageBand-based music (file format reverse engineered), SoulX-Singer vocals on MLX."
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: The Context Windows
+      artist: The Context Windows
+      role: music
+      source: generated
+      generator: garageband
+    - title: The Context Windows
+      artist: The Context Windows
+      role: vocals
+      source: generated
+      generator: soulx-singer
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Claude! Everything is Claude. I just asked for an original guitar riff, then more instruments, then a whole band and music video
+      url: https://x.com/anshuc/status/2106277917013823939
+    - a: All the band member identities are saved in a bunch of markdown files, so I think so! I kinda want to use this as a benchmark for future Claude models and see if the songs get better 😂
+      url: https://x.com/anshuc/status/2106432960719389039
+evidence: artist-post
+i_am_the_artist: false
+status: listed

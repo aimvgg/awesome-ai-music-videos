@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank - Family Tradition (Hank Williams Jr. cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2108555159253229670
+  duration_s: 240
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI cover of Family Tradition in Hank Hill's voice; the artist says it was a paid commission.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Family Tradition
+      artist: Hank Williams Jr. (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

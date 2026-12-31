@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bobby - COMË N GO (Yeat cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2099917657084448961
+  duration_s: 200
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI cover of Yeat's Come N Go by a character voice ('Bobby'), made in Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: COMË N GO
+      artist: Yeat (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

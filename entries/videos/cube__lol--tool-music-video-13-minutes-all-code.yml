@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tool music video, 13 minutes, all code
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2102879729594343605
+  duration_s: 833
+  aspect: 9:16
+kind: [music-video]
+tags: [vertical, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 made a 13 minute music video to an existing Tool recording entirely with code.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Tool
+      role: music
+      source: existing
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

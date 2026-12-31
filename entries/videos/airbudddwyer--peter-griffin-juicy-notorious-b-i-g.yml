@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Peter Griffin - Juicy (Notorious B.I.G. cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2100425158490021971
+  duration_s: 303
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody, cartoon, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  tools: [uvr5, rvc, audacity]
+  notes: "About an hour and $67 of Slop Cannon credits: agent given the original video link, the song and a picture of Peter. Voice via stem split and voice conversion."
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Juicy
+      artist: Notorious B.I.G. (original), AI cover
+      role: vocals
+      source: generated
+      generator: rvc
+    - title: Juicy
+      artist: The Notorious B.I.G.
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - q: How much did it cost to make it?
+      q_url: https://x.com/AndyCazzola/status/2100441350990668073
+      a: Like $67 (it's $13.33 per minute).
+      url: https://x.com/AirBuddDwyer/status/2100443084949430525
+    - q: Can you share your AI voice changing music magic with me?
+      q_url: https://x.com/BASSET_HOUND_AI/status/2100598190009438315
+      a: |-
+        1. Use UVR5 (ultimate vocal remover) to stem it.
+        2. Use RVC webUI to change the voice on the isolated vocal track (get voice models from voice-models dot com).
+        3. Use audacity or equiv to combine the converted vocal track (produced by step 2) with the isolated instrumental track.
+      url: https://x.com/AirBuddDwyer/status/2100604353346240670
+  time_spent: About an hour
+  cost: About $67 of Slop Cannon credits ($13.33 per minute)
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

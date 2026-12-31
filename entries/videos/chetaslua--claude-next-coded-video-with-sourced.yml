@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude Next coded video with sourced images and music
+artist:
+  name: Chetaslua
+  x: chetaslua
+video:
+  url: https://x.com/chetaslua/status/2109375245320847702
+  duration_s: 51
+  aspect: 16:9
+kind: [music-video, motion-graphics]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-next]
+  notes: Claude chose existing images and music and coded the rest, including art direction, in about 2.5 hours; model showcase.
+  sources:
+    claude-next:
+      from: post
+prompt:
+  shared: none
+process:
+  answers:
+    - q: |-
+        What’s claude next, inage-gen model?
+
+        Also what in my god’s name is this😳
+      q_url: https://x.com/techikansh/status/2109376447437517112
+      a: not an image model this is image used as asset decided by claude itself , but yeah it can code image also next post will be pure code no external assets and it will mog image gen model
+      url: https://x.com/chetaslua/status/2109377744039821336
+    - q: This looks very good brother but this does not look correct to me. I feel like I'm definitely seeing existing video being Sort of shoddily rotoscoped here?
+      q_url: https://x.com/MinuteMovies3/status/2109376511648117018
+      a: |-
+        its using existing image and music definitely i mentioned in thread but everything is claude own decision 
+
+        next post is image gen pure code no external assets at all it mogs every image gen model
+      url: https://x.com/chetaslua/status/2109380389060178370
+inferred: [entry]
+unknown: [made_with.models, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I've got a theory
+artist:
+  name: Captain HaHaa
+  x: CaptainHaHaa
+video:
+  url: https://x.com/CaptainHaHaa/status/2107847651173503365
+  duration_s: 150
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-2-1]
+  generators: [invideo]
+  notes: Experiment with Nano Banana 2.1 on invideo; no storyboard, built straight up.
+audio:
+  tracks:
+    - title: I've got a theory
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

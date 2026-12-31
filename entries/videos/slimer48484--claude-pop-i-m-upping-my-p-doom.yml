@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude-Pop - I'm Upping My P(Doom)
+artist:
+  name: deckard
+  x: slimer48484
+video:
+  url: https://x.com/slimer48484/status/2097752569212756134
+  duration_s: 157
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  notes: "Remix: remixed audio over the original Claude-made P(doom) video. The poster says he did not make the video; music from Suno v6 per the poster."
+  sources:
+    claude:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/slimer48484/status/2102771604338200586
+    suno-v6:
+      from: reply
+      url: https://x.com/slimer48484/status/2103134792569274515
+audio:
+  tracks:
+    - title: I'm Upping My P(Doom)
+      artist: Claude-Pop
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+process:
+  answers:
+    - a: sorry the Video is claude, the music is from Suno V6 and was written by humans+base model AI
+      url: https://x.com/slimer48484/status/2103134792569274515
+version_of: im-upping-my-p-doom
+inferred: [made_with.method, artist]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

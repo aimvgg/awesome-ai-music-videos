@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LON3R JOHNY - 25 DE ABRIL ft. Plutonio (Opus 5.5 clip)
+artist:
+  name: Gonçalo Canhoto 🇵🇹
+  x: goncalo_canhoto
+video:
+  url: https://x.com/goncalo_canhoto/status/2103945822085738890
+  duration_s: 172
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "Opus 5.5 (Max) made a clip for an existing Portuguese song in three prompts: lyric sync and fetched artist images."
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: 25 de Abril
+      artist: Lon3r Johny ft. Plutonio
+      role: music
+      source: existing
+prompt:
+  shared: none
+people: [Lon3r Johny, Plutonio]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

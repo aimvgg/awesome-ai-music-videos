@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: the grove still stands (trip-hop remix) [Slop Cannon]
+artist:
+  name: Kallistos III
+  x: kallistosiii
+video:
+  url: https://x.com/kallistosiii/status/2105513256102355120
+  duration_s: 283
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, remix]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Trip-hop remix with Suno-generated audio of a song by BiggieSlonk14; video by Slop Cannon (credit boneGPT).
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/kallistosiii/status/2105536181102682605
+audio:
+  tracks:
+    - title: the grove still stands
+      artist: BiggieSlonk14 (original), trip-hop remix
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

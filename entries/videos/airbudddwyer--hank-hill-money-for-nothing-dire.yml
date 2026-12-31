@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hank Hill - Money for Nothing (Dire Straits cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2103367252334854483
+  duration_s: 279
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon]
+  notes: Claude drove Slop Cannon to remake the video shot for shot from a YouTube link; ChatGPT generated character assets; about an hour.
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2103451973986963880
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Money for Nothing
+      artist: Dire Straits (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        1. I already had the song made (its kind of my thing).
+        2. Use Chat GPT to gen assets like "Dale but he looks like the tall guy from Money for Nothing video" and Bill for the fat guy. I also did Hank with the glowing headband and the dog and Bobby the same way.
+        3. Tell Claude I want to make a shot-for-shot remake of "Money for Nothing" and give it the youtube link.
+        4. Wait about an hour.
+        5. Profit!
+      url: https://x.com/AirBuddDwyer/status/2103451973986963880
+    - a: And if that wasn't clear I used the slop cannon (https://slop.cc) but I made Claude do it. It literally just did everything for me in the background (and asked me to confirm the part that costs money).
+      url: https://x.com/AirBuddDwyer/status/2103452756384371090
+evidence: artist-post
+i_am_the_artist: false
+status: listed

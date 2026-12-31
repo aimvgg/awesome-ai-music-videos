@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lyric music video for my song (Sonnet 5.5, one prompt)
+artist:
+  name: enji vi
+  x: original_ngv
+video:
+  url: https://x.com/original_ngv/status/2104660974288699505
+  duration_s: 183
+  aspect: 16:9
+kind: [lyric-video, motion-graphics, music-video]
+tags: [one-prompt, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-sonnet-5-5]
+  notes: One prompt on Sonnet 5.5 xHigh in 30 minutes; motion graphics matched lyrics and vibe first try; faster than Opus 5.5.
+  sources:
+    claude-sonnet-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: existing
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

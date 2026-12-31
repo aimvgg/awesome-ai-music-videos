@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 painting-engine music video
+artist:
+  name: Sanja
+  x: SanjanaBandara
+video:
+  url: https://x.com/SanjanaBandara/status/2103574159255318549
+  duration_s: 60
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 built a painting engine from scratch and produced the song, characters and every frame; the artist also plugs their faceless-YouTube tool.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

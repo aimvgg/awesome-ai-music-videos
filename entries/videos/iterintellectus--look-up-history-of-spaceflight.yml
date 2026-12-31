@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LOOK UP (history of spaceflight)
+artist:
+  name: vittorio
+  x: IterIntellectus
+video:
+  url: https://x.com/IterIntellectus/status/2109275117071335839
+  duration_s: 210
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  agent: other
+  models: [grok]
+  generators: [grok-app]
+  notes: Asked Grok Bot, the Grok agent on X, for a music video about the history of spaceflight; it took 14 hours in one shot. The video and song models it used are not stated.
+audio:
+  tracks:
+    - title: LOOK UP
+      role: music
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - q: how many hours does this take?
+      q_url: https://x.com/PieterPietson/status/2109283500730044769
+      a: 14h, one shot
+      url: https://x.com/IterIntellectus/status/2109288959901872503
+  time_spent: 14 hours, one shot
+inferred: [made_with.generators]
+unknown: [made_with.method, audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

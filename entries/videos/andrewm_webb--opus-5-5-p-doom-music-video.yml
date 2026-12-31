@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 p(doom) music video
+artist:
+  name: Andrew M. Webb
+  x: AndrewM_Webb
+video:
+  url: https://x.com/AndrewM_Webb/status/2104221702418837743
+  duration_s: 157
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Another Opus 5.5 video for the p(doom) song, produced in segments with feedback after an art-style experiment phase; two reference videos given but imagery not to be reused.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: upping my p(doom)
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        I told it to have an experimental phase where it tried out different art styles and tools, and I picked out a few things I liked
+
+        I gave it two existing videos as reference, but told it not to reuse any of the imagery from them
+
+        After that it mostly just got on with it. I had it produce the video in segments and render them all frequently so I could give feedback. My feedback was mostly "this scene isn't interesting" and pointing out a few flaws
+
+        I think the the only two ideas I provided were the "biblically accurate angel" and the von Neumann replicator (https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor)
+      url: https://x.com/AndrewM_Webb/status/2104293945228620052
+version_of: im-upping-my-p-doom
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: REN - NO GUEST LIST (debut music video)
+artist:
+  name: Sleepless AI
+  x: SleeplessAI_Lab
+video:
+  url: https://x.com/SleeplessAI_Lab/status/2095737543559930149
+  duration_s: 150
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Debut music video for REN, an AI artist from Sleepless AI.
+audio:
+  tracks:
+    - title: NO GUEST LIST
+      artist: REN
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+unknown: [audio.tracks, made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

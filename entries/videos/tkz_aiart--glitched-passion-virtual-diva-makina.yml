@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Glitched Passion (virtual diva MAKINA)
+artist:
+  name: たくぞー｜AI動画ツール実測レビュー
+  x: tkz_aiart
+video:
+  url: https://x.com/tkz_aiart/status/2081340443070189690
+  duration_s: 17
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: hybrid
+  models: [seedance-2-0, claude]
+  frameworks: [remotion]
+  generators: [higgsfield]
+  tools: [blender, capcut]
+  notes: Seedance 2.0 via Higgsfield MCP driven by Claude; Blender camera work; Codex storyboard; ChatGPT lyrics; Remotion subtitles; CapCut edit. About 20,000 yen extra cost. Clip of a 3:14 MV.
+  sources:
+    seedance-2-0:
+      from: post
+    claude:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Glitched Passion
+      artist: MAKINA (virtual diva)
+      role: vocals
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

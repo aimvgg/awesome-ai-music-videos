@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 music video
+artist:
+  name: Yassine Zaanouni
+  x: YassineZaanouni
+video:
+  url: https://x.com/YassineZaanouni/status/2104093369727361115
+  duration_s: 22
+  aspect: other
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: The artist says Opus 5.5 made a music video; no process shared.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

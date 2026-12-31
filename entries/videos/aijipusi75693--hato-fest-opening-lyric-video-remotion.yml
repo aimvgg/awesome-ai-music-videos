@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hato Fest opening lyric video (Remotion + Three.js)
+artist:
+  name: FEEL YOU AI音楽映像クリエイター
+  x: aijipusi75693
+video:
+  url: https://x.com/aijipusi75693/status/2106201281199284735
+  duration_s: 40
+  aspect: 16:9
+kind: [lyric-video, motion-graphics]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [remotion, threejs]
+  notes: Suno song, Claude timed lyrics character by character, Remotion and Three.js for 3D. No video generation and no After Effects.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Hato Fest opening
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

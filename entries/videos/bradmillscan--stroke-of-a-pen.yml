@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Stroke of a Pen
+artist:
+  name: Brad Mills 🔑⚡️
+  x: bradmillscan
+video:
+  url: https://x.com/bradmillscan/status/2103108967194833310
+  duration_s: 203
+  aspect: 9:16
+kind: [music-video]
+tags: [multi-agent, beat-sync, vertical]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 read the author's Bitcoin and monetary-history wikis; ElevenLabs made the track; an agent swarm coded a 3:23 portrait reel with about 75 beat-cut shots.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Stroke of a Pen
+      role: music
+      source: generated
+      generator: elevenlabs
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        fair point! 
+
+        It's nuts yesterday I tested the same workflow with:
+
+        hermes powered by opus 5.5 
+        hermes powered by GPT 6 Sol
+        grok bot + https://slop.cc
+        muse controlling claude code with opus 5.5
+
+        the best one was straight up opus 5.5
+      url: https://x.com/bradmillscan/status/2103473040931848212
+evidence: artist-post
+i_am_the_artist: false
+status: listed

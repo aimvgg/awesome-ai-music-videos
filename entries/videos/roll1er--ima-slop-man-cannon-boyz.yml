@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ima Slop Man - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2096272851548696636
+  duration_s: 153
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Original Cannon Boyz song made with Suno 'with a little sauce'; video from Slop Cannon.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/Roll1er/status/2096276999073636657
+    suno:
+      from: reply
+      url: https://x.com/Roll1er/status/2096296519255445941
+audio:
+  tracks:
+    - title: Ima Slop Man
+      artist: Cannon Boyz
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

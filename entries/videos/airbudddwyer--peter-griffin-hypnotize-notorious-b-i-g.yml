@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Peter Griffin - Hypnotize (Notorious B.I.G. cover) [Slop Cannon Edition]
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2109285633399099566
+  duration_s: 229
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, cartoon, mascot, sloptoberfest, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: AI cover with cartoon Peter Griffin, Sloptoberfest entry made with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Hypnotize
+      artist: The Notorious B.I.G. (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Yeah the audio is free. The videos cost like $50 each to make. Working on it as fast as I can though.
+      url: https://x.com/AirBuddDwyer/status/2109647367448268985
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

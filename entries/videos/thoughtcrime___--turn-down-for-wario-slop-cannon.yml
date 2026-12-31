@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Turn Down for Wario (Slop Cannon)
+artist:
+  name: thoughtcrime
+  x: thoughtcrime___
+video:
+  url: https://x.com/thoughtcrime___/status/2090658822478282910
+  duration_s: 195
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cartoon, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon parody of 'Turn Down for What' starring Wario.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Turn Down for Wario
+      role: music
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

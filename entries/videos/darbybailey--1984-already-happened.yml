@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 1984 Already Happened
+artist:
+  name: Darby 🖍️💫
+  x: Darbybailey
+video:
+  url: https://x.com/Darbybailey/status/2105486961746042989
+  duration_s: 230
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  generators: [midjourney]
+  notes: Gave Opus 5.5 anabology's prompt folders, Midjourney images and a song, following the Claude overnight video prompt pattern.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

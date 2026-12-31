@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Laufey - From The Start (Cupid AI music video)
+artist:
+  name: Caden Flux
+  x: Caden_Flux
+video:
+  url: https://x.com/Caden_Flux/status/2083790804380946876
+  duration_s: 174
+  aspect: 16:9
+kind: [music-video]
+tags: [cartoon]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [oiioii]
+  notes: Song taken from YouTube and turned into a lyric-synced storyboard in OiiOii's Music Video feature, with character sheets and style guides, then rendered.
+audio:
+  tracks:
+    - title: From The Start
+      artist: Laufey
+      role: music
+      source: existing
+prompt:
+  shared: partial
+  text: |
+    SCRIPT:
+
+    Concept: Cupid's Worst Employee
+
+    0:00 - 0:11 (Intro)
+
+    A lively Cupid Headquarters in the clouds. Busy Cupids fire arrows and celebrate successful matches. Our clumsy rookie Cupid spots one human boy through a magical viewing portal. Her pupils instantly become heart-shaped, she blushes, kicks her feet, and accidentally hugs her bow instead of shooting.
+
+    0:11 - 0:28 (Verse 1)
+
+    "Don't you dare look at me that way" The boy briefly looks toward the sky. She freezes with huge heart eyes, flustered smile, glowing cheeks.
+
+    "I don't need reminders..."  She forces a confident smile, then secretly peeks again.
+
+    "How you don't feel the same"  He casually walks away without noticing her. Her smile drops.
+
+    "Oh, the burning pain"  She grabs her chest dramatically as a heart arrow shoots into her by accident, tiny flames and hearts bursting around her while coworkers sigh.
+
+    0:29 - 0:50 (Verse 2)
+
+    "Listening to you harp on 'bout some new soulmate" The portal now shows the boy happily on a cute date with another girl. They laugh, share a milkshake, walk together.
+
+    "She's so perfect..." As he keeps talking, our Cupid rolls her eyes, imitates him with exaggerated mouth movements, waves her hands doing sarcastic "blah blah blah" gestures, fake yawns, and sticks out her tongue.
+
+    "Oh, how I wish you'll wake up one day"  She imagines him suddenly leaving the date and running toward her.
+
+    "Run to me, confess your love..."  Fantasy: he dramatically kneels with flowers. Just before he speaks,
+process:
+  answers:
+    - a: |-
+        Here's the workflow I used:
+
+        • Upload the song.
+        • Create a lyric-synced storyboard.
+        • Add character references and style guides.
+        • Hit Generate.
+
+        @OiiOii_AI  transforms the storyboard into a complete music video, breaking it into cinematic shots, maintaining character consistency, suggesting improvements, and rendering the final film, all through a simple chat interface.
+      url: https://x.com/Caden_Flux/status/2083791407073116414
+    - a: |-
+        SCRIPT:
+
+        Concept: Cupid's Worst Employee
+
+        0:00 - 0:11 (Intro)
+
+        A lively Cupid Headquarters in the clouds. Busy Cupids fire arrows and celebrate successful matches. Our clumsy rookie Cupid spots one human boy through a magical viewing portal. Her pupils instantly become heart-shaped, she blushes, kicks her feet, and accidentally hugs her bow instead of shooting.
+
+        0:11 - 0:28 (Verse 1)
+
+        "Don't you dare look at me that way" The boy briefly looks toward the sky. She freezes with huge heart eyes, flustered smile, glowing cheeks.
+
+        "I don't need reminders..."  She forces a confident smile, then secretly peeks again.
+
+        "How you don't feel the same"  He casually walks away without noticing her. Her smile drops.
+
+        "Oh, the burning pain"  She grabs her chest dramatically as a heart arrow shoots into her by accident, tiny flames and hearts bursting around her while coworkers sigh.
+
+        0:29 - 0:50 (Verse 2)
+
+        "Listening to you harp on 'bout some new soulmate" The portal now shows the boy happily on a cute date with another girl. They laugh, share a milkshake, walk together.
+
+        "She's so perfect..." As he keeps talking, our Cupid rolls her eyes, imitates him with exaggerated mouth movements, waves her hands doing sarcastic "blah blah blah" gestures, fake yawns, and sticks out her tongue.
+
+        "Oh, how I wish you'll wake up one day"  She imagines him suddenly leaving the date and running toward her.
+
+        "Run to me, confess your love..."  Fantasy: he dramatically kneels with flowers. Just before he speaks, the fantasy pops like a bubble and she's back alone in the office.
+
+        0:51 - 1:15 (Chorus)
+
+        Every time the song mentions Cupid, she tries shooting a love arrow at him. Each arrow wildly curves back and hits her instead. Hearts explode from her eyes, she floats in the air lovestruck, then snaps back and tries again. Soon hundreds of enchanted arrows chase her through Cupid HQ. She runs, slides across desks, swings from clouds, laughing and screaming while coworkers desperately dodge flying arrows.
+
+        1:16 - 1:35 (Instrumental)
+
+        Fast comedic montage. Misfired arrows accidentally make random couples fall in love, office workers, pigeons, statues, coffee cups, clouds, even two grumpy Cupids. The headquarters becomes a colorful heart-filled disaster while she races around trying to undo the chaos.
+
+        1:36 - 1:57 (Verse 3)
+
+        "What's a girl to do?"  She dramatically flops onto a fluffy cloud, staring at the blue sky.
+
+        "Unrequited, terrifying"  She clutches a giant heart that's cracking.
+
+        "Love is driving me a bit insane"  She frantically paces, hair messy, surrounded by spinning hearts.
+
+        "I'm telling you today"  She grabs a glowing golden arrow labeled "Confession," determined.
+
+        1:58 - 2:49 (Final Chorus & Outro)
+
+        She flies to Earth ready to confess. Every attempt is interrupted by magical accidents the golden arrow slips away, bouncing through the city and causing couples everywhere to fall in love. She chases it across rooftops, cafés, parks, and busy streets while the boy unknowingly follows the trail.
+
+        At the very end she finally catches the arrow... but it boomerangs and gently pokes her instead. She laughs, shrugs, heart eyes return, and flies back to Cupid Headquarters where everyone cheers for their favorite lovable disaster as pink hearts fill the sky.
+      url: https://x.com/Caden_Flux/status/2083791580235002050
+people: [Laufey]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

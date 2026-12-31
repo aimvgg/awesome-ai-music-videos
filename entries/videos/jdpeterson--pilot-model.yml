@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pilot Model
+artist:
+  name: Josh Peterson
+  x: jdpeterson
+video:
+  url: https://x.com/jdpeterson/status/2106241737983463512
+  duration_s: 209
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, parody]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, midjourney-image, grok-imagine, veo]
+  generators: [midjourney]
+  notes: Chopped and screwed Suno track, Midjourney stills, motion from Grok Imagine and Google Veo, 1980s-style code-rendered motion graphics; orchestrated by Opus 5.5. Satire on Meta data center tax credits.
+  sources:
+    claude-opus-5-5:
+      from: post
+    veo:
+      from: reply
+      url: https://x.com/jdpeterson/status/2106243948398391402
+    midjourney:
+      from: reply
+      url: https://x.com/jdpeterson/status/2106243948398391402
+    suno:
+      from: reply
+      url: https://x.com/jdpeterson/status/2106243948398391402
+audio:
+  tracks:
+    - title: Pilot Model
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: song
+      tool: suno
+      did: A Suno track, chopped and screwed
+      source: https://x.com/jdpeterson/status/2106243948398391402
+    - part: stills
+      model: midjourney-image
+      did: Midjourney made the stills
+      source: https://x.com/jdpeterson/status/2106243948398391402
+    - part: motion
+      model: grok-imagine
+      did: Grok Imagine and Google Veo put them in motion
+      source: https://x.com/jdpeterson/status/2106243948398391402
+    - part: graphics
+      did: 1980s-style motion graphics rendered in code
+      source: https://x.com/jdpeterson/status/2106243948398391402
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Claude Opus 5.5 orchestrated the whole video
+      source: https://x.com/jdpeterson/status/2106243948398391402
+  answers:
+    - a: |-
+        How it was made: a Suno track I chopped and screwed; Midjourney stills; motion from Grok Imagine and Google Veo; 1980s-style motion graphics rendered in code.
+
+        Orchestrated by Claude Opus 5.5. Made with AI. All characters are fictional, and every quote on screen is verbatim.
+      url: https://x.com/jdpeterson/status/2106243948398391402
+evidence: artist-post
+i_am_the_artist: false
+status: listed

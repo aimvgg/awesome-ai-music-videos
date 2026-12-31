@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 one-prompt music video made overnight
+artist:
+  name: Min Choi
+  x: minchoi
+video:
+  url: https://x.com/minchoi/status/2106027834217259394
+  duration_s: 270
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, long-agent-run]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [hyperframes]
+  repos: [heygen-com/hyperframes]
+  notes: The artist made the song in Suno v6, gave Opus 5.5 one prompt, and woke up to the video 12 hours later; Opus did the motion graphics and editing with Hyperframes skills, and the artist says nothing else was needed.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/minchoi/status/2106028846503895350
+    suno-v6:
+      from: reply
+      url: https://x.com/minchoi/status/2106037619142644198
+audio:
+  tracks:
+    - title: Feel the AGI
+      artist: Min Choi
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+      url: https://open.spotify.com/album/4wcjoXPxOvQrJSdYckBgBG
+prompt:
+  shared: none
+process:
+  answers:
+    - q: made only with opus? nothing else?
+      q_url: https://x.com/just_adev/status/2106068984038560181
+      a: I only fed one prompt + music.  Opus 5.5 did the rest with Skills, API including editing
+      url: https://x.com/minchoi/status/2106076077965930664
+    - q: What did you use for your music model and video generation? I used YuE2 before and it’s great
+      q_url: https://x.com/jasonjias/status/2106175571617317293
+      a: I used Suno v6.  Opus 5.5 did all the motion graphic/video generation + Hyperframes skills
+      url: https://x.com/minchoi/status/2106178548163809301
+    - q: Are you using only 5.5 and suno, or are you using Higgsfield, eleven lands, etc?
+      q_url: https://x.com/jamesjackson/status/2106382636189143515
+      a: Opus 5.5 (w/ Hyperframes skills) and music from Suno v6.  You don't need anything else
+      url: https://x.com/minchoi/status/2107638513260740810
+evidence: artist-post
+i_am_the_artist: false
+status: listed

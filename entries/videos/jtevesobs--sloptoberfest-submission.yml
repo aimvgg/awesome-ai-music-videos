@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sloptoberfest submission
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2109290394546471354
+  duration_s: 166
+  aspect: 16:9
+kind: [music-video]
+tags: [sloptoberfest, original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Sloptoberfest entry made in Slop Cannon (the artist answers 'get in the cannon' when asked if it is fully AI); he says the song is original (him and Suno) and the work relies on moodboards more than a prompt.
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/jtevesobs/status/2109339488027812147
+audio:
+  tracks:
+    - title: The Shape of Everything
+      artist: Jteve Sobs
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - q: Song?!! Fucking Phenomenal stuff!!
+      q_url: https://x.com/MachineElvesApe/status/2109328037418607011
+      a: its original me n suno
+      url: https://x.com/jtevesobs/status/2109339488027812147
+    - q: without disclosing too much what do you your prompts look like?
+      q_url: https://x.com/FortunaDiem/status/2109342704778023151
+      a: with this it’s more about the moodboards than the prompt
+      url: https://x.com/jtevesobs/status/2109343398477832434
+    - q: This is absolutely incredible. The song is amazing. Give it a title.
+      q_url: https://x.com/thisisgrey/status/2109389304313074000
+      a: i call it the shape of everything
+      url: https://x.com/jtevesobs/status/2109390473920127064
+    - q: Is this fully ai generated?
+      q_url: https://x.com/yabaizettai/status/2109425922608869460
+      a: yezzir. get in the cannon https://slop.cc
+      url: https://x.com/jtevesobs/status/2109427391068033032
+evidence: artist-post
+i_am_the_artist: false
+status: listed

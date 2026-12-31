@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Alignment Failure (对齐失败)
+artist:
+  name: WquGuru
+  x: wquguru
+video:
+  url: https://x.com/wquguru/status/2103121553940685156
+  duration_s: 107
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 made the MV starring a figure nicknamed 达主席; API cost about $18, the artist estimates under $1 per video on Max 20.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: 对齐失败
+      role: music
+prompt:
+  shared: none
+people: [Possibly Dario Amodei]
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DOJA by Haaland (Seedance 2.5)
+artist:
+  name: Wizstar_official
+  x: WizstarAI
+video:
+  url: https://x.com/WizstarAI/status/2102724553281785979
+  duration_s: 14
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [wizstar]
+  notes: Seedance 2.5 clip of Erling Haaland rapping a Central Cee-style Doja; promo for free Wizstar credits.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: none
+people: [Erling Haaland]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

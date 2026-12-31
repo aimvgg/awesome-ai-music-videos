@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Take the AIPAC Money and Run (LEGO AI Music Video)
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+video:
+  url: https://x.com/drew_ponder/status/2091590401966960665
+  duration_s: 159
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: LEGO-style political parody music video with a lyrics-version reply; song on Spotify.
+audio:
+  tracks:
+    - title: Take the AIPAC Money and Run
+      artist: Drew Ponder
+      role: music
+      source: existing
+      url: https://open.spotify.com/track/4we3q68Pz73zz2BN16RMpI?si=ccfe8828e52a40de
+prompt:
+  shared: none
+people: [Hakeem Jeffries, Jared Kushner]
+unknown: [made_with.generators, audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

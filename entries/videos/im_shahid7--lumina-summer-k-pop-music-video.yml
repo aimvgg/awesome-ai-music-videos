@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LUMINA summer K-pop music video (Seedance 2.5)
+artist:
+  name: Al-Shamus
+  x: im_shahid7
+video:
+  url: https://x.com/im_shahid7/status/2102273080685121659
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  notes: 30s beat-synced K-pop music video for a fictional five-member group in three connected locations, from a supplied first frame.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: full
+  text: |
+    Using the supplied first frame as the exact opening image, generate a 30-second horizontal 4:3 photorealistic summer K-pop music video.
+
+    CONCEPT
+
+    The five-member fictional K-pop girl group LUMINA performs with twelve international supporting dancers across three connected public locations in the same European neighborhood:
+
+    1. Sunny city plaza
+    2. Bright covered food market
+    3. Outdoor community basketball court
+
+    The visual tone is joyful, energetic and communal. Camera transitions must make the three locations feel physically connected rather than unrelated scenes.
+
+    CHARACTER COUNT LOCK
+
+    Use exactly:
+    - Five LUMINA members
+    - Twelve supporting dancers
+
+    No additional dancers may appear.
+
+    Background pedestrians, market vendors and customers are civilians only. They remain clearly separated from the choreography and never copy the dance.
+
+    Keep every LUMINA member consistent:
+    - Same face
+    - Same hairstyle
+    - Same outfit
+    - Same body proportions
+    - Same accessories
+    - Same role in the group
+
+    Do not duplicate, merge, replace or transform any performer.
+
+    CAMERA STYLE
+
+    Horizontal 4:3.
+    Polished live-action K-pop cinematography.
+    Use a stabilized gimbal, short dolly movements and one gentle crane reveal.
+
+    Camera movement should be energetic but readable:
+    - Smooth forward pushes
+    - Short lateral tracks
+    - Motivated close-ups
+    - Whip-pan transitions hidden by foreground objects
+    - Continuous screen direction
+
+    Do not use random camera teleportation, spinning camera, extreme shake or excessive cutting.
+
+    0.0-4.0 SECONDS,  OPENING GROUP CHOREOGRAPHY
+
+    Continue directly from the first frame.
+
+    Nari drops her raised arm across her chest and initiates the first synchronized sequence.
+
+    All seventeen dancers perform:
+    - Two grounded side steps
+    - Alternating shoulder hits
+    - One upward diagonal arm sweep
+    - A clean hip-level hand cross
+    - One synchronized head turn toward camera-right
+
+    The camera slowly pushes forward while preserving all five main members in frame.
+
+    The yellow bus remains parked behind them. Background pedestrians continue normal movement.
+
+    4.0-7.0 SECONDS,  NARI CENTER MOMENT
+
+    The other members step outward by half a meter, opening a clear center lane.
+
+    Nari advances two short steps toward the camera and performs:
+    - Right-hand face frame
+    - Quick wrist rotation
+    - Chest accent
+    - Half-turn
+    - Immediate return to face the camera
+
+    Her pleated skirt, hair and socks move naturally.
+
+    Transition into a chest-up shot without cutting off her hands. She smiles directly into the lens for one beat.
+
+    No slow motion.
+
+    7.0-10.0 SECONDS,  FORMATION EXPANSION
+
+    The camera pulls back smoothly.
+
+    Mina and Jiyu move to Nari’s sides while Hana and Seoa close the rear line. The twelve supporting dancers expand outward into a wide semicircle.
+
+    The full group performs:
+    - Two bouncing steps
+    - Right-arm wave
+    - Left-arm wave
+    - Fast double hand point
+    - One small synchronized jump
+    - Clean wide-stance landing
+
+    Feet maintain accurate contact with the stone p
+unknown: [audio.tracks, process.prompts]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

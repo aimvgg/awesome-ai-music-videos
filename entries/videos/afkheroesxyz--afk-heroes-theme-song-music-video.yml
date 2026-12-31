@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AFK Heroes theme song music video
+artist:
+  name: AFK Heroes | Solana Idle RPG
+  x: AFKHeroesXYZ
+video:
+  url: https://x.com/AFKHeroesXYZ/status/2106125535398990200
+  duration_s: 192
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, beat-sync, lip-sync]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "Opus 5.5 wrote the lyrics and Suno prompt then made the video: 11,496 frames, all code, no video model; every lyric synced to vocals."
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - artist: AFK Heroes
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

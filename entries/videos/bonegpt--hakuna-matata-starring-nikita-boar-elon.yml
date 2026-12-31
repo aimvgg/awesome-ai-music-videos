@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hakuna Matata starring Nikita Boar, Elon Tusk, and Grok
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2085858110409670778
+  duration_s: 167
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cover-song, mascot, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [slop-cannon]
+  notes: Animal-parody cover of Hakuna Matata made with Slop Cannon by its founder; the artist says it was one shot with no retakes; MiniMax H3 named in a reply.
+audio:
+  tracks:
+    - title: Hakuna Matata
+      artist: The Lion King (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+people: [Elon Musk, Nikita Bier]
+inferred: [made_with.models]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

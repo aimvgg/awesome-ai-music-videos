@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Queens of the Stone Age - Songs for the Deaf kinetic typography MV
+artist:
+  name: Rich · Atom Tan Studio
+  x: atomtanstudio
+video:
+  url: https://x.com/atomtanstudio/status/2106135196483608745
+  duration_s: 279
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [kinetic-typography, one-prompt, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-app
+  models: [claude-fable-5-5]
+  notes: Fable 5.5 on max reasoning made a motion-graphics lyric video from an attached song and its lyrics, as a showreel.
+  sources:
+    claude-fable-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Queens of the Stone Age
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    make a dynamic motion graphics music video with lyrics that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

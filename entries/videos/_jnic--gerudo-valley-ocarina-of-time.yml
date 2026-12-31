@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Gerudo Valley (Ocarina of Time) reimagined with Slop Cannon
+artist:
+  name: jeremy
+  x: _jnic
+video:
+  url: https://x.com/_jnic/status/2098204607285498121
+  duration_s: 95
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Reimagined 'banger' for the Ocarina of Time rerelease made with Slop Cannon; a reply discusses Gerudo Valley lyrics.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Gerudo Valley
+      artist: Koji Kondo (original)
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

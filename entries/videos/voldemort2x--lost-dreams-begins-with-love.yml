@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lost Dreams Begins With Love
+artist:
+  name: SPACELESS
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2030154513798107346
+  duration_s: 230
+  aspect: other
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: Video clips generated with Grok Imagine; music by Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Lost Dreams Begins With Love
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

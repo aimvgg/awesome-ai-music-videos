@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: System of a Pork - Aerials
+artist:
+  name: Kevin Brace
+  x: latentfidelity
+video:
+  url: https://x.com/latentfidelity/status/2088826676994253093
+  duration_s: 244
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, cover-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Pig-band parody of System of a Down's Aerials, posted as a reply to the Slop Cannon founder.
+audio:
+  tracks:
+    - title: Aerials
+      artist: System of a Down (original), parody
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

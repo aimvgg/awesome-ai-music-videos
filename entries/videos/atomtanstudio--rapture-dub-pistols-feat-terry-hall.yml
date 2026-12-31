@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rapture - Dub Pistols feat. Terry Hall (Blondie cover)
+artist:
+  name: Rich · Atom Tan Studio
+  x: atomtanstudio
+video:
+  url: https://x.com/atomtanstudio/status/2107990511164559839
+  duration_s: 233
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, gpt-image-2-5, minimax-hailuo-3]
+  tools: [comfyui, topaz]
+  notes: "Workflow via vrgamedevgirl84's Claude skill: Opus 5.5 xhigh sends scenes to local ComfyUI via API, reviews each output, MiniMax H3 local video, Topaz Starlight upscale."
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Rapture
+      artist: Dub Pistols feat. Terry Hall (Blondie cover)
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  steps:
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Claude sent each scene's instructions to ComfyUI over its API, on a local server with a 32 GB 5090
+      source: https://x.com/atomtanstudio/status/2108346918200021351
+    - part: motion
+      tool: comfyui
+      did: ComfyUI generated each scene; Claude reviewed every output and moved on only once it accepted it
+      source: https://x.com/atomtanstudio/status/2108346918200021351
+  answers:
+    - a: It has a few options. You can generate with YuE2, AceStep or Minimax Music 3 or even upload your own song. Once that is done you can create a Kinetic lyric video, living album cover, or music video like the one here.
+      url: https://x.com/atomtanstudio/status/2108213498606162427
+    - a: I am using a server running Ubuntu. It is the latest Intel processor with 128GB of system ram and a 32GB 5090 card. For this particular test I prompted Claude which sent the instructions to ComfyUI via API which generated each scene. It then reviewed each output and then only moved on if it accepted it.
+      url: https://x.com/atomtanstudio/status/2108346918200021351
+evidence: artist-post
+i_am_the_artist: false
+status: listed

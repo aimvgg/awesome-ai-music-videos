@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "The MAGA Influencer Sloth says: Don't Stop Believin'"
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2095624617763143845
+  duration_s: 249
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, mascot]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Sloth character by @WearForbidden singing Journey's Don't Stop Believin', made with Slop Cannon; ends with a satirical Trump scene.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Don't Stop Believin'
+      artist: Journey (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+people: [Donald Trump]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

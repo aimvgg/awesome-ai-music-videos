@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat lyric video with lyrics in scenes
+artist:
+  name: David
+  x: David_eficaz
+video:
+  url: https://x.com/David_eficaz/status/2108193281934868481
+  duration_s: 60
+  aspect: 16:9
+kind: [lyric-video, music-video]
+tags: [kinetic-typography, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [freebeat]
+  notes: Song plus one image into Freebeat Lyric Video mode; lyrics become part of the scenes; entry for the Freebeat Lyric Video Challenge.
+audio:
+  tracks:
+    - role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        El proceso fue mucho más sencillo de lo que esperaba:
+
+        → Elegir una canción
+        → Subir una imagen
+        → Seleccionar Lyric Video
+        → Describir el estilo visual que quieres
+        → Generar
+
+        Sin editar una timeline ni colocar manualmente cada frase de la canción en pantalla.
+      url: https://x.com/David_eficaz/status/2108193283151192277
+    - a: |-
+        Y no tienes que quedarte obligatoriamente con el primer resultado.
+
+        Después de generar el mío, simplemente pude decirle al agente de Freebeat qué quería cambiar y dejar que volviera a trabajar sobre el vídeo.
+
+        Esta fue una de las cosas que más me gustó: se parece más a dirigir el resultado que a editarlo manualmente.
+      url: https://x.com/David_eficaz/status/2108193285709734059
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

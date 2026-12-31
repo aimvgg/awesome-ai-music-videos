@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Titan-inspired track with local video model
+artist:
+  name: tetsuo
+  x: tetsuoai
+video:
+  url: https://x.com/tetsuoai/status/2108714952655884463
+  duration_s: 83
+  aspect: 1:1
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, grok]
+  tools: [blender]
+  notes: Melody of Titan by Scott Buckley played by ear, layered with Suno; video from an unnamed local model (48 hours on two GPUs); Grok and Opus 5.5 made overlays; path-traced piano render in Blender.
+audio:
+  tracks:
+    - artist: Scott Buckley (melody), tetsuo
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

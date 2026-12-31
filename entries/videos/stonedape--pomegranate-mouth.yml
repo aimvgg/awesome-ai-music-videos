@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pomegranate Mouth
+artist:
+  name: Stoned🍄Ape
+  x: StonedApe
+video:
+  url: https://x.com/StonedApe/status/2108540246396895512
+  duration_s: 172
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon, midjourney]
+  notes: The artist's own song plus a few Midjourney reference images; the Slop Cannon agent made and stitched the clips. Cost about $30.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/StonedApe/status/2108540249035121076
+    midjourney:
+      from: reply
+      url: https://x.com/StonedApe/status/2108557420347940935
+audio:
+  tracks:
+    - title: Pomegranate Mouth
+      artist: StonedApe
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        This is slop cannon on http://slop.cc
+
+        I made the song and gave the mp4 with just a few reference images I made in midjourney, and a short conversation with the agent about what I wanted to make. It made all the videos and stitched them together for me. Pretty sweet and saved like so much time 😂🔥😍
+      url: https://x.com/StonedApe/status/2108557420347940935
+    - a: There is an agent chat feature you can start in to talk it out first before using the studio. This one cost me $30. The one I made yesterday I wasn’t careful with my prompting and also gave it way to many reference images and characters to choose from so I had to edit to much. Plus it was like 4 minutes. Cost $50. It was my first try though. I feel much more confident this round
+      url: https://x.com/StonedApe/status/2108567934088171559
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

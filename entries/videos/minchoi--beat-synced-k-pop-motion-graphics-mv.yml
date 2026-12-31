@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Beat-synced K-pop motion graphics MV (Opus 5.5)
+artist:
+  name: Min Choi
+  x: minchoi
+video:
+  url: https://x.com/minchoi/status/2110001964402831512
+  duration_s: 231
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, lip-sync, one-prompt, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, seedance-2-5]
+  notes: "One prompt plus the artist's music, a mood board and character sheets: Opus 5.5 analysed the track, segmented it and made a beat-synced lip-synced K-pop MV; Seedance 2.5 API named in a reply."
+  sources:
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: reply
+      url: https://x.com/minchoi/status/2110008049075462270
+    suno:
+      from: reply
+      url: https://x.com/minchoi/status/2110117991992193179
+    suno-v6:
+      from: reply
+      url: https://x.com/minchoi/status/2110117991992193179
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: full
+  text: |
+    Make a beat-synced motion graphics kpop music video for this track, use this mood board and protagonist kpop singer character sheet, and the backup dancers/agents.  Add motion of the singer agents including lipsync to make the music video come alive.  Go all out.
+
+    <style of the music>
+
+    <music lyrics>
+process:
+  answers:
+    - a: |-
+        PROMPT:
+
+        Make a beat-synced motion graphics kpop music video for this track, use this mood board and protagonist kpop singer character sheet, and the backup dancers/agents.  Add motion of the singer agents including lipsync to make the music video come alive.  Go all out.
+
+        <style of the music>
+
+        <music lyrics>
+      url: https://x.com/minchoi/status/2110001968080957534
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Clodyssey
+artist:
+  name: anabology
+  x: anabology
+  youtube: anabology
+video:
+  url: https://x.com/anabology/status/2105325733312884869
+  duration_s: 192
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [long-agent-run, ai-themed, original-song, multi-agent, beat-sync]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, midjourney-image, seedance-2-5, nano-banana-pro]
+  frameworks: [javascript]
+  generators: [midjourney, higgsfield]
+  tools: [demucs, ffmpeg, openrouter]
+  notes: Sequel to Escape Velocity. Opus 5.5 in Claude Code ran nine research agents, lyrics, a 94-shot storyboard, Midjourney plates, Seedance 2.5 clips through OpenRouter and Higgsfield, and a custom JavaScript motion engine; anabology made the taste calls, generated the final Suno take and re-sang one fix. Gemini 3 Pro Image fixed a few plates.
+  sources:
+    suno:
+      from: reply
+      url: https://x.com/anabology/status/2105413291019272521
+audio:
+  tracks:
+    - title: Clodyssey (Superpersuasion)
+      artist: anabology
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: full-song
+          model: suno-v6
+          tool: suno
+prompt:
+  shared: full
+process:
+  prompts:
+    - stage: song
+      tool: suno
+      text: |-
+        Style of music: Electroclash techno, clean modern mix with close, dry vocals; deadpan, clipped female spoken verses with intimate whispered asides rise into euphoric sung choruses answered by stacked crowd shouts; dry analog kick, rolling acid bassline, cold detuned synth stabs, a rising siren synth on the builds, hardgroove percussion in the break, supersaw chorus lift; 128 BPM hypnotic 4/4 pulse, key change up into the final chorus
+        Exclude styles: rap, rock guitar, lo-fi, male lead vocal, mumbled vocals, big room EDM, dubstep, strings, orchestral strings
+    - stage: first still
+      tool: midjourney
+      text: extreme close-up of the right eye of a Caucasian American woman in her mid-twenties with pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a thin headset microphone at her cheek, wearing a structured high-neck pearl-white couture gown with long sleeves, its sculpted ruffles rising around her like breaking sea foam, hair damp from the spray, composed and deadpan, the clay-orange streak falling across the frame, the pupil wide and black, a moonlit sea and a ring of black rocks reflected in the eye, night, moonlight on a black-teal sea, silver spray, cinematic 35mm film still, anamorphic, fine grain, no text, no letters, no logos --ar 16:9 --v 8.2 --raw --hd
+    - stage: first shot
+      tool: seedance-2-5
+      text: |-
+        Moving in time with @Audio1. Extreme macro close-up of the Siren's eye at night, filling the frame: pale freckled skin, lashes beaded with sea spray, the clay-orange streak of her bangs across the top of the frame. Reflected in the wet iris: a moonlit black sea, a ring of jagged sea rocks and, far off, the single white light of a ship. She is the Siren, watching a ship come toward her island.
+        0.0–0.4 s: the eye is still, looking just past the lens; the sea wind lifts a few strands of the orange streak.
+        0.4–1.0 s: a drop of spray lands on her lower lashes; she does not blink; the pupil slowly widens, as if she has spotted the ship.
+        1.0–2.1 s: the tiny ship light drifts across the reflection in her iris; her lower lid tightens very slightly with interest.
+        2.1–3.1 s: her gaze moves from past the lens straight into the lens and meets ours, calm and knowing.
+        2.3–4.0 s: the camera pushes in steadily, then faster as the synth swell rises, straight into the black pupil, until the pupil fills the whole frame with black.
+        The iris and pupil keep a crisp, perfect circle throughout. She never blinks. No cuts. No text, letters or logos.
+  artifacts:
+    - kind: drive-folder
+      url: https://drive.google.com/drive/folders/1eqsPuM2uSpfXFrVawS7DUyXivM1y1a8b
+    - kind: making-of-page
+      url: https://claudia.gallery/record/clodyssey/readme/
+  guide:
+    - https://drive.google.com/drive/folders/1eqsPuM2uSpfXFrVawS7DUyXivM1y1a8b
+    - https://claudia.gallery/record/clodyssey/readme/
+  steps:
+    - part: research
+      model: claude-opus-5-5
+      did: Nine research agents built banks on AI songs, slop, peptides, psychosis, persuasion and the news.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Claude wrote scansion.py to score how each line flows and scanopt.py to rewrite lines until they scan.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: song
+      tool: suno
+      model: suno-v6
+      did: 11 rounds and 50 agent-run takes on a Voice made from Escape Velocity. anabology changed a few words and made the final take.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: beat-map
+      did: On a home RTX 3090 Ti the song became stems, a beat map, word timings and a list of hits.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: stills
+      tool: midjourney
+      did: Midjourney v8.2 made 644 images from 161 prompts, and 116 became plates in a 94-shot storyboard.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: motion
+      tool: higgsfield
+      model: seedance-2-5
+      did: After anabology rejected the first round, Claude rewrote all 99 Seedance prompts by hand. 101 clips came from 189 takes.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: lip-sync
+      did: Each take's lip sync was measured by cross-correlating its audio with the vocal.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: stills
+      model: nano-banana-pro
+      did: Six agents checked frames from 96 takes. Gemini 3 Pro Image fixed 15 plates and 23 clips were made again.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: graphics
+      tool: javascript
+      did: A custom JavaScript engine in headless Chromium animated nine chapters, each built by an agent, reviewed and fixed.
+      source: https://claudia.gallery/record/clodyssey/readme/
+    - part: render
+      tool: ffmpeg
+      did: 4,598 frames at 1080p, about 20 minutes a render, and a lyric gate checked all 315 sung words land on time.
+      source: https://claudia.gallery/record/clodyssey/readme/
+      inferred: true
+  answers:
+    - q: Not as good as the other one, but still impressive
+      q_url: https://x.com/elonmusk/status/2105338968329884044
+      a: Ironically this one had more "human in the loop." Like in Chess, human + ai together might be soon worse than ai alone
+      url: https://x.com/anabology/status/2105340970967646444
+    - q: |-
+        what created the music?  It's phenomenal. 
+        You only mentioned Midjourney.
+      q_url: https://x.com/EvanMantri/status/2105412492323393954
+      a: Suno + claude + me
+      url: https://x.com/anabology/status/2105413291019272521
+  prompt_post: https://claudia.gallery/record/clodyssey/
+  time_spent: About 41 hours wall clock to the final master, with 68 messages from the director (the post says 12 hours)
+  cost: About $107 of Seedance through OpenRouter plus Higgsfield credits; about $1,007 of Claude at API list prices, run on a subscription
+evidence: artist-post
+i_am_the_artist: false
+status: listed

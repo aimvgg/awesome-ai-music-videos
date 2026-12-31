@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: KILL SWITCH
+artist:
+  name: Astra Blue AI
+  x: AstrablueAI
+  youtube: Astrablueai
+video:
+  url: https://x.com/AstrablueAI/status/2107859808657490208
+  also_at: [https://www.youtube.com/watch?v=LUjmtJy2v_4]
+  duration_s: 270
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Slopcore music video inspired by anabology; the artist says zero human edits, just prompting, about 5 to 6 hours.
+audio:
+  tracks:
+    - title: KILL SWITCH
+      role: music
+prompt:
+  shared: none
+process:
+  answers:
+    - q: How many hours?
+      q_url: https://x.com/xmoneyme/status/2108355078713442430
+      a: Maybe 5-6 hours?  I didn't even get a lunch break.
+      url: https://x.com/AstrablueAI/status/2108359904599965961
+  time_spent: about 5 to 6 hours
+unknown: [made_with.method, made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

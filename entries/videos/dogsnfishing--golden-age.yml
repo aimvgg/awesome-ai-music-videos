@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Golden Age
+artist:
+  name: Me&Doggo
+  x: dogsnfishing
+video:
+  url: https://x.com/dogsnfishing/status/2108317590137581690
+  duration_s: 178
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, retro]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "1920s flapper gangster rap: LLM-written character, Grok lyric structure (about 80% rewritten), Suno music with described voice, then Slop Cannon scene by scene."
+  sources:
+    suno:
+      from: reply
+      url: https://x.com/dogsnfishing/status/2108454737519456371
+audio:
+  tracks:
+    - title: Golden Age
+      role: music
+      source: generated
+      generator: suno
+    - title: Golden Age
+      role: vocals
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - a: |-
+        Saw a post on here about a black & white movie.  Made me think a “gangsterish” Rap sung by a dainty 1920s flapper would be awesome.  
+
+        Wrote up a description of the girl, fed it to several LLMs & took the one I liked best.  
+        Asked Grok for a two minute lyric structure.  Rewrote ~80% of it.  
+        Wrote up the voice description (looked up several singers from the era and descriptions of their voices, mixed in a little modern).
+        Picked the music style, heavy synth bass and some keyboards
+        Threw into Suno for first pass. Tinkered with the voice and music description and remixed a few times.
+        Loaded the cannon & fired.
+      url: https://x.com/dogsnfishing/status/2108454737519456371
+evidence: artist-post
+i_am_the_artist: false
+status: listed

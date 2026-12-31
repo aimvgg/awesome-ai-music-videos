@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anime music video made by Opus 5.5
+artist:
+  name: spawn
+  x: spawn
+video:
+  url: https://x.com/spawn/status/2103601538551918743
+  duration_s: 196
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, lip-sync, beat-sync, multi-agent]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, gpt-image-2, minimax-hailuo-3, seedance-2-5]
+  notes: "Given a Suno song, Opus 5.5 ran production: GPT Image 2 for characters and scenes, MiniMax H3 and Seedance 2.5 for animation, code for lyric sync, beat retiming and edit."
+  sources:
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: reply
+      url: https://x.com/spawn/status/2103601540246507520
+    suno:
+      from: reply
+      url: https://x.com/spawn/status/2103601540246507520
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: partial
+  text: |
+    I gave the song (Suno) and basically a meme prompt asking Opus 5.5 to run production based on what it could find in the codebase:
+
+    → GPT Image 2 for characters + scenes
+    → MiniMax H3 + Seedance 2.5 for animation
+    → code to sync lyrics, retime dances to the beat, add effects + edit it all together
+
+    one lead agent directing a crew of agents.
+process:
+  steps:
+    - part: agent-run
+      model: claude-opus-5-5
+      did: "The Suno song and a short prompt: Opus 5.5 ran production with a lead agent directing a crew of agents"
+      source: https://x.com/spawn/status/2103601540246507520
+    - part: stills
+      model: gpt-image-2
+      did: GPT Image 2 made the characters and scenes
+      source: https://x.com/spawn/status/2103601540246507520
+    - part: motion
+      model: minimax-hailuo-3
+      did: MiniMax H3 and Seedance 2.5 animated them
+      source: https://x.com/spawn/status/2103601540246507520
+    - part: edit
+      did: Code synced the lyrics, retimed the dances to the beat, added effects and cut it together
+      source: https://x.com/spawn/status/2103601540246507520
+  answers:
+    - a: |-
+        the workflow (copied from @pleometric  and @other__reality): I gave the song (Suno) and basically a meme prompt asking Opus 5.5 to run production based on what it could find in the codebase:
+
+        → GPT Image 2 for characters + scenes
+        → MiniMax H3 + Seedance 2.5 for animation
+        → code to sync lyrics, retime dances to the beat, add effects + edit it all together
+
+        one lead agent directing a crew of agents.
+      url: https://x.com/spawn/status/2103601540246507520
+evidence: artist-post
+i_am_the_artist: false
+status: listed

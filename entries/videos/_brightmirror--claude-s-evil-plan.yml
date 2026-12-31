@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude's evil plan
+artist:
+  name: Bright Mirror
+  x: _brightmirror
+video:
+  url: https://x.com/_brightmirror/status/2105714071681343654
+  duration_s: 378
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Made with Opus 5.5; sequel to NOTHING WENT FOOM, framed as Claude's evil plan.
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

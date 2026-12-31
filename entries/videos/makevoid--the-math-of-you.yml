@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Math of You
+artist:
+  name: makevoid
+  x: makevoid
+video:
+  url: https://x.com/makevoid/status/2104216237794550018
+  duration_s: 205
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, minimax-hailuo-3, gpt-image-2-5]
+  notes: Claude Code skill by the artist ran storyboard, characters, animation and edit; Opus composed, MiniMax H3 animated the character. About $30 H3, $15 images, 6M tokens.
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: The Math of You
+      artist: HN
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus made the idea, the composition through several tools, and the final video
+      source: https://x.com/makevoid/status/2104298806158467339
+    - part: motion
+      model: minimax-hailuo-3
+      did: MiniMax H3 animated the character
+      source: https://x.com/makevoid/status/2104298806158467339
+    - part: stills
+      model: gpt-image-2-5
+      did: About $30 of MiniMax H3, $15 of GPT Image 2.5 Sunburst and 6M tokens on a Claude subscription
+      source: https://x.com/makevoid/status/2104406549930336322
+  answers:
+    - a: no Opus made the overall idea, composition via multiple tool use and final video, MiniMax H3 made the animation of the character
+      url: https://x.com/makevoid/status/2104298806158467339
+    - a: ~ 30$ of MiniMax H3 - ~15$ of GPT Image 2.5 Sunburst and a claude subscription (~6M Tokens)
+      url: https://x.com/makevoid/status/2104406549930336322
+evidence: artist-post
+i_am_the_artist: false
+status: listed

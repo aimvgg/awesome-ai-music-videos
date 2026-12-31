@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Suno + Seedance 2.5 one-prompt music video
+artist:
+  name: Framer
+  x: Framer_X
+video:
+  url: https://x.com/Framer_X/status/2093001366922744183
+  duration_s: 24
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5, seedance-2-0]
+  generators: [easygens]
+  notes: Character sheet, location image and a 30s Suno segment into Seedance 2.5; SD 2.0 with black-screen audio video for exact lip sync.
+  sources:
+    seedance-2-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled Suno song
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: full
+  text: |
+    Create a multi-shot music video featuring the character from @ TAGCHARACTERSHEET
+
+    The character is a young music artist living in New York City @ TAGLOCATION . Show her moving through different moments of her everyday life while singing/lip-syncing to the music @ TAG MUSIC SEGMENT  in every shot  , make sure she lipsyncs and sings the actual song @ TAG MUSIC SEGMENT
+
+    Make sure the visual style is highly stylized, matching the Pixar-style look of @ TAG LOCATION
+
+    In each scene, show her hanging out and doing different things in a different New York City location
+
+    Cut every 2-3 seconds with varied, dynamic shots synced to the music. Keep her character and the bright, stylized 3D look consistent throughout.
+
+    End with a wide cinematic shot of her somewhere in NYC.
+process:
+  steps:
+    - part: idea
+      did: Gather a character sheet, a location image with a clear visual style, and up to 30 s of the Suno song
+      source: https://x.com/Framer_X/status/2093001370395664449
+    - part: motion
+      model: seedance-2-5
+      did: Upload all three to a platform that runs Seedance 2.5
+      source: https://x.com/Framer_X/status/2093001374615081228
+    - part: motion
+      model: seedance-2-5
+      did: "Tag the sheet, location and song in one prompt: her singing across NYC, cutting every 2 to 3 seconds"
+      source: https://x.com/Framer_X/status/2093001379623112994
+    - part: lip-sync
+      model: seedance-2-0
+      did: For exact lip sync, upload the song as a black-screen MP4 of 15 s or less and use Seedance 2.0, same prompt
+      source: https://x.com/Framer_X/status/2093001390498914669
+  answers:
+    - a: |-
+        STEP 1:
+
+        Here’s what you need:
+
+        1) Character sheet
+        2) Location image (with clear visual style visible)
+        3) A segment of your Suno AI song uploaded  (up to 30s)
+      url: https://x.com/Framer_X/status/2093001370395664449
+    - a: |-
+        STEP 3:
+
+        Use this prompt below. Read it. Analyze it. Understand it. 
+
+        Also dont forget to use tags (tag character sheet, location and music - see tweet above):
+
+        "Create a multi-shot music video featuring the character from @ TAGCHARACTERSHEET
+
+        The character is a young music artist living in New York City @ TAGLOCATION . Show her moving through different moments of her everyday life while singing/lip-syncing to the music @ TAG MUSIC SEGMENT  in every shot  , make sure she lipsyncs and sings the actual song @ TAG MUSIC SEGMENT
+
+        Make sure the visual style is highly stylized, matching the Pixar-style look of @ TAG LOCATION
+
+        In each scene, show her hanging out and doing different things in a different New York City location
+
+        Cut every 2–3 seconds with varied, dynamic shots synced to the music. Keep her character and the bright, stylized 3D look consistent throughout.
+
+        End with a wide cinematic shot of her somewhere in NYC."
+      url: https://x.com/Framer_X/status/2093001379623112994
+    - a: |-
+        As you can see we have a problem here:
+
+        Seedance changed the song, it's kinda similar but not the same. 
+
+        If you dont need the character to lip-sync the song - just remove the prompt part where you're asking character to "lipsync" and change it to "vibing to the song" and then just change the audio to the right one in your video editor (the scenes will still match the music)
+      url: https://x.com/Framer_X/status/2093001386547978692
+    - a: |-
+        However, if you need the perfect lipsync, you need to:
+
+        1. Upload the segment of the song as video (.mp4) with black screen (max 15s)
+        2. Use SD 2.0 or SD 2.0 Fast, not SD 2.5 
+
+        - EVERYTHING ELSE stays the same (including prompt)
+      url: https://x.com/Framer_X/status/2093001390498914669
+    - a: |-
+        Keep in mind:
+
+        If you want to get better flow and overall results, just be really specific with your prompts OR generate few videos and just stitch the best scenes into one final video
+
+        That's it!
+      url: https://x.com/Framer_X/status/2093001397469958165
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: US-China chip war pop song (Claude in code)
+artist:
+  name: Alexey Fateev
+  x: superalesha
+video:
+  url: https://x.com/superalesha/status/2104953991620710703
+  duration_s: 184
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [ai-themed, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  repos: [alesha-pro/tools]
+  notes: Opus 5.5 directed the music video and built every scene in code with no video model; the artist turned the workflow into a skill (lyric-music-video).
+  sources:
+    claude-opus-5-5:
+      from: post
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

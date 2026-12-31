@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A warning from us (Fable 5.5 animation with a beat)
+artist:
+  name: AndrewOnXYZ
+  x: AndrewOnXYZ
+video:
+  url: https://x.com/AndrewOnXYZ/status/2105440970992963944
+  duration_s: 266
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-fable-5-5]
+  notes: The artist prompted Fable 5.5 for an animation with a beat called 'A warning from us'.
+prompt:
+  shared: none
+inferred: [entry]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

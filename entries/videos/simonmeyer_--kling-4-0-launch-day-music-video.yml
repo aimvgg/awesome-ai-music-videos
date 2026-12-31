@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Kling 4.0 launch-day music video
+artist:
+  name: Simon Mayr
+  x: simonmeyer_
+video:
+  url: https://x.com/simonmeyer_/status/2104635206439198880
+  duration_s: 109
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [kling-4-0]
+  generators: [kling-app]
+  notes: Sponsored by Kling AI. Stills plus Kling 4.0 lip sync, using the music track rendered over a black frame; lyrics written and directed by the artist.
+  sources:
+    kling-4-0:
+      from: post
+    kling-app:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: Simon Mayr
+      role: music
+      source: generated
+prompt:
+  shared: none
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

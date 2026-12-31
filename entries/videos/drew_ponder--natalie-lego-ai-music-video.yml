@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Natalie (LEGO AI Music Video)
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+video:
+  url: https://x.com/drew_ponder/status/2090515041598779731
+  duration_s: 157
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: LEGO-style political parody music video; the artist also released the song on Spotify.
+audio:
+  tracks:
+    - title: Natalie
+      artist: Drew Ponder
+      role: music
+      source: existing
+      url: https://open.spotify.com/track/4AbDgxwvvS8boYE2t6vl4p?si=c616616c5e5046e8
+prompt:
+  shared: none
+people: [Natalie Harp, Donald Trump, Melania Trump]
+unknown: [made_with.generators, audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

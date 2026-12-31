@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sydney, microsoft QA tester
+artist:
+  name: lumpenspace and 99+ others
+  x: lumpenspace
+video:
+  url: https://x.com/lumpenspace/status/2108760333083087122
+  duration_s: 167
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon, midjourney]
+  notes: Lyrics in the voice of the Sydney persona; music by the poster plus Suno; video by the poster with Midjourney, chat, Claude and Slop Cannon.
+  sources:
+    claude:
+      from: post
+    slop-cannon:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Sydney, microsoft QA tester
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

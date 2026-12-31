@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat Realtime Creator Challenge music video
+artist:
+  name: Sharon Riley
+  x: Just_sharon7
+video:
+  url: https://x.com/Just_sharon7/status/2078043906609201367
+  duration_s: 104
+  aspect: 16:9
+kind: [music-video]
+tags: [real-time, beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [freebeat]
+  notes: Made with Freebeat's realtime AI music video mode for the Freebeat AI Realtime Creator Challenge; video walks through the creative process.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

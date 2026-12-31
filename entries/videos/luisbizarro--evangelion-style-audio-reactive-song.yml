@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Evangelion-style audio-reactive song visualizer (Opus 5.5)
+artist:
+  name: Luis Bizarro
+  x: LuisBizarro
+video:
+  url: https://x.com/LuisBizarro/status/2104111432149164474
+  duration_s: 184
+  aspect: 16:9
+kind: [music-video, motion-graphics]
+tags: [real-time, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [threejs]
+  repos: [bizarro/evangelion, mexicat/pdoom-video]
+  tools: [demucs]
+  notes: Cloned the pdoom-video repo and asked Claude Code for an Evangelion-UI version with 10-15 visualizations reacting to a song; about 15 minutes.
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/LuisBizarro/status/2104257652121284740
+    claude-opus-5-5:
+      from: post
+    threejs:
+      from: page
+      url: https://github.com/bizarro/evangelion
+    demucs:
+      from: page
+      url: https://github.com/bizarro/evangelion
+audio:
+  tracks:
+    - title: Neon Overdrive
+      artist: mroneilovealot
+      role: music
+      source: licensed
+prompt:
+  shared: none
+process:
+  steps:
+    - part: beat-map
+      tool: demucs
+      did: htdemucs split the stems, and analyze.py wrote beats, sections, onsets, mel and chroma frames for the visuals.
+      source: https://github.com/bizarro/evangelion
+    - part: idea
+      model: claude-opus-5-5
+      did: Built on Giacomo Magnanini's pdoom-video engine. Every frame is a function of song time, so the preview and the export match.
+      source: https://github.com/bizarro/evangelion
+    - part: graphics
+      tool: threejs
+      did: 16 plates in three.js and TypeScript, one HUD instrument per section, from waveform scopes to beat-grid countdowns.
+      source: https://github.com/bizarro/evangelion
+    - part: render
+      did: bun scripts/render.ts exports 1080p60, or 4K60 at --scale 2.
+      source: https://github.com/bizarro/evangelion
+  answers:
+    - a: That's valid, I'm being overly pessimistic though, in my case, I copied this repository locally (https://github.com/mexicat/pdoom-video), initialized Claude Code and prompted the text above. As far as I know my own code base didn't mattered that much on this output.
+      url: https://x.com/LuisBizarro/status/2104257652121284740
+    - a: https://github.com/bizarro/evangelion - the repository of the code forked from Mexicat's repository.
+      url: https://x.com/LuisBizarro/status/2104258849091793217
+source_repo: https://github.com/bizarro/evangelion
+evidence: source-repo
+i_am_the_artist: false
+status: listed

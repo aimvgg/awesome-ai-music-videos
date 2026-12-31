@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Waka Waka dance video (Freebeat)
+artist:
+  name: Uche Marvellous⚡️🔋
+  x: UcheMarvellous6
+video:
+  url: https://x.com/UcheMarvellous6/status/2089762914622181417
+  duration_s: 211
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [freebeat]
+  notes: Waka Waka (This Time for Africa) dance video generated in Freebeat AI from a reference image and a long prompt.
+audio:
+  tracks:
+    - title: Waka Waka (This Time for Africa)
+      artist: Shakira
+      role: music
+      source: existing
+prompt:
+  shared: full
+  text: |
+    Direct a hyper-realistic, cinematic vertical dance video featuring the same young African male dancer from the reference image. Keep his face, hairstyle, skin tone, body proportions, sunglasses, clothing, accessories, and overall appearance perfectly consistent throughout the entire video. The video duration must match the full length of the selected audio track exactly. The dancer performs energetic Waka Waka-inspired African dance choreography synchronized precisely to the music, including rhythmic side-to-side steps, lively hip movements, quick footwork, shoulder and chest isolations, expressive arm movements, clapping gestures, small jumps and powerful traveling steps. The camera actively follows the dancer throughout the entire performance using smooth professional tracking, side tracking, circular movement, low-angle shots, full-body shots and cinematic close-ups. The environment builds into a spectacular African football-stadium celebration with cheering crowds, flags, vibrant lighting and joyful energy. Photorealistic live-action music-video quality, realistic human movement, natural lighting, realistic anatomy, cinematic depth of field, smooth camera movement, 9:16 vertical format.
+process:
+  answers:
+    - a: "Prompt : Direct a hyper-realistic, cinematic vertical dance video featuring the same young African male dancer from the reference image. Keep his face, hairstyle, skin tone, body proportions, sunglasses, clothing, accessories, and overall appearance perfectly consistent throughout the entire video. The video duration must match the full length of the selected audio track exactly. The dancer performs energetic Waka Waka-inspired African dance choreography synchronized precisely to the music, including rhythmic side-to-side steps, lively hip movements, quick footwork, shoulder and chest isolations, expressive arm movements, clapping gestures, small jumps and powerful traveling steps. The camera actively follows the dancer throughout the entire performance using smooth professional tracking, side tracking, circular movement, low-angle shots, full-body shots and cinematic close-ups. The environment builds into a spectacular African football-stadium celebration with cheering crowds, flags, vibrant lighting and joyful energy. Photorealistic live-action music-video quality, realistic human movement, natural lighting, realistic anatomy, cinematic depth of field, smooth camera movement, 9:16 vertical format."
+      url: https://x.com/UcheMarvellous6/status/2089763333456941223
+evidence: artist-post
+i_am_the_artist: false
+status: listed

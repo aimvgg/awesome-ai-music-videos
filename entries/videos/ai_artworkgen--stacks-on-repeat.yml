@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Stacks on Repeat
+artist:
+  name: Marco
+  x: ai_artworkgen
+video:
+  url: https://x.com/ai_artworkgen/status/2084656611985907724
+  duration_s: 150
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, gpt-image-2, minimax-hailuo-3]
+  tools: [capcut]
+  notes: Images with Nano Banana Pro / GPT-2 (read as GPT Image 2), video with Hailuo H3, music by Suno, edited in CapCut.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Stacks on Repeat
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+inferred: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

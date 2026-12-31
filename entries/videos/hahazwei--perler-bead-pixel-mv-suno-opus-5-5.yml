@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Perler-bead pixel MV (Suno + Opus 5.5)
+artist:
+  name: haha🌈.eth
+  x: hahazwei
+video:
+  url: https://x.com/hahazwei/status/2104809910152425483
+  duration_s: 65
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [pixel-art, beat-sync, kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Opus 5.5 made a one-minute perler-bead pixel-art MV with original characters from the lyrics, beat-timed motion and bilingual karaoke subtitles.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: full
+  text: |
+    把这首歌做成 1 分钟拼豆像素风 MV：按歌词设计原创角色，每个像素是带孔拼豆，拼好后熨成白边贴纸；方格纸背景加粉白格子地板；动作卡节拍，底部加卡拉 OK 字幕。
+evidence: artist-post
+i_am_the_artist: false
+status: listed

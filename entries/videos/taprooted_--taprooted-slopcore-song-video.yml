@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Taprooted slopcore song video
+artist:
+  name: Taprooted
+  x: taprooted_
+video:
+  url: https://x.com/taprooted_/status/2108298038506877271
+  duration_s: 177
+  aspect: 4:5
+kind: [music-video]
+tags: [one-prompt, ai-themed, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  notes: The artist gave a prompt and went to bed; Claude featured tagged accounts in the video. Also on YouTube Shorts and reposted by droidhotspot.
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [made_with.models, made_with.tools]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

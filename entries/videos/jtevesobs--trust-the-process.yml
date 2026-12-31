@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: trust the process
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2109670500226269199
+  duration_s: 42
+  aspect: other
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [grok-imagine, midjourney-image]
+  generators: [midjourney]
+  notes: Made months earlier with Midjourney plus Grok Imagine, edited by hand (not Slop Cannon), the artist says; set to Subtronics' remix of Dracula Flow, 'Amnesia'.
+audio:
+  tracks:
+    - title: Amnesia
+      artist: Subtronics (remix of Dracula Flow)
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  answers:
+    - q: when i see how much slopcannon is per second and see your output, im like either you are retired and wealthy and spending for this, which i totally would do, or you have free credits and know the founders
+      q_url: https://x.com/jc50000000/status/2109705241771860058
+      a: this isnt slop cannon. this i made months ago its mj plus grok imagine edited by hand
+      url: https://x.com/jtevesobs/status/2109706258190045675
+    - q: hold a sec is the audio that Dracula old man that rants for like 18 minutes smoking a cigarette in a dark room and the light is all close up on him
+      q_url: https://x.com/angelzzzzzzx/status/2109721479340245111
+      a: yeah it’s a subtronics remix of Dracula flow called amnesia
+      url: https://x.com/jtevesobs/status/2109722502821736524
+evidence: artist-post
+i_am_the_artist: false
+status: listed

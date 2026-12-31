@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat AI generated music video
+artist:
+  name: Emma Uses AI
+  x: EmmaUsesAi
+video:
+  url: https://x.com/EmmaUsesAi/status/2091966525091520611
+  duration_s: 121
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [freebeat]
+  notes: Review of Freebeat, an AI Music Video Agent that turns a song into a complete music video; post shows the final result.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

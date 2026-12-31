@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Programming Is Dead
+artist:
+  name: makevoid
+  x: makevoid
+video:
+  url: https://x.com/makevoid/status/2107848165021860135
+  duration_s: 116
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync, ai-themed, parody]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, gpt-image-2-5, minimax-hailuo-3, grok]
+  frameworks: [p5js, python]
+  tools: [ffmpeg]
+  notes: "Grok lyrics, Suno song; Opus 5.5 ran a Claude Code skill: character sheet, GPT Image 2.5 keyframes, MiniMax H3 Max clips driven by isolated vocals, p5 type and transitions, FFmpeg assembly."
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/makevoid/status/2107872585946194377
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Programming Is Dead
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  steps:
+    - part: stills
+      model: gpt-image-2-5
+      did: GPT Image 2.5 turned the character sheet into backgrounds and posed green-screen keyframes
+      source: https://x.com/makevoid/status/2107872585946194377
+    - part: lip-sync
+      model: minimax-hailuo-3
+      did: MiniMax H3 Max animated each keyframe as its own clip, the singer driven by the isolated vocal
+      source: https://x.com/makevoid/status/2107872585946194377
+    - part: render
+      tool: ffmpeg
+      did: p5 code for the camera, type and transitions, then FFmpeg assembled it
+      source: https://x.com/makevoid/status/2107872585946194377
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Opus 5.5 ran it all through a Claude Code skill and checked frames for consistency and lip sync
+      source: https://x.com/makevoid/status/2107872585946194377
+  answers:
+    - a: Character sheet prompt was just “young woman singer,” song was “booming pop rock” — wild how close it landed.
+      url: https://x.com/makevoid/status/2107853222240997458
+    - a: "Right, the sheet is just the anchor: GPT Image 2.5 turns it into backgrounds and multiple posed green-screen keyframes, and MiniMax H3 Max animates each one as its own clip, with the singer driven by the isolated vocal for lipsync. Opus 5.5 runs the whole pipeline through the Claude Code skill (see my github - link in profile) — plan, prompts, keying, p5 code for camera/type/transitions, VFX, FFmpeg assembly — and reviews extracted frames for consistency and lipsync metrics before accepting each clip. If the review fails it, as I understand, adds more keyframes to make sure there's less inconsistencies in the next run."
+      url: https://x.com/makevoid/status/2107872585946194377
+    - a: External Image model + Video Model. Local animations in processing JS and python PIL + OpenCV, VFX with Swift - on my github you can find a skill/plugin for claude that does this all automatically, including automatic storyboarding, video keyframing for video gen, auto review and rendering via ffmpeg.
+      url: https://x.com/makevoid/status/2108088626252816582
+evidence: artist-post
+i_am_the_artist: false
+status: listed

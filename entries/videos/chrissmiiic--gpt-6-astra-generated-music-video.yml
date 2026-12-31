@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: GPT 6 Astra generated music video
+artist:
+  name: Chris
+  x: ChrisSmiiic
+video:
+  url: https://x.com/ChrisSmiiic/status/2096358439937061213
+  duration_s: 126
+  aspect: 16:9
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-6-astra]
+  notes: The artist gave GPT 6 Astra a few words for a song, a few minutes of prompts and two pictures; it produced the instrumental, video and creative direction.
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: chatgpt
+      models: [gpt-6-astra]
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

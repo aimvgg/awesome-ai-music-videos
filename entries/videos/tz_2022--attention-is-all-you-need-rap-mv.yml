@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Attention Is All You Need (rap MV)
+artist:
+  name: Tz
+  x: Tz_2022
+video:
+  url: https://x.com/Tz_2022/status/2103683260144292176
+  duration_s: 223
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, kinetic-typography]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: Rap MV for the Attention paper with English lyrics and bilingual subtitles; Claude edited TTS source to synthesize the female singing voice in code.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Attention Is All You Need
+      role: vocals
+      source: generated
+      generator: code
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

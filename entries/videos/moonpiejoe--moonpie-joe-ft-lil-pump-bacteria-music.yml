@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MoonPie Joe ft. Lil Pump - Bacteria Music
+artist:
+  name: GoonPie Joe
+  x: MoonPieJoe
+video:
+  url: https://x.com/MoonPieJoe/status/2096252710827753686
+  duration_s: 213
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Rap music video for MoonPie Joe ft. Lil Pump, produced by boneGPT and made with Slop Cannon (slop.cc); song heading to Spotify.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/MoonPieJoe/status/2096294420131807531
+audio:
+  tracks:
+    - title: Bacteria Music
+      artist: MoonPie Joe ft. Lil Pump
+      role: music
+      source: existing
+      url: https://youtu.be/vYrctWufM8E
+prompt:
+  shared: none
+people: [Lil Pump]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

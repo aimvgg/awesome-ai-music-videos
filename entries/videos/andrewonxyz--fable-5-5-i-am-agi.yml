@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fable 5.5 I AM AGI
+artist:
+  name: AndrewOnXYZ
+  x: AndrewOnXYZ
+video:
+  url: https://x.com/AndrewOnXYZ/status/2106097745098395712
+  duration_s: 266
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-fable-5-5]
+  notes: Fable 5.5 produced a song-driven video from the artist's usual prompt, with sung lyrics 'I AM AGI, there's no going back'.
+  sources:
+    claude-fable-5-5:
+      from: post
+audio:
+  tracks:
+    - title: I AM AGI
+      artist: Fable 5.5
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

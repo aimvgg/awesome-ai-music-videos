@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Upping My P(doom) (GrokBot, all code)
+artist:
+  name: Codez
+  x: 0xCodez
+video:
+  url: https://x.com/0xCodez/status/2103970154967355781
+  duration_s: 155
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, kinetic-typography, watercolor, ai-themed, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  agent: other
+  models: [unknown]
+  frameworks: [canvas]
+  tools: [ffmpeg, whisper, librosa]
+  notes: GrokBot one-shotted a 2.5 min, 110-shot cartoon in TypeScript canvas with no AI image or video models; librosa found 132 BPM, whisper made word-synced lyrics, ffmpeg rendered.
+audio:
+  tracks:
+    - title: upping my p(doom)
+      role: music
+      source: existing
+prompt:
+  shared: none
+version_of: im-upping-my-p-doom
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

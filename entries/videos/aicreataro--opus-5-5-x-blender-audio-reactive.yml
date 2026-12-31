@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 x Blender audio-reactive visualization
+artist:
+  name: aicreataro
+  x: aicreataro
+video:
+  url: https://x.com/aicreataro/status/2108091976574988390
+  duration_s: 24
+  aspect: 16:9
+kind: [music-video, motion-graphics]
+tags: [beat-sync, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, minimax-hailuo-3, midjourney-image]
+  frameworks: [python, blender-python]
+  generators: [midjourney]
+  tools: [blender]
+  notes: Person footage from MiniMax H3, key visual from Midjourney, music from MiniMax Music 3.0. Opus 5.5 wrote Python scripts and ran Blender with them (no MCP) so loud moments push the image forward in depth, fast motion breaks into particles and hits freeze time while the camera orbits; the artist reviewed each preview and steered it over many rounds.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: aicreataro
+      role: music
+      source: generated
+      generator: minimax-music
+      models: [minimax-music-3]
+prompt:
+  shared: none
+process:
+  steps:
+    - part: song
+      tool: minimax-music
+      model: minimax-music-3
+      did: MiniMax Music 3.0 made the song in one generation, used as it came.
+      source: https://x.com/aicreataro/status/2108145938665820231
+    - part: motion
+      model: minimax-hailuo-3
+      did: MiniMax H3 made the footage of the person.
+      source: https://x.com/aicreataro/status/2108091976574988390
+    - part: stills
+      tool: midjourney
+      did: Midjourney made the key visual.
+      source: https://x.com/aicreataro/status/2108091976574988390
+    - part: 3d
+      tool: blender
+      model: claude-opus-5-5
+      did: Opus 5.5 wrote Python scripts and ran Blender with them. No MCP.
+      source: https://x.com/aicreataro/status/2108146073063821690
+    - part: edit
+      did: The section of the song was cut out first, and the visuals were built to its beat.
+      source: https://x.com/aicreataro/status/2108146952550654395
+  answers:
+    - q: This is seriously impressive 🔥 I’m actually more curious about the “master prompt” behind the workflow   did you gave Opus 5.5 to orchestrate the whole process at once? (analyzing the music, planning the visuals, writing/running the Blender Python, iterating, etc.).
+      q_url: https://x.com/KiKou56636/status/2108224311513546974
+      a: Thank you! There was no master prompt, actually. I just talked with Opus 5.5 step by step — it wrote and ran the Blender Python, I watched each preview and told it what felt off, and we repeated that many times. The piece came out of that back-and-forth, not one big instruction.
+      url: https://x.com/aicreataro/status/2108332493229502612
+inferred: [entry]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

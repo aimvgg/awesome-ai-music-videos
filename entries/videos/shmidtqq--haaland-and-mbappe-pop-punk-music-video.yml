@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Haaland and Mbappe pop-punk music video (Seedance 2.5)
+artist:
+  name: shmidt
+  x: shmidtqq
+video:
+  url: https://x.com/shmidtqq/status/2105309482704089496
+  duration_s: 26
+  aspect: other
+kind: [music-video]
+tags: [parody, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [picsart]
+  notes: Fake 'leaked and banned' framing; Seedance 2.5 on Picsart credits, 2000s emo pop-punk video of two real footballers.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: none
+people: [Erling Haaland, Kylian Mbappe]
+inferred: [artist]
+unknown: [audio.tracks]
+evidence: third-party
+i_am_the_artist: false
+status: listed

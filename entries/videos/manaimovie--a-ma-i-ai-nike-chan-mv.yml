@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A-MA-I (AI Nike-chan MV)
+artist:
+  name: Mankyu | AI動画生成
+  x: manaimovie
+video:
+  url: https://x.com/manaimovie/status/2108746127227126161
+  duration_s: 191
+  aspect: 16:9
+kind: [music-video]
+tags: [anime-style, original-song]
+rating: general
+made_with:
+  method: hybrid
+  models: [kling-4-0-flash, seedance-2-5, claude-opus-5-5]
+  notes: "MCP workflow: Kling 4.0 Flash generation, person masked by Opus 5.5 and swapped to a character; images via Codex, Seedance 2.5, edit by Claude, Suno v6 mini; lyrics by the artist's daughter."
+  sources:
+    kling-4-0-flash:
+      from: post
+    seedance-2-5:
+      from: post
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - title: A-MA-I
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

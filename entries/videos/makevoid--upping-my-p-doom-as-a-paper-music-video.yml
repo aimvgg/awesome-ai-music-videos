@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: upping my p(doom) as a paper music video
+artist:
+  name: makevoid
+  x: makevoid
+video:
+  url: https://x.com/makevoid/status/2103945695803924943
+  duration_s: 142
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, paper-craft, cover-song]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, minimax-hailuo-3-max, gpt-image-2-5]
+  repos: [makevoid/motion-graphics-music-video-skill]
+  notes: "Remake of donaldjewkes' song as a paper-style MV: Claude Code Opus 5.5 (~6M tokens), MiniMax H3-max image-to-video ~$30, GPT Image 2.5 ~$35. Skill open-sourced."
+  sources:
+    claude-code:
+      from: reply
+      url: https://x.com/makevoid/status/2103945856789676490
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: upping my p(doom)
+      artist: donaldjewkes
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  steps:
+    - part: idea
+      model: claude-opus-5-5
+      did: His skill plans the characters and scenes for approval, then builds them in reviewed waves of sub-agents
+      source: https://github.com/makevoid/motion-graphics-music-video-skill
+    - part: stills
+      model: gpt-image-2-5
+      did: GPT Image 2.5 Sunburst drew the paper characters, about $20 of text to image and $15 of edits
+      source: https://x.com/makevoid/status/2103945856789676490
+    - part: motion
+      model: minimax-hailuo-3-max
+      did: MiniMax H3-max animated the stills, image to video, for about $30
+      source: https://x.com/makevoid/status/2103945856789676490
+    - part: agent-run
+      model: claude-opus-5-5
+      did: Claude Code ran Opus 5.5 at high effort end to end, about 6M tokens
+      source: https://x.com/makevoid/status/2103945856789676490
+  answers:
+    - a: |-
+        How it was made:
+
+        • Claude Code, Opus 5.5 (high effort): ~6M tokens
+        • MiniMax H3-max image-to-video: ~$30
+        • GPT Image 2.5 Sunburst, text-to-image ~$20 + edits ~$15
+
+        Song and original concept by @donaldjewkes; his version is what started this.
+
+        I open-sourced the Claude skill that makes these videos:
+        http://github.com/makevoid/motion-graphics-music-video-skill
+      url: https://x.com/makevoid/status/2103945856789676490
+  cost: About $65 of image and video generation and 6M Opus 5.5 tokens
+version_of: im-upping-my-p-doom
+evidence: artist-post
+i_am_the_artist: false
+status: listed

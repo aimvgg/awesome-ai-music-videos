@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Upping My P(doom) (C64 demoscene version)
+artist:
+  name: cromwellian
+  x: cromwellian
+video:
+  url: https://x.com/cromwellian/status/2103028027861152225
+  duration_s: 164
+  aspect: 16:9
+kind: [music-video, demoscene]
+tags: [retro, ai-themed, real-time]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [javascript]
+  notes: Opus 5.5 wrote a VIC and SID emulator in JavaScript and coded a C64-style demo with rasterbars, scrollers, sprites and FLD from the lyrics; SID music does not match the original.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: I'm Upping My P(doom)
+      artist: SID emulator (Claude)
+      role: music
+      source: generated
+      generator: code
+prompt:
+  shared: none
+version_of: im-upping-my-p-doom
+evidence: artist-post
+i_am_the_artist: false
+status: listed

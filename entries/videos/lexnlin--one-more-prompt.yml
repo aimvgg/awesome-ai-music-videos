@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: One More Prompt
+artist:
+  name: Leon Lin
+  x: LexnLin
+  github: Leonxlnx
+video:
+  url: https://x.com/LexnLin/status/2109779693792883178
+  duration_s: 185
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, original-song]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  repos: [Leonxlnx/cinetic]
+  notes: Opus 5.5 ultracode with the artist's cinetic skill drew everything in code; lyrics by Opus, soundtrack by Suno. The artist later said the output may have come from an Opus-Next model he was routed to.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/LexnLin/status/2109779697131258272
+audio:
+  tracks:
+    - title: One More Prompt
+      artist: Opus 5.5 and Suno
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  artifacts:
+    - kind: thread
+      url: https://x.com/LexnLin/status/2109779697131258272
+  steps:
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Opus wrote the lyrics
+      source: https://x.com/LexnLin/status/2109779697131258272
+    - part: song
+      tool: suno
+      did: Suno made the soundtrack
+      source: https://x.com/LexnLin/status/2109779697131258272
+    - part: graphics
+      model: claude-opus-5-5
+      did: Opus 5.5 in ultracode, with his cinetic skill, made the video; everything on screen is code
+      source: https://x.com/LexnLin/status/2109779697131258272
+  answers:
+    - a: |-
+        lyrics by opus + soundtrack made with suno
+        video made on opus 5.5 ultracode + cinetic skill
+        https://github.com/Leonxlnx/cinetic
+      url: https://x.com/LexnLin/status/2109779697131258272
+evidence: artist-post
+i_am_the_artist: false
+status: listed

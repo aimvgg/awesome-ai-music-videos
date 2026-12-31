@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NITM (Slop Cannon)
+artist:
+  name: Kallistos III
+  x: kallistosiii
+video:
+  url: https://x.com/kallistosiii/status/2107993084101632020
+  duration_s: 118
+  aspect: 16:9
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon video; recording by foundring1.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: NITM
+      artist: foundring1
+      role: music
+      source: recorded
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

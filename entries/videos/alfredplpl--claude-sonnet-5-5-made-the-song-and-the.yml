@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude Sonnet 5.5 made the song and the MV
+artist:
+  name: あるふ
+  x: alfredplpl
+video:
+  url: https://x.com/alfredplpl/status/2104878841001099733
+  duration_s: 121
+  aspect: 9:16
+kind: [music-video]
+tags: [original-song, vertical, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-sonnet-5-5]
+  notes: Sonnet 5.5 made a techno song and an abstract generative MV; asked only for abstract generative visuals and techno, it added the acid bass itself.
+  sources:
+    claude-sonnet-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Sonnet 5.5
+      role: music
+      source: generated
+prompt:
+  shared: none
+inferred: [made_with.method]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

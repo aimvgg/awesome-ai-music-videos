@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Seedance 2.5 AI rap music video
+artist:
+  name: Zara
+  x: ZaraIrahh
+video:
+  url: https://x.com/ZaraIrahh/status/2084525712128512293
+  duration_s: 30
+  aspect: 16:9
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  notes: Rap music video made with Seedance 2.5; the artist highlights micro-expressions, 30 second generation and multimodal references. Promotional framing.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

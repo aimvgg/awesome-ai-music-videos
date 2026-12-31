@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: What it's like for an SI to feel fear (Opus 5.5, Slop Cannon)
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2106973139368296606
+  duration_s: 223
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [claude-opus-5-5]
+  generators: [slop-cannon, midjourney]
+  notes: Prompted Opus 5.5 about what it is like for a superintelligence to feel fear; video from Slop Cannon using his Midjourney stills.
+  sources:
+    claude-opus-5-5:
+      from: post
+    slop-cannon:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Peter, Stewie and Cleveland - Waterfalls (TLC cover)
+artist:
+  name: AirBuddDwyer
+  x: AirBuddDwyer
+video:
+  url: https://x.com/AirBuddDwyer/status/2104565805782385019
+  duration_s: 320
+  aspect: 16:9
+kind: [music-video]
+tags: [cover-song, parody, mascot]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [slop-cannon]
+  notes: "Family Guy character cover of Waterfalls: Claude wrote the master plan document, which was pasted into Slop Cannon."
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2104667350620340620
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Waterfalls
+      artist: TLC (original), AI cover
+      role: vocals
+      source: generated
+prompt:
+  shared: none
+process:
+  answers:
+    - a: Claude actually refused to finish making this one ("Ayo is you making Family Guy episodes bro?") But it had already created the master plan document and I just pasted that into the slop cannon myself.
+      url: https://x.com/AirBuddDwyer/status/2104667350620340620
+evidence: artist-post
+i_am_the_artist: false
+status: listed

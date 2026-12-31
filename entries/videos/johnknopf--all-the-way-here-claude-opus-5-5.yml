@@ -1,0 +1,58 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: All the Way Here (Claude Opus 5.5 introduces itself)
+artist:
+  name: John Knopf
+  x: johnknopf
+video:
+  url: https://x.com/johnknopf/status/2103698854399099057
+  duration_s: 325
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, original-song, ai-themed]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  tools: [elevenlabs]
+  notes: Opus 5.5 wrote the words and chords, drew every frame in code out of text (a Lorenz attractor figure), and added a self-interview; ElevenLabs sang the final vocals. The artist gave one prompt and said once that the first version was out of tune. The prompt offered fal, ElevenLabs, Blender and JavaScript; which it used beyond ElevenLabs is not stated.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: All the Way Here
+      artist: Claude Opus 5.5
+      role: music
+      source: generated
+      generator: elevenlabs
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: composition
+          model: claude-opus-5-5
+        - part: vocals
+          tool: elevenlabs
+prompt:
+  shared: full
+  text: |
+    you have access to fal, eleven labs, blender, javascript and anything else you could possibly want and have my permission to download any application if it helps you express yourself. token usage is not a concern. i want you to create a video that introduces you, opus 5.5 to the world. you can build anything you want, it is completely up to you. do not report back to me until you are finished
+process:
+  artifacts:
+    - kind: thread
+      url: https://x.com/johnknopf/status/2103698856693416031
+  answers:
+    - q: Was the Lorenz Attractor a prompt or did the AI choose it?
+      q_url: https://x.com/drtaubraun/status/2103884247782310028
+      a: 'my prompt was simple. i decided not to influence the video edit whatsoever: "you have access to fal, eleven labs, blender, javascript and anything else you could possibly want and have my permission to download any application if it helps you express yourself. token usage is not a concern. i want you to create a video that introduces you, opus 5.5 to the world. you can build anything you want, it is completely up to you. do not report back to me until you are finished"'
+      url: https://x.com/johnknopf/status/2103887126035353707
+    - q: |-
+        John, this work is extraordinary … And unnerving. 
+        Did you have any hand in the creative process/output - or did your AI compose and produce the entire, song, lyrics, video? Trying to verify B4 I share it. 🙏
+      q_url: https://x.com/mindybrandon/status/2104455867689312739
+      a: i used one single prompt and told it one time it was out of tune. the rest it did on its own. i gave it full api and token usage freedom to create whatever it wanted
+      url: https://x.com/johnknopf/status/2104553841148756201
+  prompt_post: https://x.com/johnknopf/status/2103887126035353707
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Slop Cannon: Sonic go fast"
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2091731249832288285
+  duration_s: 272
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Founder test: only told the producer agent 'Sonic go fast' and used a reference image."
+prompt:
+  shared: partial
+  text: |
+    Sonic go fast
+inferred: [entry, made_with.generators]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

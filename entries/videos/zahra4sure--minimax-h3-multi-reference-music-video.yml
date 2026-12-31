@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MiniMax H3 multi-reference music video
+artist:
+  name: Ai Bella
+  x: zahra4sure
+video:
+  url: https://x.com/zahra4sure/status/2083536105068966324
+  duration_s: 15
+  aspect: 16:9
+kind: [music-video]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [hailuo-app]
+  notes: Music video experiment with MiniMax H3 on Hailuo using multiple visual references and typography.
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

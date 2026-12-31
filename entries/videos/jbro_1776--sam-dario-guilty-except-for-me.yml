@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sam & Dario - Guilty, Except For Me
+artist:
+  name: JB 🇺🇸
+  x: jbro_1776
+video:
+  url: https://x.com/jbro_1776/status/2106480209260380543
+  duration_s: 179
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video, with the artist keeping the autotune in the vocals.
+prompt:
+  shared: none
+people: [Sam Altman, Dario Amodei]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

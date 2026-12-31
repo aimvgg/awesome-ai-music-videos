@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anne Carson poem fired through the Slop Cannon
+artist:
+  name: The Greatest Living American Writer
+  x: thenealpollack
+video:
+  url: https://x.com/thenealpollack/status/2108635514085757084
+  duration_s: 66
+  aspect: 16:9
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: A New Yorker poem by Anne Carson fed to Slop Cannon, producing a feminist Creed-style song video in minutes.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      artist: Slop Cannon
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

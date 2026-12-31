@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lyric motion video for a Suno song (Opus 5.5 + HyperFrames)
+artist:
+  name: 伊藤貴將（いとぱん）
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2103791907801620931
+  duration_s: 128
+  aspect: 16:9
+kind: [lyric-video, motion-graphics, music-video]
+tags: [kinetic-typography, one-prompt]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  frameworks: [hyperframes]
+  notes: Opus 5.5 with HyperFrames turned a Suno song into a lyric motion video in one shot; visuals follow the lyric meaning. Packaged as a skill.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: generated
+      generator: suno
+      url: https://suno.com/s/D5x2MqgVZplwp5Ue
+prompt:
+  shared: none
+process:
+  guide: [https://lab.azumimusuhi.jp/kobo/]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

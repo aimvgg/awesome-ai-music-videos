@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Welcome to the Bone Zone (Seat at the Table) - Cannon Boyz
+artist:
+  name: Roll1er
+  x: Roll1er
+video:
+  url: https://x.com/Roll1er/status/2095516376840692041
+  duration_s: 186
+  aspect: 16:9
+kind: [music-video]
+tags: [original-song, mascot, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Fourth song in a '5 days 5 bangers' run, credited to boneGPT's Slop Cannon.
+audio:
+  tracks:
+    - title: Welcome to the Bone Zone
+      artist: Cannon Boyz
+      role: music
+prompt:
+  shared: none
+inferred: [made_with.generators]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

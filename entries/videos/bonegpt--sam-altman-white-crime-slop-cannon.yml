@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sam Altman - White Crime (Slop Cannon Edition)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2103979711042818230
+  duration_s: 223
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon music video titled Sam Altman - White Crime, by the Slop Cannon founder.
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - title: White Crime
+      role: music
+      source: generated
+prompt:
+  shared: none
+people: [Sam Altman]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

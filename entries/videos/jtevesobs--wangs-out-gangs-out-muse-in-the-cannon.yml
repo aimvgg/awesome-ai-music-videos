@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: wangs out gangs out muse in the cannon
+artist:
+  name: Jteve Sobs
+  x: jtevesobs
+video:
+  url: https://x.com/jtevesobs/status/2109747345533338098
+  duration_s: 120
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Slop Cannon video; boneGPT later says he tried to emulate its fractal imagery. Title plays on Alexandr Wang and Meta's Muse.
+prompt:
+  shared: none
+people: [Alexandr Wang]
+inferred: [entry]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

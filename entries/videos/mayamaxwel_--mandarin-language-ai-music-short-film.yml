@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Mandarin-language AI music short film
+artist:
+  name: Maya
+  x: MayaMaxwel_
+video:
+  url: https://x.com/MayaMaxwel_/status/2109907578679382017
+  duration_s: 160
+  aspect: 16:9
+kind: [music-video, short-film]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, gpt-image-2-5, seedance-2-5]
+  notes: Mandarin-language music short film made with Nano Banana Pro, GPT Image 2.5 and Seedance 2.5.
+  sources:
+    seedance-2-5:
+      from: post
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

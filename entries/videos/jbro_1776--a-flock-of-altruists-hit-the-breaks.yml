@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A Flock of Altruists - Hit The Breaks Except For Me
+artist:
+  name: JB 🇺🇸
+  x: jbro_1776
+video:
+  url: https://x.com/jbro_1776/status/2103383875263119373
+  duration_s: 276
+  aspect: 16:9
+kind: [music-video]
+tags: [parody, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Satirical AI-safety song video made with Slop Cannon (slop.cc); replies reference Yudkowsky and Dario.
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/jbro_1776/status/2103383967386743119
+audio:
+  tracks:
+    - title: Hit The Breaks Except For Me
+      artist: A Flock of Altruists
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

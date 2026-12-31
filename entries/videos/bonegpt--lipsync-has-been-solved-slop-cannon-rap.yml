@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: lipsync has been solved (Slop Cannon rap test)
+artist:
+  name: bone
+  x: boneGPT
+video:
+  url: https://x.com/boneGPT/status/2102267895321657554
+  duration_s: 233
+  aspect: 9:16
+kind: [music-video]
+tags: [lip-sync, vertical, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: 3.9 minute vertical lip-sync stress test from the Slop Cannon maker, with a hard-to-sync rap (replies mention Twista).
+prompt:
+  shared: none
+inferred: [entry]
+unknown: [audio.tracks, made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

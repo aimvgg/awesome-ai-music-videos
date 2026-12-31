@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: P DOOM (Slopcore music video)
+artist:
+  name: Astra Blue AI
+  x: AstrablueAI
+  youtube: Astrablueai
+video:
+  url: https://x.com/AstrablueAI/status/2109639386178650416
+  also_at: [https://www.youtube.com/watch?v=eTArfoeeUcw]
+  duration_s: 270
+  aspect: 16:9
+kind: [music-video]
+tags: [ai-themed, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5]
+  notes: Asked what besides Suno and Claude, the artist answered Suno and Claude Opus 5.5; the video was made by an agent left alone for 12 hours. Lyrics mixed from ChatGPT and Claude drafts plus the artist's own ideas; about 80 Suno versions of the song. Asked about lip sync, the artist said Minimax or Seedance, using both.
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/AstrablueAI/status/2109642520984784953
+    suno:
+      from: reply
+      url: https://x.com/AstrablueAI/status/2109642520984784953
+audio:
+  tracks:
+    - title: P DOOM
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+process:
+  answers:
+    - q: Very good,  this is suno plus Claude plus what?
+      q_url: https://x.com/diegocaleiro/status/2109640594683551960
+      a: Thanks, Yes Suno and Claude Opus 5.5💙
+      url: https://x.com/AstrablueAI/status/2109642520984784953
+    - q: |-
+        How do you generate the lyrics? Suno, Claude/ChatGPT, other AI platform, or your human brain 🧠?
+
+        I’ve used Suno, but I wonder if lyric-writing is better on other platforms.
+      q_url: https://x.com/A_HODL_21m/status/2109652711478038920
+      a: I use multiple AI’s ChatGPT and Claude and then pull apart their best ideas mash it up again.  Add a lot of my own concepts till it’s something unique.  Songs are the hardest part now.
+      url: https://x.com/AstrablueAI/status/2109654215358615861
+    - q: I likee ittt!  how do you exactly do the lip sync?? seedance?? still dont understand this
+      q_url: https://x.com/javif4_/status/2109951966252343721
+      a: Minimax or Seedance do good lip sync.  I use both.  Just have to prompt it correctly.   Although there is admittedly a substantial cost from re-rolls because get it wrong A LOT.
+      url: https://x.com/AstrablueAI/status/2109972211482374461
+  time_spent: 12 hours (agent run)
+inferred: [made_with.method]
+unknown: [made_with.generators]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

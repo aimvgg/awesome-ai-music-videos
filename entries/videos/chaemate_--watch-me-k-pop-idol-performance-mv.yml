@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Watch Me - K-pop idol performance MV
+artist:
+  name: Mira Sterling
+  x: Chaemate_
+video:
+  url: https://x.com/Chaemate_/status/2103333680806760472
+  duration_s: 97
+  aspect: 16:9
+kind: [music-video]
+tags: [beat-sync, lip-sync, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5, nano-banana]
+  generators: [flova]
+  notes: Full K-pop idol performance MV made with Seedance 2.5 on Flova using Nano Banana and the J-Pop Idol Music Video skill, synced to an uploaded track.
+  sources:
+    seedance-2-5:
+      from: post
+audio:
+  tracks:
+    - title: Watch Me
+      artist: Mira Sterling
+      role: music
+      source: generated
+prompt:
+  shared: full
+  text: |
+    Use Seedance 2.5 model + J-pop idol MV skill.
+
+    GOAL:
+    Create a full high-energy J-pop / K-pop style idol music video that is perfectly synced to the uploaded audio track. The video must feel continuous, connected, and performance-driven,  every body movement, camera move, light flash, and formation change lands exactly on the beat and lyrics. No static moments. Constant motion and visual payoff.
+
+    STEP 1 - GENERATE CHARACTERS FIRST (mandatory):
+    Before any video generation, create and lock consistent character reference images for the main performers:
+
+    Main Idol (Center / Lead):
+    - Young East Asian female (Korean or Japanese features)
+    - Sharp, charismatic face with strong eye contact and confident expression
+    - Long dark hair with subtle glossy highlights (or stylish short bob if preferred)
+    - Perfect stage makeup, glossy skin, defined eyes
+    - Stage outfit: high-fashion idol look,  structured crop top or fitted jacket with metallic/embellished details, high-waisted pants or short skirt with movement-friendly fabric, statement heels or boots, subtle jewelry that catches light
+    - Aura: powerful, magnetic, “born for the spotlight”
+
+    Backup dancers (2-4 members):
+    - Matching but slightly varied East Asian idol looks
+    - Coordinated but not identical outfits in the same color family
+    - Clean, sharp choreography presence
+
+    Generate full character sheets (front, 3/4, side, full body) for the Main Idol and at least one clear group reference. Lock these as permanent references for the entire project. Do not change faces, body proportions, hair, or core outfit between shots.
+
+    STEP 2 - MUSIC VIDEO STRUCTURE & SYNC:
+    Upload the audio. Analyze the lyrics and energy:
+
+    [Chorus]
+    Watch me, watch me take the floor (hey!)
+    Watch me, watch me run the show (uh!)
+
+    [Verse]
+    Heels click, doors swing, I walk in slow-mo
+    Room stops, jaws drop, call it my solo
+    Don’t need permission, I’m the whole exhibition
+    Flash flash, catch me in high definition
+
+    [Pre-Chorus]
+    Turn it up, feel the rush, we’re about to blow
+    Count it down, three two one, here we go
+
+    [Chorus]
+    Watch me, watch me take the floor (hey!)
+    Every eye is begging for more (uh!)
+    Spotlight on, I was born for this glow
+    Watch me, watch me run the show
+
+    [Verse]
+    Level up, no luck, baby it’s a skill set
+    Gold crown, break it down, I ain’t even peaked yet
+    They copy my style but they can’t clone the fire
+    Bar’s at the stars, now watch it go higher
+
+    [Pre-Chorus]
+    Turn it up, feel the rush, we’re about to blow
+    Count it down, three two one, here we go
+
+    [Chorus]
+    Watch me, watch me take the floor (hey!)
+    Every eye is begging for more (uh!)
+    Spotlight on, I was born for this glow (watch me now!)
+    Watch me, watch me run the show
+
+    [Outro]
+    Watch me, watch me run the
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

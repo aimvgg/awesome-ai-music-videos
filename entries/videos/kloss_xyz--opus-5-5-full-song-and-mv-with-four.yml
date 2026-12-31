@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Opus 5.5 full song and MV with four audio-driven Blender worlds
+artist:
+  name: klöss
+  x: kloss_xyz
+video:
+  url: https://x.com/kloss_xyz/status/2108237822029099461
+  duration_s: 102
+  aspect: 16:9
+kind: [music-video, 3d-scene]
+tags: [beat-sync, long-agent-run]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  tools: [blender]
+  notes: "Opus 5.5 extended a 20-second Suno piece into a full song and rendered 9 more hours: optic nerve, mercury sea, ferrofluid cymatics, bismuth cathedral in Blender."
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Untitled
+      role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed

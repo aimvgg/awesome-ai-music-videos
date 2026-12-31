@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Macrohard: Windows XP"
+artist:
+  name: anabology
+  x: anabology
+  youtube: anabology
+video:
+  url: https://x.com/anabology/status/2106157622986748377
+  duration_s: 181
+  aspect: 16:9
+kind: [music-video, lyric-video]
+tags: [long-agent-run, ai-themed, retro, original-song, beat-sync]
+rating: general
+made_with:
+  method: hybrid
+  agent: claude-code
+  models: [claude-opus-5-5, midjourney-image, midjourney-video, seedance-2-5]
+  frameworks: [javascript]
+  generators: [midjourney, higgsfield]
+  tools: [demucs, ffmpeg]
+  notes: Published on the artist's site as BLISS, the third film. Opus 5.5 in Claude Code wrote the lyrics, drew a Windows XP desktop in a custom JavaScript engine with real XP sounds, and cut Midjourney Animate loops and Seedance 2.5 clips (via Higgsfield) into it; anabology made the final Suno take.
+  sources:
+    midjourney-video:
+      from: reply
+      url: https://x.com/anabology/status/2106168727347622067
+    midjourney:
+      from: reply
+      url: https://x.com/anabology/status/2106168727347622067
+audio:
+  tracks:
+    - title: Bliss
+      artist: anabology
+      role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+      parts:
+        - part: lyrics
+          model: claude-opus-5-5
+        - part: full-song
+          model: suno-v6
+          tool: suno
+    - title: Windows XP system sounds
+      role: sfx
+      source: existing
+prompt:
+  shared: full
+process:
+  prompts:
+    - stage: song
+      tool: suno
+      text: |-
+        Style of music: Bouncy UK garage into euphoric trance, 130 BPM, C minor verses lifting to E-flat major choruses, a turn-of-the-millennium sound with a crisp modern mix. Verses ride a shuffled 2-step beat with skippy kicks, swung hats, rimshots and a warm sub bass; choruses switch to a four-on-the-floor kick with soft supersaw pads, a bright plucked arpeggio and glassy bell chimes. Verses: playful, close, warm female spoken voice, smiling and conversational, every word crisp. Choruses: euphoric sung female lead with open vowels and crystalline, breathy stacked harmonies. Stop-time gaps where the beat cuts out for half a bar, a filter build into each chorus, a key change up for the final chorus. Sunny, nostalgic, light on its feet, never harsh.
+        Exclude styles: rap, male lead vocal, mumbled vocals, rock guitar, electroclash, acid bassline, big room EDM, slap house, dubstep, hardstyle, hard techno, distorted kick, distorted bass, screeching lead, harsh highs, aggressive drop, airhorn, laser zaps, snare roll, trap hi-hats, chipmunk vocals, pitched-up vocal chops, heavy autotune, lo-fi, vinyl crackle, glitch effects, orchestral strings
+    - stage: first still
+      tool: midjourney
+      text: "Y2K high fashion editorial, a 2001 couture magazine story: a square beauty portrait of a Caucasian American woman in her mid-twenties with pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a thin black boom headset microphone curving along her cheek to the corner of her mouth, wearing a glossy apple-green patent-leather blazer with sharp shoulders over a white satin slip dress, clay-orange tinted shield sunglasses pushed up on her head, a knowing smile at the lens, a soft sky-blue studio backdrop, glossy light, no text, no letters, no logos --ar 1:1 --v 8.2 --raw --hd"
+    - stage: first shot
+      tool: seedance-2-5
+      text: |-
+        @Image1 sings @Audio1. She lip-syncs to @Audio1 exactly, every word in time: "Welcome back."
+        A square beauty portrait come to life, like a live webcam picture on a computer's login screen: the woman from @Image1, a Caucasian American woman in her mid-twenties with pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a thin black headset microphone at her cheek, a glossy apple-green leather blazer, clay-orange tinted shield sunglasses pushed up on her head, against the same pale blue backdrop. She is the computer greeting you, warm and amused, like an old friend who has been waiting for you to come back.
+        0.0–0.04 s: she looks straight into the lens with a small knowing smile.
+        0.04–0.6 s ("Welcome"): she sings it softly to you, her eyebrows lifting.
+        0.92–1.2 s ("back"): she finishes the word with a warm smile and a tiny tilt of her head.
+        1.2–4.0 s: she holds your gaze, smiling; at 2.5 s she glances down and to the right as if watching something load beside her, then looks back to the lens and winks at 3.5 s. Her mouth stays closed after "back".
+        Locked camera, head and shoulders framed as in @Image1, soft even studio light. One continuous shot, no cuts. Only she speaks. No text, letters or logos.
+  artifacts:
+    - kind: drive-folder
+      url: https://drive.google.com/drive/folders/1aIbRs2f6sVpCxO4TGoBfBpaZXgHngphJ?usp=drive_link
+    - kind: making-of-page
+      url: https://claudia.gallery/record/bliss/readme/
+  guide:
+    - https://drive.google.com/drive/folders/1aIbRs2f6sVpCxO4TGoBfBpaZXgHngphJ?usp=drive_link
+    - https://claudia.gallery/record/bliss/readme/
+  steps:
+    - part: research
+      model: claude-opus-5-5
+      did: Claude pitched the idea 18 minutes in, and six research agents with 12 smaller helpers built the banks.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: song
+      tool: suno
+      model: suno-v6
+      did: 16 agent-run takes over three rounds on the Escape Velocity Voice. anabology's own take became the song, 3:01 at 130 BPM.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: beat-map
+      did: Stems, a beat map and word timings ran on a home GPU. The first grid was 0.214 s early, so the board was re-timed to the kick.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: graphics
+      tool: javascript
+      did: A 2,700-line JavaScript engine draws Windows XP in code, with eight window kinds, 68 icons and Bliss graded into five times of day.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: stills
+      tool: midjourney
+      model: midjourney-video
+      did: Midjourney v8.2 made 315 images from 138 prompts, and Animate made 35 loops that play inside the XP windows.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: motion
+      tool: higgsfield
+      model: seedance-2-5
+      did: Claude hand-wrote all 36 prompts before sending any. 50 clips came back, 43 used, for $182 at list price.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: edit
+      did: 103 real XP sound cues were placed, 69 on the music and 34 on screen events, mixed to -15.5 LUFS.
+      source: https://claudia.gallery/record/bliss/readme/
+    - part: render
+      tool: ffmpeg
+      did: 4,351 frames at 1080p rendered in 4.7 minutes, H.264 at CRF 16.
+      source: https://claudia.gallery/record/bliss/readme/
+      inferred: true
+  answers:
+    - q: This one’s genuinely insane. Did you change anything in your setup?
+      q_url: https://x.com/LuckyFish0/status/2106167585960337645
+      a: I allowed it to use Midjourney videos as an asset rather than just seedance, and I told it to imagine it was recording the music video from a Windows XP desktop
+      url: https://x.com/anabology/status/2106168727347622067
+  prompt_post: https://claudia.gallery/record/bliss/
+  time_spent: About 19 hours wall clock to the v1 master, with 21 notes from the director (the post says 18 hours)
+  cost: About $190 of video model credits plus half of a $200 Claude Code subscription; about $714 of Claude at API list prices
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Fable 5.5: all human progress, 30 years ahead"
+artist:
+  name: imjustnewatai
+  x: imjustnewatai
+video:
+  url: https://x.com/imjustnewatai/status/2106081142143168580
+  duration_s: 189
+  aspect: 16:9
+kind: [motion-graphics, music-video]
+tags: [one-prompt, long-agent-run, uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude-fable-5-5]
+  notes: One prompt at xhigh effort to Claude Fable 5.5 (the artist says Opus 5.5 requests were routed to it) for a video of all human progress and 30 years beyond; it returned a 3 minute animated film with an original score, no footage and no stock music, one shot with no follow-up.
+  sources:
+    claude-fable-5-5:
+      from: post
+audio:
+  tracks:
+    - title: Original score
+      artist: Claude Fable 5.5
+      role: music
+      source: generated
+prompt:
+  shared: partial
+  text: a video of all human progress, then 30 years into the future
+process:
+  answers:
+    - q: Was this literally one shot? What was the actual prompt? Any skills/connectors used? The level of taste here is insane
+      q_url: https://x.com/jasteinerman/status/2106093592074743948
+      a: One shot all by itself
+      url: https://x.com/imjustnewatai/status/2106096911304237390
+    - q: What effort level?
+      q_url: https://x.com/jasteinerman/status/2106097918256300503
+      a: Xhigh
+      url: https://x.com/imjustnewatai/status/2106105790184775780
+    - q: Opus or Fable 5.5? I assumed you meant Opus since Fable 5.5 isn’t out yet
+      q_url: https://x.com/jasteinerman/status/2106107935286083820
+      a: I’m being routed to fable 5.5 so it’s fable 5.5 not opus 5.5
+      url: https://x.com/imjustnewatai/status/2106108219177214111
+  prompt_post: https://x.com/imjustnewatai/status/2106081142143168580
+inferred: [entry, made_with.method]
+unknown: [audio.tracks]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

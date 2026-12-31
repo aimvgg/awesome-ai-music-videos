@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Clawd through every era, 39 painted scenes (Opus 5.5)
+artist:
+  name: Aditya
+  x: Aadidev0
+video:
+  url: https://x.com/Aadidev0/status/2102692569792835994
+  duration_s: 164
+  aspect: 16:9
+kind: [music-video]
+tags: [one-prompt, original-song, ai-themed, clawd]
+rating: general
+made_with:
+  method: code-rendered
+  agent: claude-code
+  models: [claude-opus-5-5]
+  frameworks: [javascript]
+  notes: "One-shot in Claude Code: wrote the song, drew Clawd through every era, painted 39 scenes in about 3,600 lines of JavaScript and composed the soundtrack in about an hour."
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - artist: Claude Opus 5.5
+      role: music
+      source: generated
+prompt:
+  shared: none
+evidence: artist-post
+i_am_the_artist: false
+status: listed
