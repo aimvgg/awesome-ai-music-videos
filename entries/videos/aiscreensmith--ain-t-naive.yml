@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Ain't Naive"
+artist:
+  name: "AI Screensmith"
+  x: "aiscreensmith"
+video:
+  url: "https://x.com/aiscreensmith/status/2113099123251663157"
+  duration_s: 159
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [chatgpt]
+  notes: "Music and vocals by Suno AI. Visuals and animation with ChatGPT and Google Omni Flash. Editing and final production in Filmora. Concept, story and creative direction by AI Screensmith."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

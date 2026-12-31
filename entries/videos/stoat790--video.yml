@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "柿の実が色づく頃"
+artist:
+  name: "stoat790"
+  x: "stoat790"
+video:
+  url: "https://x.com/stoat790/status/2114583142296322152"
+  duration_s: 60
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [nano-banana-2-1, veo]
+  generators: [higgsfield]
+  notes: "Music created with Suno. Visuals made with Higgsfield using Nano Banana 2.1, Pro, 2 Lite and Veo 3.1 Lite. Microsoft Clipchamp and Canva were also used."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

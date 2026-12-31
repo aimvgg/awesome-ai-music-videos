@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "American Riviera"
+artist:
+  name: "adam brotman"
+  x: "adambrotman"
+video:
+  url: "https://x.com/adambrotman/status/2114192465456677331"
+  duration_s: 172
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Made with my agent team using Claudia MCP and @anabology's WHITEPILL vocal-stem method for the singing. Claudia is an open character by anabology."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

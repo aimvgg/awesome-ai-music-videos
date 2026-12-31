@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Inside of Me"
+artist:
+  name: "MiraMusic"
+  x: "MiraMusic_AI"
+video:
+  url: "https://x.com/MiraMusic_AI/status/2115390462148432112"
+  duration_s: 155
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  tools: [midjourney]
+  notes: "作詞はMiraMusic、楽曲はSUNO、画像はMidjourney、動画はPolloAIのSeedance 2.0と2.5、編集はClaude Code。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

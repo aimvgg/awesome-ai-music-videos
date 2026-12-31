@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Chrome Horizon"
+artist:
+  name: "David Liang"
+  x: "DavidLi36143625"
+video:
+  url: "https://x.com/DavidLi36143625/status/2120761188632125749"
+  duration_s: 62
+  aspect: "1:1"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: "Gemini via AI Studio Custom MIDI Maker App for MIDI, Suno for composition and rendering, Grok Imagine for images and video, Gemini and DeepSeek for scene and prompt design."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

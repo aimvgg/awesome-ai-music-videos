@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Dancing on the Moon"
+artist:
+  name: "Sabrina"
+  x: "Sabrina7772"
+video:
+  url: "https://x.com/Sabrina7772/status/2115327178531332547"
+  duration_s: 243
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: "Made with Grok Imagine, with frame-by-frame corrections."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

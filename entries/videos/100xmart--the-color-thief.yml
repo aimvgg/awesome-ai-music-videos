@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "The Color Thief"
+artist:
+  name: "100xMart | AI Filmmaking 🎬"
+  x: "100xMart"
+video:
+  url: "https://x.com/100xMart/status/2114836551167586709"
+  duration_s: 201
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [capcut-dreamina]
+  notes: "Created with Dreamina."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

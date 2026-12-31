@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "ロゼット・ポルカ"
+artist:
+  name: "沖田ミツヲ@AI架空アニソン動画"
+  x: "okita_mitsuwo"
+video:
+  url: "https://x.com/okita_mitsuwo/status/2116832631874875506"
+  duration_s: 94
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "90年代〜2000年代の少女アニメへのリスペクトを込めて、架空のアニメ『お嬢さまじょロゼット』の2期オープニングを制作。カットごとにアニメーションを制作。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

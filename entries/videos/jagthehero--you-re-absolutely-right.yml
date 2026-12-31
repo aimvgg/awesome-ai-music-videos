@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "You’re Absolutely Right!"
+artist:
+  name: "Jag the Hero"
+  x: "JagTheHero"
+video:
+  url: "https://x.com/JagTheHero/status/2114805049641562564"
+  duration_s: 174
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude]
+  notes: "Claude wrote the diss track and edited the video. Song by Suno, art by Codex and animation by Wan. Featuring Claude-chan vs GP-Tan."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

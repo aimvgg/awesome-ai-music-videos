@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "新星 (NOVA)"
+artist:
+  name: "文系のAI実験室 | YouTube"
+  x: "bunkeideploy"
+video:
+  url: "https://x.com/bunkeideploy/status/2112673922114289898"
+  duration_s: 262
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  notes: "可愛あいかの楽曲。曲はSuno、映像はGrok ImagineでAI生成。制作はCreative担当。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "NOT A ROBOT"
+artist:
+  name: "Taprooted"
+  x: "taprooted_"
+video:
+  url: "https://x.com/taprooted_/status/2119823094697066561"
+  duration_s: 150
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "New song generated with Suno, with lyrics written for the film. Shots redone locally with LTX-2.5 on an M5 with 24 GB of memory."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

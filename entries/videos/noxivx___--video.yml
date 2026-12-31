@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "叛逆ブリーチ"
+artist:
+  name: "NoXivx"
+  x: "NoXivx___"
+video:
+  url: "https://x.com/NoXivx___/status/2115285986917937402"
+  duration_s: 160
+  aspect: "other"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  generators: [grok-app]
+  tools: [capcut]
+  notes: "楽曲はSUNO、映像はGrok ImagineとCapCutを使用。作詞作曲・編集はNoXivx。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

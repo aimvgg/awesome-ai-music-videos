@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "AFTERMATH"
+artist:
+  name: "Rina W"
+  x: "wowinsight_rina"
+video:
+  url: "https://x.com/wowinsight_rina/status/2115350866408640903"
+  duration_s: 77
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [chatgpt, higgsfield]
+  notes: "Created with ChatGPT, Codex, Gemini 4 and Higgsfield, featuring LUNA."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

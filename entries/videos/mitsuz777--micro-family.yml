@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Micro Family"
+artist:
+  name: "みつじ"
+  x: "mitsuz777"
+video:
+  url: "https://x.com/mitsuz777/status/2114732865284080044"
+  duration_s: 139
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "9月にTikTokの企画向けに制作。身近なファミリーがテーマ。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

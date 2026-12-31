@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "AFTER CLOSE, ONE MORE SONG"
+artist:
+  name: "WTR"
+  x: "wtry1102"
+video:
+  url: "https://x.com/wtry1102/status/2119624055380902191"
+  duration_s: 52
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [az8]
+  notes: "MUSEを司令塔に、Suno MCP経由で音楽を生成。BPM140のKawaii BASS系ダンスポップのテイクを延長・結合して45秒に。映像はAZ8 CLIを使用。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

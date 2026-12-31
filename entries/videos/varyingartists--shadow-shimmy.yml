@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Shadow Shimmy"
+artist:
+  name: "Varying Artists"
+  x: "varyingartists"
+video:
+  url: "https://x.com/varyingartists/status/2115111454126833845"
+  duration_s: 51
+  aspect: "1:1"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Featuring Dick Beers."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Come Back to Me"
+artist:
+  name: "Déborah"
+  x: "dvorahfr"
+video:
+  url: "https://x.com/dvorahfr/status/2113661978589687851"
+  duration_s: 144
+  aspect: "9:16"
+made_with:
+  method: "edit"
+  models: [grok-imagine]
+  notes: "I generated one image with Grok Imagine, then edited and animated it myself. Original music made with Suno."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

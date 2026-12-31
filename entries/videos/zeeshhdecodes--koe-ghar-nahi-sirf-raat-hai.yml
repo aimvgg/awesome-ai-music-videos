@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Koe ghar nahi. Sirf raat hai"
+artist:
+  name: "Zeeshh"
+  x: "ZeeshhDecodes"
+video:
+  url: "https://x.com/ZeeshhDecodes/status/2120491345207013408"
+  duration_s: 183
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude, grok]
+  tools: [grok-app]
+  notes: "Composition and lyrics with Claude, song generated with Suno V6. The full night concert video was generated from a single prompt in Grok."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

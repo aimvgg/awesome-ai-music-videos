@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "I Hate This Job"
+artist:
+  name: "Eric Shay Howard"
+  x: "ericshayhoward"
+video:
+  url: "https://x.com/ericshayhoward/status/2112668349431771586"
+  duration_s: 161
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude-opus-5-5]
+  notes: "Wrote and recursively revised the song with Suno, then created the music video with Claude Opus 5.5."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

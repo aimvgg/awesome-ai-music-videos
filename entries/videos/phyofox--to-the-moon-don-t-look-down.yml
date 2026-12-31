@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "TO THE MOON: DON’T LOOK DOWN"
+artist:
+  name: "Phyo Fox"
+  x: "phyofox"
+video:
+  url: "https://x.com/phyofox/status/2117153015941746937"
+  duration_s: 75
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Directed by Phyo Fox. Original music made with Suno."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Love Me When I'm Not Mine"
+artist:
+  name: "Angie"
+  x: "Polarislnfinite"
+video:
+  url: "https://x.com/Polarislnfinite/status/2137766260007985472"
+  duration_s: 210
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Gemini 4 Helium designed the character and storyboarded. Solace (6.3 Astra) storyboarded. Trace (6.3 Astra) handled storyboarding and production. Suno generated the music and lyrics."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

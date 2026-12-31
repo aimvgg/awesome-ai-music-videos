@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "You Don't Get To Wear The Costume"
+artist:
+  name: "The Greatest Living American Writer"
+  x: "thenealpollack"
+video:
+  url: "https://x.com/thenealpollack/status/2113413815195017579"
+  duration_s: 177
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Written and directed by Neal Pollack. Sung by The Veil, a nine-piece band from Cosmica. Made with Slop Cannon."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

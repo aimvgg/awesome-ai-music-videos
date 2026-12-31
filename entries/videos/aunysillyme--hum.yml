@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Hum"
+artist:
+  name: "Auny 🧡"
+  x: "AunySillyMe"
+video:
+  url: "https://x.com/AunySillyMe/status/2119082697402532162"
+  duration_s: 167
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [gpt-image, grok, veo]
+  notes: "From my album Flatline. Made with Codex, GPT Terra 6.1, GPT Image 2.6, Google Flow Veo 3.1 Fast and Tesseract (GPT plugin). Music by Suno and Grok Bot."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

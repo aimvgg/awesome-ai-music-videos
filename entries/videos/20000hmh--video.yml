@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "誰もいない体育館でアンコール"
+artist:
+  name: "pon01580"
+  x: "20000Hmh"
+video:
+  url: "https://x.com/20000Hmh/status/2115404325149348006"
+  duration_s: 170
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "音楽・映像制作はPon。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

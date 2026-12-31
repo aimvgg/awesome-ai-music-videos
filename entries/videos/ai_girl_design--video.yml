@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "秋空"
+artist:
+  name: "AI Girl's Photo Studio"
+  x: "AI_GIRL_DESIGN"
+video:
+  url: "https://x.com/AI_GIRL_DESIGN/status/2114714312690577787"
+  duration_s: 264
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  generators: [az8]
+  notes: "AZ8のSeedance2.5で480p生成後、1080pにアップスケール。台詞付きのドラマ仕立て。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

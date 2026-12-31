@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Pink Mystic"
+artist:
+  name: "海澤純 天ロック公式サポーター"
+  x: "junyait"
+video:
+  url: "https://x.com/junyait/status/2117391452598898986"
+  duration_s: 154
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "歌唱は有紗。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "字が、遊びになる世界"
+artist:
+  name: "aicreataro"
+  x: "aicreataro"
+video:
+  url: "https://x.com/aicreataro/status/2115402272721313857"
+  duration_s: 62
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [claude-opus-5-5]
+  tools: [blender]
+  notes: "楽曲はSuno、書体はモリサワ。Opus 5.5、Blender、Pythonを使い、歌の音節に合わせて文字の動きと書体を制御。After Effectsで歌詞字幕、粒子、ビネットを加え、楽曲と合わせて仕上げた。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

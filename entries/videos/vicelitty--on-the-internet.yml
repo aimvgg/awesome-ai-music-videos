@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "On the Internet"
+artist:
+  name: "Not Sure Gnosis 🦈🐆🐧"
+  x: "ViceLitty"
+video:
+  url: "https://x.com/ViceLitty/status/2113111726803894605"
+  duration_s: 176
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Made my own song and animated the entire video in Slop Cannon using prompts, without text or transition effects."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

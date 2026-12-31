@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Sweets in the Jars"
+artist:
+  name: "Mount Kayne"
+  x: "KraftyKayne"
+video:
+  url: "https://x.com/KraftyKayne/status/2115297819137380520"
+  duration_s: 52
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Every shot was generated and cut to the beat."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

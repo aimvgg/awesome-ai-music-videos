@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Paint Me Into Morning"
+artist:
+  name: "Antilitist (侘び寂び)"
+  x: "Antilitist"
+video:
+  url: "https://x.com/Antilitist/status/2115104019140288629"
+  duration_s: 215
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  notes: "Luma from my AI crew made the video with Grok Imagine and the song with Suno."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

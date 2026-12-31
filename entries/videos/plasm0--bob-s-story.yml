@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Bob's Story"
+artist:
+  name: "ρŁ𝐀𝔰Ｍʘ"
+  x: "plasm0"
+video:
+  url: "https://x.com/plasm0/status/2115163643872514514"
+  duration_s: 157
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Made with Deforum for my son Julasco's song, which he created using his keyboard and Ableton."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

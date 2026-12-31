@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "The Captain's Creed"
+artist:
+  name: "Dimitri Geier"
+  x: "dimitrigeier"
+video:
+  url: "https://x.com/dimitrigeier/status/2114091168510153040"
+  duration_s: 137
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

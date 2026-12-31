@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Change"
+artist:
+  name: "nutanc"
+  x: "nutanc"
+video:
+  url: "https://x.com/nutanc/status/2118339068379779497"
+  duration_s: 155
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude-opus-5-5]
+  notes: "Poem by the artist’s daughter, music generated with Suno, screenplay developed with Shape of Story, video creation and audio mixing with Opus 5.5."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

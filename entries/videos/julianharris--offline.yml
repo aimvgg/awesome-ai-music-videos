@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Offline"
+artist:
+  name: "Julian Harris"
+  x: "julianharris"
+video:
+  url: "https://x.com/julianharris/status/2113750158521315718"
+  duration_s: 132
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Generated entirely with local AI, using ACE-Step for music and LTX for video."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

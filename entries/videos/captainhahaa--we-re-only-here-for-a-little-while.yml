@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "We're only here for a little while"
+artist:
+  name: "Captain HaHaa"
+  x: "CaptainHaHaa"
+video:
+  url: "https://x.com/CaptainHaHaa/status/2120223400425922717"
+  duration_s: 95
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [minimax-hailuo-3]
+  notes: "Combined H3Image with MiniMaxH3 using early access from MiniMax."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

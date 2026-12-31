@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Lost in a Different Dimension"
+artist:
+  name: "Jonathan Rivera"
+  x: "WallyX716"
+video:
+  url: "https://x.com/WallyX716/status/2114541923474006304"
+  duration_s: 159
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok]
+  notes: "Music from Suno and video from Sizzle, with assistance from Grok Bot. The artist credits @OneHung and @StarlitBeRogue for their support."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

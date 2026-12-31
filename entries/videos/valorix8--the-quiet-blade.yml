@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "THE QUIET BLADE"
+artist:
+  name: "Valorix"
+  x: "Valorix8"
+video:
+  url: "https://x.com/Valorix8/status/2119527472924356856"
+  duration_s: 149
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude-opus-5-5, gpt-image-2-5, wan-3-0]
+  tools: [blender]
+  notes: "Fully AI-made from song to final cut using Suno, GPT Image 2.5, Wan 3.0, Blender, HyperFrames and Claude Opus 5.5."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

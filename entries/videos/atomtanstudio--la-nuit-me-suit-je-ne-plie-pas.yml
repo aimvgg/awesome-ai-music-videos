@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "La nuit me suit. Je ne plie pas."
+artist:
+  name: "Rich · Atom Tan Studio"
+  x: "atomtanstudio"
+video:
+  url: "https://x.com/atomtanstudio/status/2116263394676547710"
+  duration_s: 191
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  tools: [pika-labs]
+  notes: "Made entirely in H3LIX using @techhalla's workflow. Track generated via Suno MCP beta, with every shot made using Pika Labs' H3 Flex model."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "HACKING! SHOCKING!"
+artist:
+  name: "妖精アーヤ"
+  x: "aiehon_aya"
+video:
+  url: "https://x.com/aiehon_aya/status/2114866622267809833"
+  duration_s: 151
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude-opus-5-5, gpt-image-2-5, midjourney-image, seedance-2-5]
+  generators: [midjourney]
+  notes: "作詞は本人、楽曲はSuno v6、動画はSeedance 2.5、編集はClaude Opus 5.5、画像はMidjourneyとGPT Image 2.5。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

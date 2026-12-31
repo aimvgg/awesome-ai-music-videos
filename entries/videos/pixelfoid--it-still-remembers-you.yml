@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "It Still Remembers You"
+artist:
+  name: "The Pixel Loft ✿"
+  x: "pixelfoid"
+video:
+  url: "https://x.com/pixelfoid/status/2114295056773591314"
+  duration_s: 199
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude, midjourney-image, grok-imagine]
+  generators: [midjourney]
+  tools: [grok-app]
+  notes: "Claude wrote the song from an AI’s perspective, addressed to me as a human. Created with Claudia, @anabology’s custom Grok bot, Midjourney, Claude, Grok Imagine, Suno and ElevenLabs."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

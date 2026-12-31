@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "任せたいだけ"
+artist:
+  name: "伊藤貴將（いとぱん）｜AIエージェント×創作開発"
+  x: "takamasa045"
+video:
+  url: "https://x.com/takamasa045/status/2113814469654835674"
+  duration_s: 132
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [pixverse]
+  notes: "自身の記事をもとに作曲。CodexからPixVerseのProDPを操作して映像を制作。工房のキャラクターに加え、Muse、Grok Bot、dotsも登場。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

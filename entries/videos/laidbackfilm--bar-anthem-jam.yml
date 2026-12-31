@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Bar Anthem Jam"
+artist:
+  name: "Laidback Films, Inc."
+  x: "LaidbackFilm"
+video:
+  url: "https://x.com/LaidbackFilm/status/2117679573769081051"
+  duration_s: 194
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  generators: [openart]
+  notes: "Original music with the artist's own vocals. Generated rock band scenes with Seedance 2.5 on OpenArt and assembled them in iMovie after lip-sync issues."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

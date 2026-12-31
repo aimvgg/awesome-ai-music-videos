@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Data Prophet"
+artist:
+  name: "Dan'S"
+  x: "nu_vogue_art"
+video:
+  url: "https://x.com/nu_vogue_art/status/2114129819835257234"
+  duration_s: 188
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine, midjourney-image]
+  generators: [grok-app, midjourney]
+  notes: "Used Grok Imagine, Midjourney, Suno and FlexClip."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

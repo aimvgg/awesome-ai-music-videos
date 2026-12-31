@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Новый чат"
+artist:
+  name: "justdeeds"
+  x: "justdeeds26"
+video:
+  url: "https://x.com/justdeeds26/status/2113339457235812395"
+  duration_s: 196
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "First song made in Suno and first AI-generated music video. Made with the Claudia bot by @anabology, giving Claudia a Russian voice."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "What I Gotta Do"
+artist:
+  name: "🦋Chelsea Boddie"
+  x: "ChelseaBoddie"
+video:
+  url: "https://x.com/ChelseaBoddie/status/2112691118429106680"
+  duration_s: 125
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Chelsea Boddie developed the concept and story, generated the song in Suno AI using a clone of her own voice and created the visuals with AI."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "I'll Do the Thinking Now"
+artist:
+  name: "Lost in the Maxiverse"
+  x: "ThisIsPhysics"
+video:
+  url: "https://x.com/ThisIsPhysics/status/2114953454699315536"
+  duration_s: 218
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude-opus-5-5, grok-imagine]
+  tools: [grok-app]
+  notes: "Music made with Suno v6, visuals with Grok Imagine, directed by Claude Opus 5.5."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

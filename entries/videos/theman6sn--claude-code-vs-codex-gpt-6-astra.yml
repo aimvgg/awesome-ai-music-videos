@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Claude Code vs. Codex - GPT 6 Astra"
+artist:
+  name: "dainky"
+  x: "theman6sn"
+video:
+  url: "https://x.com/theman6sn/status/2115394484351783356"
+  duration_s: 160
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [unknown]
+  notes: "Music by Suno. Animation rendered with code."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

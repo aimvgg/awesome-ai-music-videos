@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Midnight Snack Run"
+artist:
+  name: "Kōda"
+  x: "aimikoda"
+video:
+  url: "https://x.com/aimikoda/status/2115255212851986702"
+  duration_s: 285
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [claude]
+  notes: "Made the song in Suno. Developed the visuals and grid effects through iterative conversations with Opus, without image or video references."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"
