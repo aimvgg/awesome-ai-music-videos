@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Two Lights"
+artist:
+  name: "DDJ"
+  x: "dabidj_18"
+video:
+  url: "https://x.com/dabidj_18/status/2115756465944457466"
+  duration_s: 93
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [kling]
+  generators: [kling-app]
+  notes: "Visuals made with Kling AI for AI MUSIC VIDEO WAVE 2026."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

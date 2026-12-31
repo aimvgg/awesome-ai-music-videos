@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Ocean Pulse"
+artist:
+  name: "Irina Naumann"
+  x: "NaumannIrina"
+video:
+  url: "https://x.com/NaumannIrina/status/2116287275386671196"
+  duration_s: 60
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [freebeat]
+  notes: "Original song and AI music video created with freebeat AI."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

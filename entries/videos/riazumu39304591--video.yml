@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "あの日の花束を"
+artist:
+  name: "愛かMuu"
+  x: "RiaZumu39304591"
+video:
+  url: "https://x.com/RiaZumu39304591/status/2117047323767562323"
+  duration_s: 64
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "DaVinci Resolveで編集。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

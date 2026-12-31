@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Endless Blue"
+artist:
+  name: "サンチョ"
+  x: "san_ti_yo1987"
+video:
+  url: "https://x.com/san_ti_yo1987/status/2117227591895855135"
+  duration_s: 170
+  aspect: "other"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

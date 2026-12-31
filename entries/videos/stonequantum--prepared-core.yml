@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "PREPARED CORE"
+artist:
+  name: "Stone Quantum"
+  x: "StoneQuantum"
+video:
+  url: "https://x.com/StoneQuantum/status/2116552950550237309"
+  duration_s: 74
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude, kling, veo]
+  notes: "Made with Claude Code, Kling, Veo and Suno."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

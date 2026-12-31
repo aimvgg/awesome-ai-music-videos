@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Press Conference"
+artist:
+  name: "Alex Liverant"
+  x: "LiverantAlex"
+video:
+  url: "https://x.com/LiverantAlex/status/2119470834771202559"
+  duration_s: 128
+  aspect: "4:5"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "AlexBot fields actual questions from players and community members collected between February and July."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

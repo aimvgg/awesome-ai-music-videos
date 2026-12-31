@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Doom Doom"
+artist:
+  name: "Yohei"
+  x: "yoheinakajima"
+video:
+  url: "https://x.com/yoheinakajima/status/2115800945384919307"
+  duration_s: 156
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Suno for the song, Slop Cannon for the video."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

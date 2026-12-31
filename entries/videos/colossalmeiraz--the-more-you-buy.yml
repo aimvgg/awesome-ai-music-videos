@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "The More You Buy"
+artist:
+  name: "#𝐂𝐎𝐋𝐎𝐒𝐒𝐀𝐋🐽"
+  x: "colossalmeiraz"
+video:
+  url: "https://x.com/colossalmeiraz/status/2121315743338004499"
+  duration_s: 159
+  aspect: "16:9"
+made_with:
+  method: "code-rendered"
+  models: [claude-opus-5-5]
+  notes: "Song made with Suno v6. Claude Opus 5.5 drew every pixel of the video in code."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "HYPERTOX"
+artist:
+  name: "minmin みんみん｜AI映像作家"
+  x: "minmin_4410"
+video:
+  url: "https://x.com/minmin_4410/status/2117453065959911886"
+  duration_s: 139
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude, seedance-2-5]
+  notes: "Suno、Seedance 2.5、Claudeで制作。主人公の衣装はLUCYさんのオリジナルブランドHYPERTOXを許可を得て使用。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

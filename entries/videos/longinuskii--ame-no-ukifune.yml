@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "アメノウキフネ / AME NO UKIFUNE"
+artist:
+  name: "摩訶論"
+  x: "longinuskii"
+video:
+  url: "https://x.com/longinuskii/status/2117015966433542339"
+  duration_s: 178
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "AI音楽プロジェクトFUTOMANIによる作品。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "AIビルダー"
+artist:
+  name: "伊藤貴將（いとぱん）｜AI創作ラボ 仲間募集中🤝"
+  x: "takamasa045"
+video:
+  url: "https://x.com/takamasa045/status/2117544437190644020"
+  duration_s: 161
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok]
+  notes: "楽曲はSuno、画像はGrok Image、映像はGrok Video。作曲からMVの仕上げまでGrok Botとの対話で制作。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

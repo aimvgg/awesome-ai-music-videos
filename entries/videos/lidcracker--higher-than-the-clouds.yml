@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Higher Than The Clouds"
+artist:
+  name: "Lid Cracker"
+  x: "LidCracker"
+video:
+  url: "https://x.com/LidCracker/status/2120569747536277641"
+  duration_s: 220
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  notes: "Featuring Natasha. Original song and lyrics made in MiniMax. Visuals with Grok Imagine, hook lip-synced with ElevenLabs and cuts synced to the beat."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

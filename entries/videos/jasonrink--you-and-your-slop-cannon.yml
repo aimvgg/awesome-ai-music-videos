@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "You And Your Slop Cannon"
+artist:
+  name: "Jason Rink"
+  x: "JasonRink"
+video:
+  url: "https://x.com/JasonRink/status/2116737948359999904"
+  duration_s: 123
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Recreated entirely in Slop Cannon."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

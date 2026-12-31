@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "swordcat"
+artist:
+  name: "E.R. Music"
+  x: "E_R_music138562"
+video:
+  url: "https://x.com/E_R_music138562/status/2119915143144559067"
+  duration_s: 77
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "PICTOGRAM PATIENT"
+artist:
+  name: "WTR"
+  x: "wtry1102"
+video:
+  url: "https://x.com/wtry1102/status/2117590080059806205"
+  duration_s: 180
+  aspect: "16:9"
+made_with:
+  method: "hybrid"
+  models: [seedance-2-5]
+  tools: [blender]
+  notes: "CodexやCloudeCodeで絵コンテを作成し、BlenderとDepthで構図とカメラを検証。Seedance 2.5で生成した素材から表情や演奏の瞬間を選び、音楽に合わせて編集。専用LUTを作成しカラグレ処理。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

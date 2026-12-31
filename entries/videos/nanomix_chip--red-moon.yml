@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "RED MOON"
+artist:
+  name: "鳴野みくす"
+  x: "nanomix_chip"
+video:
+  url: "https://x.com/nanomix_chip/status/2117212125039079485"
+  duration_s: 180
+  aspect: "9:16"
+made_with:
+  method: "hybrid"
+  models: [unknown]
+  notes: "作詞・作曲・編曲は羽鳥風画、ボーカルは鳴野みくす（CV. 相沢舞）、動画制作は(STUDIO) MIXPLUS。楽曲に合わせて1フレーム単位でカットを調整。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

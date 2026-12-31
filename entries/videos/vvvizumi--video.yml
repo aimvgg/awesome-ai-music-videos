@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "恋色アップデート"
+artist:
+  name: "あなたのいづみ"
+  x: "vvvizumi"
+video:
+  url: "https://x.com/vvvizumi/status/2117514362957230489"
+  duration_s: 105
+  aspect: "1:1"
+made_with:
+  method: "hybrid"
+  models: [unknown]
+  notes: "楽曲はSuno Pro、映像はVRoidアバターと生成AIを組み合わせて制作。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

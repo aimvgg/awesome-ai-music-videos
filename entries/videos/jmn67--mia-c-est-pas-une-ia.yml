@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Mia, c'est pas une IA"
+artist:
+  name: "Jean-Marc Nahlovsky"
+  x: "jmn67"
+video:
+  url: "https://x.com/jmn67/status/2117358988622782969"
+  duration_s: 252
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Musique, voix, images et vidéo générées intégralement en local sur Mac. Sous-titres en anglais."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

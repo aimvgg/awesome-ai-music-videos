@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Say I'm Enough"
+artist:
+  name: "WTR"
+  x: "wtry1102"
+video:
+  url: "https://x.com/wtry1102/status/2116125989617242183"
+  duration_s: 136
+  aspect: "16:9"
+made_with:
+  method: "hybrid"
+  models: [kling, seedance-2-5, minimax-hailuo-3, claude-opus-5-5]
+  notes: "Opus 5.5とThree.jsで3Dプリビズを制作し、カメラ軌道を固定。Seedance 2.5、Kling 4、MiniMax H3、Museで映像生成。Fimoraで編集し、独自のPythonスクリプトで色合わせ、手持ち揺れ合成、ビート同期検品。音響は8ステム分離、カスタムDSP処理、マスタリング。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

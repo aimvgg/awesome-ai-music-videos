@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "IGNITE"
+artist:
+  name: "Lid Cracker"
+  x: "LidCracker"
+video:
+  url: "https://x.com/LidCracker/status/2118402973969604722"
+  duration_s: 174
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  notes: "Every shot started with a Grok Imagine prompt."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

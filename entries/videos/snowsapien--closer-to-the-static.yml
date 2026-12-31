@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Closer to the Static"
+artist:
+  name: "snowsapien"
+  x: "snowsapien"
+video:
+  url: "https://x.com/snowsapien/status/2116551634121838811"
+  duration_s: 196
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance]
+  notes: "Visuals made with Seedance 2 on Runway. Music made with Suno."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "怯懦な野心とその滅び"
+artist:
+  name: "もちごめ"
+  x: "oIwaaakIo"
+video:
+  url: "https://x.com/oIwaaakIo/status/2116866786528538741"
+  duration_s: 196
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude]
+  notes: "Claudeに構想を伝え、全カットの絵コンテを相談しながら映像を制作。音楽はSunoを使用。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

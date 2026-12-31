@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "TRICK OR TRUE"
+artist:
+  name: "pon01580"
+  x: "20000Hmh"
+video:
+  url: "https://x.com/20000Hmh/status/2116227648477331900"
+  duration_s: 140
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "楽曲・映像制作はPon。ハロウィンの夜を舞台にした男女デュエット。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

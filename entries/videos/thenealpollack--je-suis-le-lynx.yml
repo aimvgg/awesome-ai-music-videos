@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Je Suis Le Lynx"
+artist:
+  name: "The Greatest Living American Writer"
+  x: "thenealpollack"
+video:
+  url: "https://x.com/thenealpollack/status/2115442138515472487"
+  duration_s: 139
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: "Made with @boneGPT's Slop Cannon, featuring characters from the artist's Cosmica comic book series."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Watch The People Glow"
+artist:
+  name: "zeal"
+  x: "zealcaiden"
+video:
+  url: "https://x.com/zealcaiden/status/2116220708695240806"
+  duration_s: 217
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Slop Cannon Edition"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

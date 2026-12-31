@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "CRACK//ON"
+artist:
+  name: "むぎ@AIアートのセカイ"
+  x: "mugi_AI_Art"
+video:
+  url: "https://x.com/mugi_AI_Art/status/2117527200433885579"
+  duration_s: 180
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [midjourney-image, seedance-2-0]
+  generators: [midjourney, topview]
+  notes: "楽曲は作詞を含めオリジナルでSunoを使用。映像はTopviewのSeedance 2.0、キャラクターはMidjourney nijiで制作。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

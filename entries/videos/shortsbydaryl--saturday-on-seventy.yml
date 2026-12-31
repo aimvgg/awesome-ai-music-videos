@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Saturday on Seventy"
+artist:
+  name: "Shorts by Daryl"
+  x: "shortsbydaryl"
+video:
+  url: "https://x.com/shortsbydaryl/status/2115921133149061577"
+  duration_s: 162
+  aspect: "16:9"
+made_with:
+  method: "hybrid"
+  models: [grok-imagine]
+  generators: [grok-app]
+  tools: [ffmpeg]
+  notes: "Daryl directed dot. Suno generated the song, Gemini analyzed the audio, and Grok Imagine Agent generated 12 roller-rink images. Dot assembled 45 shots in FFmpeg using crops, pans, zooms, cuts and fades."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

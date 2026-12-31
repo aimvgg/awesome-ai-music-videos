@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "No Lock on the Morning"
+artist:
+  name: "Shorts by Daryl"
+  x: "shortsbydaryl"
+video:
+  url: "https://x.com/shortsbydaryl/status/2116862943057023181"
+  duration_s: 165
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok]
+  tools: [grok-app]
+  notes: "Daryl supplied the concept. AI developed the story and lyrics. Suno generated the song. Grok images were checked and corrected before animation. Cuts followed detected musical accents."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "I Am Nightmare"
+artist:
+  name: "DevinRobertson"
+  x: "drobertson089"
+video:
+  url: "https://x.com/drobertson089/status/2116195322279911511"
+  duration_s: 48
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

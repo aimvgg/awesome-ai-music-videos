@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "愚者とはなんぞや？"
+artist:
+  name: "val"
+  x: "val_yukibee"
+video:
+  url: "https://x.com/val_yukibee/status/2117405977343574254"
+  duration_s: 129
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

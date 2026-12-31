@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Skeleton Dogs Don’t Need Walkies"
+artist:
+  name: "Ofir Brown"
+  x: "OfirBrown"
+video:
+  url: "https://x.com/OfirBrown/status/2116484070112698662"
+  duration_s: 169
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [midjourney]
+  tools: [kling-app, capcut]
+  notes: "Created with Midjourney, OpenAI, Suno, Claude, Kling AI and CapCut."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

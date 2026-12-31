@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "ネオン・ハートビート"
+artist:
+  name: "Niuki Yukiki"
+  x: "niukiyukiki"
+video:
+  url: "https://x.com/niukiyukiki/status/2116791129597198810"
+  duration_s: 166
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "楽曲とMVの映像をともにAIで生成。"
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Static heart"
+artist:
+  name: "たくぞー｜AI動画ツール実測レビュー"
+  x: "tkz_aiart"
+video:
+  url: "https://x.com/tkz_aiart/status/2117429894707847655"
+  duration_s: 162
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "歌手はAIシンガーのMAKINA。楽曲はSunoで制作。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Thousand Year Bloom"
+artist:
+  name: "Zenwork"
+  x: "0808pchan"
+video:
+  url: "https://x.com/0808pchan/status/2116319237686067625"
+  duration_s: 132
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Original English song inspired by Murasaki Shikibu’s The Tale of Genji, with AI-generated visuals and Japanese subtitles."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

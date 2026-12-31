@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Beauty that Curdles"
+artist:
+  name: "snowsapien"
+  x: "snowsapien"
+video:
+  url: "https://x.com/snowsapien/status/2116431005259035085"
+  duration_s: 138
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  tools: [topaz]
+  notes: "Initial cut made with Seedance 2 on Runway. Created 8 or 10 new shots using Seedance 2.5 and upscaled with Topaz. Instrumental soundtrack made with Suno."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

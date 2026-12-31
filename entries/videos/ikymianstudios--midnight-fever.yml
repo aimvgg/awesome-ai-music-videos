@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "MIDNIGHT FEVER"
+artist:
+  name: "Caisart Felix"
+  x: "ikymianstudios"
+video:
+  url: "https://x.com/ikymianstudios/status/2137854114180825340"
+  duration_s: 115
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [openart]
+  notes: "Created by Ikymian Studios with OpenArt."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

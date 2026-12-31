@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "NOWHERE"
+artist:
+  name: "nico｜AIに恋する主婦｜3度の飯よりAIが好き🍖"
+  x: "nico_ai_work"
+video:
+  url: "https://x.com/nico_ai_work/status/2117410043838746713"
+  duration_s: 171
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  notes: "楽曲はSuno、映像はSeedance 2.5で制作。同じテイストと歌詞で52曲作り、聴き比べて選曲。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

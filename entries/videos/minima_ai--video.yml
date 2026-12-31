@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "万年皇帝"
+artist:
+  name: "MINIMA"
+  x: "minima_ai"
+video:
+  url: "https://x.com/minima_ai/status/2117156091184529576"
+  duration_s: 89
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [minimax-hailuo-3]
+  generators: [hailuo-app, topview]
+  notes: "映像はTopview、MiniMax H3、Hailuo、楽曲はSUNO V6 WildとSUNO STUDIOを使用。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

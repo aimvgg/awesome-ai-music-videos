@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "恋して飛び回る"
+artist:
+  name: "ろこも"
+  x: "rocomo1212"
+video:
+  url: "https://x.com/rocomo1212/status/2137765486419140945"
+  duration_s: 252
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Rocomo Soundscape。作詞・監督はろこも。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Fall of the Silver Queen"
+artist:
+  name: "Saints of the Sage"
+  x: "saintsofthesage"
+video:
+  url: "https://x.com/saintsofthesage/status/2118778094739951947"
+  duration_s: 306
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Generated directly with Soundboost AI Music Video Generator without further editing."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

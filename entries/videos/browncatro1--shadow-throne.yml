@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "シャドウスロウン（Shadow Throne）"
+artist:
+  name: "Browncat AI"
+  x: "browncatro1"
+video:
+  url: "https://x.com/browncatro1/status/2115471146149945853"
+  duration_s: 169
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance]
+  notes: "作詞はBrowncat、音楽はSUNO v6、動画はSeedance。ファンタジードラマ『シャドウスロウン』のオープニングソング。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "DANCE WITH THE DEAD"
+artist:
+  name: "soegimitro"
+  x: "soegimitroBOOM"
+video:
+  url: "https://x.com/soegimitroBOOM/status/2117494395910107305"
+  duration_s: 181
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  generators: [pixverse]
+  notes: "Original song and vocals by Soegimitro. AI music video created with PixVerse Pro DP and Seedance 2.5."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Castle Your Heart"
+artist:
+  name: "David Liang"
+  x: "DavidLi36143625"
+video:
+  url: "https://x.com/DavidLi36143625/status/2137893430110089238"
+  duration_s: 200
+  aspect: "1:1"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: "Lyrics and song design by DeepSeek, music by Suno. Gemini Helium and DeepSeek for story and prompts, Grok Imagine Image 2.0 and Video 1.5, Muse Video 2 for lip sync, Clipchamp and custom JavaScript CLI for post."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

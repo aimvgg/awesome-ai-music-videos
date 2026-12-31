@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Together We Are One Family"
+artist:
+  name: "Molham Alali"
+  x: "Molham33dmaxp"
+video:
+  url: "https://x.com/Molham33dmaxp/status/2137541736670904670"
+  duration_s: 180
+  aspect: "1:1"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

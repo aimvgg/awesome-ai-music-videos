@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Touch Glass"
+artist:
+  name: "anabology"
+  x: "anabology"
+video:
+  url: "https://x.com/anabology/status/2117678493806792853"
+  duration_s: 200
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [claude]
+  notes: "The artist asked Claude to film the video on the Windows Vista desktop."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

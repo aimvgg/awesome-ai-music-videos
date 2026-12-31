@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "One Last Dance"
+artist:
+  name: "Thorne Empire"
+  x: "Thorne_Empire"
+video:
+  url: "https://x.com/Thorne_Empire/status/2137377099216498825"
+  duration_s: 27
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Blue Bird"
+artist:
+  name: "TheAorora"
+  x: "TheAorora"
+video:
+  url: "https://x.com/TheAorora/status/2118518368030626238"
+  duration_s: 230
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [minimax-hailuo-3]
+  notes: "Fanmade video by Aorora for Ikimono-Gakari’s song, created with MiniMax H3."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

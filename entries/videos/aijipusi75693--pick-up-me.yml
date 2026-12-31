@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "PICK UP ME！"
+artist:
+  name: "FEEL YOU AI音楽映像クリエイター"
+  x: "aijipusi75693"
+video:
+  url: "https://x.com/aijipusi75693/status/2117593731344036145"
+  duration_s: 111
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [midjourney-image]
+  generators: [tapnow]
+  tools: [midjourney]
+  notes: "楽曲はSUNO。映像制作にTAPNOW、ミッドジャーニー、KIEAIを使用。静止画はミッドジャーニーで生成。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

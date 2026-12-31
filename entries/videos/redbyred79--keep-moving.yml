@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Keep Moving"
+artist:
+  name: "Sophia Reynolds"
+  x: "redbyred79"
+video:
+  url: "https://x.com/redbyred79/status/2116678505773847010"
+  duration_s: 197
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok]
+  tools: [grok-app]
+  notes: "Created the video with Grok and a custom Grok bot called Compozitorul, starting from a single quote. Music created with Suno."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "RIDE WITH ME"
+artist:
+  name: "Jii Zhang｜Harema Soundworks"
+  x: "haremasoundwork"
+video:
+  url: "https://x.com/haremasoundwork/status/2117498385041432707"
+  duration_s: 177
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5, minimax-hailuo-3]
+  generators: [chatgpt]
+  notes: "監督・映像制作・音楽はJii Zhang（張 時偉）。音楽はSuno、画像はniji・journey、動画はSeedance 2.5とMiniMax H3、制作補助はChatGPT、編集はPremiere Pro。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

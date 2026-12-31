@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "影に咲く花"
+artist:
+  name: "ゆーき@Resonance_Diva"
+  x: "resonancediva"
+video:
+  url: "https://x.com/resonancediva/status/2117393482314826121"
+  duration_s: 101
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

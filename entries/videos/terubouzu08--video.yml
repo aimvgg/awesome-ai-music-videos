@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "人生エラーコード"
+artist:
+  name: "TeRu★"
+  x: "TERUBOUZU08"
+video:
+  url: "https://x.com/TERUBOUZU08/status/2117611670054842519"
+  duration_s: 148
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

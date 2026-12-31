@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "THE LONG WAY HOME"
+artist:
+  name: "100xMart | AI Filmmaking 🎬"
+  x: "100xMart"
+video:
+  url: "https://x.com/100xMart/status/2116714361670545635"
+  duration_s: 205
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

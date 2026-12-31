@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "ALTERPHYSICAL"
+artist:
+  name: "Aris Veld"
+  x: "ArisVeld"
+video:
+  url: "https://x.com/ArisVeld/status/2120190715976134669"
+  duration_s: 211
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

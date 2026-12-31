@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "海抜ゼロで待ち合わせ"
+artist:
+  name: "Aurelio/アウレリオ🇯🇵"
+  x: "ry_aurelio"
+video:
+  url: "https://x.com/ry_aurelio/status/2137924170134773825"
+  duration_s: 248
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  generators: [chatgpt]
+  tools: [grok-app]
+  notes: "作詞・楽曲設計・音響調整・MV制作はChatGPT 6.3 Astra、楽曲生成はSUNO、映像素材の一部はGrok。クリエイティブディレクターは人間RY。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "CATCH ME"
+artist:
+  name: "Valorix"
+  x: "Valorix8"
+video:
+  url: "https://x.com/Valorix8/status/2116222319655842227"
+  duration_s: 121
+  aspect: "16:9"
+made_with:
+  method: "hybrid"
+  models: [nano-banana, seedance-2-5, suno-v5-5, claude-opus-5-5]
+  tools: [blender]
+  notes: "Music by Suno v5.5, stills by Nano Banana, video and lip-sync by Seedance 2.5 via Sunra. Blender for previz, HyperFrames and Three.js for editing and graphics, Claude Code Opus 5.5 for workflow and code."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "風をたどって"
+artist:
+  name: "yamap"
+  x: "yamap_03"
+video:
+  url: "https://x.com/yamap_03/status/2117497665936375849"
+  duration_s: 98
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  notes: "楽曲はSuno v6、映像はSeedance 2.5で制作。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

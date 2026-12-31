@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Keep Things Weird"
+artist:
+  name: "Oddwine Simwok"
+  x: "squidnibbler"
+video:
+  url: "https://x.com/squidnibbler/status/2120589275989213281"
+  duration_s: 173
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [kling, nano-banana-pro]
+  notes: "Images made with Nano Banana Pro and video with Kling. All lip-syncing done with WAN2GP using LTX 2.5 on PINOKIO."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "FORGE"
+artist:
+  name: "NoXivx"
+  x: "NoXivx___"
+video:
+  url: "https://x.com/NoXivx___/status/2117225222344700082"
+  duration_s: 250
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: "楽曲はSUNO、映像はGrok Imagine、制作はNoXivx。EP『FUSE』収録。"
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

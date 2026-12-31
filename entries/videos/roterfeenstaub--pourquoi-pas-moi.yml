@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Pourquoi pas moi?"
+artist:
+  name: "LunaTIC-Style"
+  x: "roterfeenstaub"
+video:
+  url: "https://x.com/roterfeenstaub/status/2120474917149786171"
+  duration_s: 60
+  aspect: "9:16"
+made_with:
+  method: "generative"
+  models: [grok-imagine]
+  notes: "Made with Grok Imagine and Suno. Claudia is an open character by @anabology."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

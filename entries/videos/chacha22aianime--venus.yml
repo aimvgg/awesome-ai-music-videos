@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Venus"
+artist:
+  name: "茶々 chacha"
+  x: "Chacha22AIanime"
+video:
+  url: "https://x.com/Chacha22AIanime/status/2117631404028928397"
+  duration_s: 124
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

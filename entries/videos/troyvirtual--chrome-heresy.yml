@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Chrome Heresy"
+artist:
+  name: "Ernest Deeson"
+  x: "TroyVirtual"
+video:
+  url: "https://x.com/TroyVirtual/status/2115913405445849090"
+  duration_s: 220
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [grok]
+  tools: [grok-app]
+  notes: "Made with Grok Bot."
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

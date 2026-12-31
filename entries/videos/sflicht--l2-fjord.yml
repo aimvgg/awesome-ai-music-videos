@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "L2 / Fjord"
+artist:
+  name: "Sam"
+  x: "sflicht"
+video:
+  url: "https://x.com/sflicht/status/2118877349450014786"
+  duration_s: 178
+  aspect: "16:9"
+made_with:
+  method: "hybrid"
+  models: [grok, kling]
+  tools: [grok-app, kling-app]
+  notes: "Music and vocals by Suno. Visuals generated with Grok, Kling and HeyGen, combined with archival footage. Claudia is an open character by anabology."
+kind: [music-video]
+tags: []
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

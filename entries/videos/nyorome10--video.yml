@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "メッセージ"
+artist:
+  name: "ニョロメ"
+  x: "nyorome10"
+video:
+  url: "https://x.com/nyorome10/status/2117268928783327435"
+  duration_s: 177
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "自作小説『メッセージ』を原作に制作。作曲はSuno AI、作詞はSuno AIとニョロメ。アートとデザインはDomoAI、映像編集はDaVinci Resolve。"
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

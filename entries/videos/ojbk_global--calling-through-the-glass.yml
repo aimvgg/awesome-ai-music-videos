@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Calling Through the Glass (隔窗寻光)"
+artist:
+  name: "Lee桑"
+  x: "OJBK_Global"
+video:
+  url: "https://x.com/OJBK_Global/status/2137549130872365338"
+  duration_s: 260
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Cloned the artist's own voice. Vocals and music by Suno, visuals created with Google Flow."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

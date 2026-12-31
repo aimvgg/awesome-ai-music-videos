@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Been There, Done That"
+artist:
+  name: "Cyphera-Chan (CNS)"
+  x: "CypheraChan"
+video:
+  url: "https://x.com/CypheraChan/status/2117628514497405128"
+  duration_s: 144
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

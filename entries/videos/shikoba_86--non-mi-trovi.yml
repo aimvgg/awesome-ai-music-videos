@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "NON MI TROVI"
+artist:
+  name: "Marco \"Shikoba\" Riccetti"
+  x: "shikoba_86"
+video:
+  url: "https://x.com/shikoba_86/status/2118341522659684619"
+  duration_s: 153
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [seedance-2-5]
+  generators: [capcut-dreamina, magnific]
+  tools: [capcut, topaz]
+  notes: "Shikoba wrote the song and directed and edited the video. Magnific for references, Dreamina Seedance 2.5 for performance and lip-sync, Suno for music assistance, Topaz for upscaling and CapCut for post-production."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

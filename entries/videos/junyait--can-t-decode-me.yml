@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Can’t Decode Me"
+artist:
+  name: "海澤純 天ロック公式サポーター"
+  x: "junyait"
+video:
+  url: "https://x.com/junyait/status/2117614019834159497"
+  duration_s: 187
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

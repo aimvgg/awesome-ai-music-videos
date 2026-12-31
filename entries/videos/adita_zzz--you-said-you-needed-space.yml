@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "You Said You Needed Space"
+artist:
+  name: "aditazzz"
+  x: "adita_zzz"
+video:
+  url: "https://x.com/adita_zzz/status/2119878399552569696"
+  duration_s: 218
+  aspect: "9:16"
+made_with:
+  method: "code-rendered"
+  models: [claude-fable-5-1]
+  notes: "Written by adita_zzz from Earth’s perspective. Music made with Suno. Video built with Claude Fable 5.1 and Codex Astra."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Neon Gremlin"
+artist:
+  name: "hy ⏧ per bol ic ⏧ lens"
+  x: "HyperbolicLens"
+video:
+  url: "https://x.com/HyperbolicLens/status/2117079367813669058"
+  duration_s: 157
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [unknown]
+kind: [music-video]
+tags: []
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

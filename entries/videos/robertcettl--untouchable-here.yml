@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Untouchable Here 此处不可触"
+artist:
+  name: "Robert Cettl"
+  x: "RobertCettl"
+video:
+  url: "https://x.com/RobertCettl/status/2119405859197378756"
+  duration_s: 179
+  aspect: "other"
+made_with:
+  method: "generative"
+  models: [unknown]
+  notes: "Lyrics were written first, then AI was used to add music and female vocals. Generated imagery was sequenced with the music."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"

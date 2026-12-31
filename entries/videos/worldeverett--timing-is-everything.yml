@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: "video"
+title: "Timing Is Everything"
+artist:
+  name: "Everett World"
+  x: "WorldEverett"
+video:
+  url: "https://x.com/WorldEverett/status/2117345415007989793"
+  duration_s: 107
+  aspect: "16:9"
+made_with:
+  method: "generative"
+  models: [midjourney-image, midjourney-v8-2, seedance-2-5]
+  generators: [midjourney]
+  tools: [capcut]
+  notes: "Music by Suno V6. Hero images generated in Midjourney V8.2 and used as references in Seedance 2.5 on Runway. Video extended for smoother transitions and edited in CapCut."
+kind: [music-video]
+tags: [original-song]
+rating: "general"
+audio:
+  tracks:
+    - role: "music"
+      source: "generated"
+      generator: "suno"
+evidence: "artist-post"
+i_am_the_artist: false
+submitted_by: "zealous1"
+status: "listed"
