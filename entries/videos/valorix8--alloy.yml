@@ -10,17 +10,19 @@ video:
   aspect: "16:9"
 made_with:
   method: generative
-  models: [nano-banana-pro, wan-3-0]
+  models: [nano-banana-pro, wan-3-0, claude-opus-5-5]
   tools: [blender]
   frameworks: [hyperframes]
   notes: "Valorix used Blender to plan camera moves, Nano Banana Pro for stills and Wan 3.0 for video and lip sync. HyperFrames handled typography and motion graphics."
   sources:
-    nano-banana-pro: { from: post }
-    wan-3-0: { from: post }
-    blender: { from: post }
-    hyperframes: { from: post }
-    suno: { from: post }
-    suno-v5-5: { from: post }
+    nano-banana-pro: {from: post}
+    wan-3-0: {from: post}
+    blender: {from: post}
+    hyperframes: {from: post}
+    suno: {from: post}
+    suno-v5-5: {from: post}
+    claude-opus-5-5:
+      from: post
 kind: [music-video]
 rating: general
 audio:

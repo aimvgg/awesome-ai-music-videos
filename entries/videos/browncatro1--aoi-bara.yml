@@ -19,6 +19,8 @@ made_with:
     - seedream
     - nano-banana-pro
     - claude
+    - claude-opus-5
+    - claude-fable-5-1
   notes: |-
     作詞・作曲・編集：Browncat
     音楽：SUNO 5.5
@@ -36,9 +38,17 @@ made_with:
       from: post
     suno:
       from: post
+    suno-v5-5:
+      from: post
+    claude-opus-5:
+      from: post
+    claude-fable-5-1:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+      models:
+        - suno-v5-5

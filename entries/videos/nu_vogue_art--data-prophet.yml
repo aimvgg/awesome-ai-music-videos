@@ -13,6 +13,11 @@ made_with:
   models: [grok-imagine, midjourney-image]
   generators: [grok-app, midjourney]
   notes: "Used Grok Imagine, Midjourney, Suno and FlexClip."
+  tools:
+    - suno
+  sources:
+    suno:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"

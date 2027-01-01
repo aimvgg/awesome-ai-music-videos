@@ -12,6 +12,11 @@ made_with:
   method: "generative"
   models: [unknown]
   notes: "Slop Cannon Edition"
+  tools:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"

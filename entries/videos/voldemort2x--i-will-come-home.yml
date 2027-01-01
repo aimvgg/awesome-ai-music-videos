@@ -14,9 +14,12 @@ made_with:
   method: generative
   models:
     - grok
+    - grok-imagine
   notes: The artist sings in this music video based on ODYSSEY, a film they made with Grok and Grok Bot.
   sources:
     grok:
+      from: post
+    grok-imagine:
       from: post
 inferred:
   - made_with.method

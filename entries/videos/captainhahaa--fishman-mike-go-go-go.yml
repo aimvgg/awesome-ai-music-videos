@@ -15,5 +15,10 @@ made_with:
   method: generative
   models: [unknown]
   notes: Made with @Kling_ai
+  tools:
+    - kling-app
+  sources:
+    kling-app:
+      from: post
 evidence: artist-post
 i_am_the_artist: false

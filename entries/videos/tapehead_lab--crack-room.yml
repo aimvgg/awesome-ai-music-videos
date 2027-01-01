@@ -16,6 +16,7 @@ made_with:
   models:
     - nano-banana
     - kling
+    - veo
   generators:
     - midjourney
   notes: Midjourney｜Veo3｜Nano Banana｜suno｜Kling｜Runway Aleph
@@ -27,6 +28,8 @@ made_with:
     midjourney:
       from: post
     suno:
+      from: post
+    veo:
       from: post
 evidence: artist-post
 i_am_the_artist: false

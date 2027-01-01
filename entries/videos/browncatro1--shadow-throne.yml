@@ -10,8 +10,25 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [seedance]
+  models: [seedance, seedance-2-5, seedance-2-0, gpt-image-2-5, gpt-image-2, claude-opus-5-5]
   notes: "作詞はBrowncat、音楽はSUNO v6、動画はSeedance。ファンタジードラマ『シャドウスロウン』のオープニングソング。"
+  sources:
+    suno-v6:
+      from: post
+    seedance-2-5:
+      from: post
+    seedance-2-0:
+      from: post
+    gpt-image-2-5:
+      from: post
+    gpt-image-2:
+      from: post
+    claude-opus-5-5:
+      from: post
+    topview:
+      from: post
+  tools:
+    - topview
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -20,6 +37,8 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+      models:
+        - suno-v6
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

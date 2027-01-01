@@ -21,6 +21,11 @@ made_with:
     suno:
       from: reply
       url: https://x.com/Talsiach/status/2105658998426886258
+    chatgpt:
+      from: reply
+      url: https://x.com/Talsiach/status/2105658998426886258
+  tools:
+    - chatgpt
 audio:
   tracks:
     - title: Untitled

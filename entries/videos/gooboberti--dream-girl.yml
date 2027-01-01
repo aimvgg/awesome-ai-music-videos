@@ -13,10 +13,16 @@ made_with:
   models: [grok-imagine]
   notes: "Gooboberti credits Grok Imagine and Meta AI for the video."
   sources:
-    grok-imagine: { from: post }
+    grok-imagine: {from: post}
+    suno:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: general
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

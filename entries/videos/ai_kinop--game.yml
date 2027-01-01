@@ -24,6 +24,10 @@ made_with:
       from: post
     suno:
       from: post
+    premiere-pro:
+      from: post
+  tools:
+    - premiere-pro
 evidence: artist-post
 i_am_the_artist: false
 audio:

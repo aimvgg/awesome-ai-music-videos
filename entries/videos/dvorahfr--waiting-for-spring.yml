@@ -12,6 +12,10 @@ made_with:
   method: generative
   models: [unknown]
   notes: My @grok @bot took care of everything. I provided the theme, three images, and the music.
+  sources:
+    suno:
+      from: reply
+      url: https://x.com/dvorahfr/status/2116680442610864273
 kind: [music-video]
 rating: general
 inferred: [made_with.method]
@@ -19,3 +23,7 @@ tags: [uncertain]
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

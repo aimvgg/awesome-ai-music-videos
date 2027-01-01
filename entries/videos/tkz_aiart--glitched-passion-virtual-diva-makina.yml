@@ -16,7 +16,7 @@ made_with:
   models: [seedance-2-0, claude]
   frameworks: [remotion]
   generators: [higgsfield]
-  tools: [blender, capcut]
+  tools: [blender, capcut, chatgpt]
   notes: Seedance 2.0 via Higgsfield MCP driven by Claude; Blender camera work; Codex storyboard; ChatGPT lyrics; Remotion subtitles; CapCut edit. About 20,000 yen extra cost. Clip of a 3:14 MV.
   sources:
     seedance-2-0:

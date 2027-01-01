@@ -21,6 +21,7 @@ made_with:
     - midjourney
   tools:
     - topaz
+    - capcut
   notes: |-
     Hero shots: Midjourney V8.2
     Video: Seedance 2.0 and 2.5 on Runway
@@ -39,9 +40,15 @@ made_with:
       from: post
     suno:
       from: post
+    suno-v6:
+      from: post
+    capcut:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+      models:
+        - suno-v6

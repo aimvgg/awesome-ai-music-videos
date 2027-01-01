@@ -16,6 +16,7 @@ made_with:
   models:
     - kling
     - claude
+    - midjourney-image
   frameworks:
     - python
   generators:
@@ -53,9 +54,15 @@ made_with:
       from: post
     suno:
       from: post
+    midjourney-image:
+      from: post
+    elevenlabs:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+    - role: sfx
+      generator: elevenlabs

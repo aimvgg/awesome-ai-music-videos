@@ -13,13 +13,19 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models: [midjourney-image]
   notes: |-
     Video: Runway Gen-3
     Sound: Suno
   sources:
     suno:
       from: post
+    midjourney:
+      from: post
+    midjourney-image:
+      from: post
+  tools:
+    - midjourney
 evidence: artist-post
 i_am_the_artist: false
 audio:

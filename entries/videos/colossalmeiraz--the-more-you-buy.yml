@@ -12,6 +12,9 @@ made_with:
   method: "code-rendered"
   models: [claude-opus-5-5]
   notes: "Song made with Suno v6. Claude Opus 5.5 drew every pixel of the video in code."
+  sources:
+    suno-v6:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -20,6 +23,8 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+      models:
+        - suno-v6
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

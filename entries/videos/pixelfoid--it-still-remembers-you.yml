@@ -12,8 +12,13 @@ made_with:
   method: "generative"
   models: [claude, midjourney-image, grok-imagine]
   generators: [midjourney]
-  tools: [grok-app]
+  tools: [grok-app, suno, elevenlabs]
   notes: "Claude wrote the song from an AI’s perspective, addressed to me as a human. Created with Claudia, @anabology’s custom Grok bot, Midjourney, Claude, Grok Imagine, Suno and ElevenLabs."
+  sources:
+    suno:
+      from: post
+    elevenlabs:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

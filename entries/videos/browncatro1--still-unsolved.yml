@@ -20,6 +20,7 @@ made_with:
     - claude
     - seedance-2-0
     - seedance-2-5
+    - claude-opus-5
   generators:
     - capcut-dreamina
   notes: |-
@@ -46,9 +47,15 @@ made_with:
       from: post
     suno:
       from: post
+    suno-v5-5:
+      from: post
+    claude-opus-5:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+      models:
+        - suno-v5-5

@@ -10,7 +10,7 @@ video:
   aspect: 16:9
 made_with:
   method: generative
-  models: [nano-banana-pro, grok-imagine, kling]
+  models: [nano-banana-pro, grok-imagine, kling, midjourney-image]
   generators: [midjourney, higgsfield]
   notes: |-
     Images: Midjourney V7 / NanobananaPro
@@ -28,6 +28,8 @@ made_with:
     higgsfield:
       from: post
     suno:
+      from: post
+    midjourney-image:
       from: post
 kind: [music-video]
 rating: general

@@ -13,6 +13,11 @@ made_with:
   models: [unknown]
   generators: [magnific]
   notes: "The artist credits Suno and Magnific."
+  tools:
+    - suno
+  sources:
+    suno:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"

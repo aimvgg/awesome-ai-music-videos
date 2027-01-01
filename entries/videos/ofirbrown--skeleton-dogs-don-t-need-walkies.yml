@@ -10,10 +10,15 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [claude]
   generators: [midjourney]
-  tools: [kling-app, capcut]
+  tools: [kling-app, capcut, suno]
   notes: "Created with Midjourney, OpenAI, Suno, Claude, Kling AI and CapCut."
+  sources:
+    suno:
+      from: post
+    claude:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"

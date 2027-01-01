@@ -12,6 +12,9 @@ made_with:
   method: "generative"
   models: [unknown]
   notes: "音楽・映像制作はPon。"
+  sources:
+    suno:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -19,3 +22,7 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -17,6 +17,7 @@ made_with:
     - kling
     - veo
     - nano-banana
+    - midjourney-image
   generators:
     - flova
     - midjourney
@@ -39,6 +40,8 @@ made_with:
     midjourney:
       from: post
     suno:
+      from: post
+    midjourney-image:
       from: post
 evidence: artist-post
 i_am_the_artist: false

@@ -27,9 +27,20 @@ made_with:
       from: post
     suno:
       from: post
+    suno-v6:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+      models:
+        - suno-v6
+process:
+  prompts:
+    - stage: Character reference image
+      text: editorial photo, close-up of a white woman, violet and white clothes, brown hair, streetwear clothes, coat, in a house room at night, smiling, cold color palette, looking at the camera
+  prompt_post: https://www.youtube.com/watch?v=GtWXvrEH5t8
+prompt:
+  shared: partial

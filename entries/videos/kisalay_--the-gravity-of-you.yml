@@ -10,11 +10,17 @@ video:
   aspect: "16:9"
 made_with:
   method: generative
-  models: [grok-imagine, claude]
+  models: [grok-imagine, claude, claude-opus-5-5]
   notes: "Kisalay paired Grok Imagine and Claude for a story about two people drifting through space."
   sources:
-    grok-imagine: { from: post }
-    claude: { from: post }
+    grok-imagine: {from: post}
+    claude: {from: post}
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+  tools:
+    - suno
 kind: [music-video]
 tags: [original-song]
 rating: general

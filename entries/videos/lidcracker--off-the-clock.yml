@@ -25,5 +25,11 @@ made_with:
       from: post
     elevenlabs:
       from: post
+    minimax-music:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: minimax-music

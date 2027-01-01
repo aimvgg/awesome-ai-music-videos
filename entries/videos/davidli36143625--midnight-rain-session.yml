@@ -10,11 +10,13 @@ video:
   aspect: "16:9"
 made_with:
   method: generative
-  models: [grok-imagine]
+  models: [grok-imagine, grok]
   notes: "David Liang used Grok Imagine Director Mode and Grok Chat for scene and prompt design."
   sources:
-    grok-imagine: { from: post }
-    suno: { from: post }
+    grok-imagine: {from: post}
+    suno: {from: post}
+    grok:
+      from: post
 kind: [music-video]
 rating: general
 audio:

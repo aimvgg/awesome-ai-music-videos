@@ -15,6 +15,8 @@ made_with:
   method: generative
   models:
     - minimax-hailuo-3
+    - gpt-image
+    - nano-banana
   agent: claude-code
   notes: |-
     Music: Suno
@@ -27,6 +29,10 @@ made_with:
     minimax-hailuo-3:
       from: post
     suno:
+      from: post
+    gpt-image:
+      from: post
+    nano-banana:
       from: post
 evidence: artist-post
 i_am_the_artist: false

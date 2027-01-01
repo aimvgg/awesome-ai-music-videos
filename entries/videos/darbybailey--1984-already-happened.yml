@@ -13,13 +13,15 @@ tags: [ai-themed, long-agent-run, uncertain]
 rating: general
 made_with:
   method: hybrid
-  models: [claude-opus-5-5]
+  models: [claude-opus-5-5, midjourney-image]
   generators: [midjourney]
   notes: Gave Opus 5.5 anabology's prompt folders, Midjourney images and a song, following the Claude overnight video prompt pattern.
   sources:
     claude-opus-5-5:
       from: post
     midjourney:
+      from: post
+    midjourney-image:
       from: post
 prompt:
   shared: none

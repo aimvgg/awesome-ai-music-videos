@@ -15,6 +15,7 @@ made_with:
   method: generative
   models:
     - nano-banana
+    - veo
   generators:
     - midjourney
   notes: Midjourney｜Veo3｜Nano Banana｜suno
@@ -24,6 +25,8 @@ made_with:
     midjourney:
       from: post
     suno:
+      from: post
+    veo:
       from: post
 evidence: artist-post
 i_am_the_artist: false
