@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "仲間募集中"
+artist:
+  x: "takamasa045"
+video:
+  url: https://x.com/takamasa045/status/2113225397508968497
+  duration_s: 172
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Grok Botで制作。キャラクターはGrok Image、動きはGrok Videoを使用。"
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

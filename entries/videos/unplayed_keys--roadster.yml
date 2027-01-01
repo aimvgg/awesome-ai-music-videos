@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Roadster"
+artist:
+  name: "Unplayed Keys"
+  x: "unplayed_keys"
+video:
+  url: https://x.com/unplayed_keys/status/2116433395567792400
+  duration_s: 124
+  aspect: "9:16"
+made_with:
+  method: hybrid
+  models: [grok-imagine]
+  notes: "Unplayed Keys mixed Tesla and SpaceX footage with Grok Imagine artwork."
+  sources:
+    grok-imagine: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

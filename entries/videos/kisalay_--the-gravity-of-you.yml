@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "THE GRAVITY OF YOU"
+artist:
+  name: "Kisalay"
+  x: "Kisalay_"
+video:
+  url: https://x.com/Kisalay_/status/2113639078021169535
+  duration_s: 242
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [grok-imagine, claude]
+  notes: "Kisalay paired Grok Imagine and Claude for a story about two people drifting through space."
+  sources:
+    grok-imagine: { from: post }
+    claude: { from: post }
+kind: [music-video]
+tags: [original-song]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

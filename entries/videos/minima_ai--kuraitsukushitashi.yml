@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "喰らひつくしたし"
+artist:
+  name: "MINIMA"
+  x: "minima_ai"
+video:
+  url: https://x.com/minima_ai/status/2115367498719912370
+  duration_s: 128
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [topview, hailuo-app]
+  notes: "Topview、MiniMax H3、Hailuoを使用。楽曲はSUNO V6 Wildでカバーとマッシュアップを制作。"
+  sources:
+    minimax-hailuo-3: { from: post }
+    topview: { from: post }
+    hailuo-app: { from: post }
+    suno: { from: post }
+    suno-v6: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

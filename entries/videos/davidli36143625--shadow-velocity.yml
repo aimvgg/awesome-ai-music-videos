@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Shadow Velocity"
+artist:
+  name: "David Liang"
+  x: "DavidLi36143625"
+video:
+  url: https://x.com/DavidLi36143625/status/2117679324937728101
+  duration_s: 179
+  aspect: "1:1"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: "David Liang used DeepSeek for the story and prompts and Grok Imagine for both images and video."
+  sources:
+    grok-imagine: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

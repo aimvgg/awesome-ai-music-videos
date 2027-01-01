@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Rewind"
+artist:
+  name: "SpectrAI"
+  x: "bin_wei71304"
+video:
+  url: https://x.com/bin_wei71304/status/2112562580875252055
+  duration_s: 32
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "SpectrAI credits the Suno vocals to Little Claude."
+  sources:
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: vocals
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

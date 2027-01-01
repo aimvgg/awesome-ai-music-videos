@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "USA vs China at the AI Games"
+artist:
+  name: "Palle de Groot-Poulsen"
+  x: "PanangMr"
+video:
+  url: https://x.com/PanangMr/status/2115756976043106403
+  duration_s: 84
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [claude]
+  tools: [suno]
+  notes: "Palle de Groot-Poulsen used Suno, Omni 1.1 and Claude."
+  sources:
+    claude: { from: post }
+    suno: { from: post }
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

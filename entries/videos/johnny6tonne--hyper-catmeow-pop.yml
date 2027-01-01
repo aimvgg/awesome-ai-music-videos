@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Hyper-CatMeow-Pop!!"
+artist:
+  name: "Johnny 6tonne"
+  x: "Johnny6tonne"
+video:
+  url: https://x.com/Johnny6tonne/status/2115243537038274592
+  duration_s: 27
+  aspect: "other"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

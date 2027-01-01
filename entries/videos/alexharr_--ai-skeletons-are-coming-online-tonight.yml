@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "AI skeletons are coming online tonight"
+artist:
+  name: "Alexander Harr"
+  x: "Alexharr_"
+video:
+  url: https://x.com/Alexharr_/status/2116581339990507697
+  duration_s: 233
+  aspect: "16:9"
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "Opus 5.5 drew every frame in code and synced the animation to the Suno track."
+  sources:
+    claude-opus-5-5: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

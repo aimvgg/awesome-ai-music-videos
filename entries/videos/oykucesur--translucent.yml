@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Translucent"
+artist:
+  name: "Öykü"
+  x: "oykucesur"
+video:
+  url: https://x.com/oykucesur/status/2112991275121017085
+  duration_s: 26
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Öykü made the song with Suno and used Soundboost for the X-ray look."
+  sources:
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

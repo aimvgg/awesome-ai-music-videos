@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Create Official Music Video of this song"
+artist:
+  name: "Devarf"
+  x: "VibeDevarf"
+video:
+  url: https://x.com/VibeDevarf/status/2119294221031251985
+  duration_s: 172
+  aspect: "16:9"
+made_with:
+  method: code-rendered
+  models: [claude-opus-5-5]
+  notes: "Devarf used a single prompt for the animation and rendered the video in code."
+  sources:
+    claude-opus-5-5: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+prompt:
+  shared: full
+  text: "Create Official Music Video of this song"
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Watch the Stars with You"
+artist:
+  name: "𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕"
+  x: "DBug0o"
+video:
+  url: https://x.com/DBug0o/status/2114814592748785764
+  duration_s: 320
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [slop-cannon]
+  sources:
+    grok-imagine: { from: post }
+    slop-cannon: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

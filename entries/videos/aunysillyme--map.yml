@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Map"
+artist:
+  name: "Auny 🧡"
+  x: "AunySillyMe"
+video:
+  url: https://x.com/AunySillyMe/status/2116588262265614524
+  duration_s: 194
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  agent: codex
+  notes: "Auny asked Codex to make a video for the instrumental using Izzy, a character designed for the album."
+  sources:
+    codex: { from: post }
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

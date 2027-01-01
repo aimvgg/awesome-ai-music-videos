@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "ACCELERATE"
+artist:
+  name: "Cube"
+  x: "cube__lol"
+video:
+  url: https://x.com/cube__lol/status/2115851350206787994
+  duration_s: 88
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  sources:
+    slop-cannon: { from: post }
+kind: [music-video]
+tags: [original-song]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

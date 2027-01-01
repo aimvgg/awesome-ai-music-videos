@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Dream Girl"
+artist:
+  name: "Gooboberti"
+  x: "Gooboberti"
+video:
+  url: https://x.com/Gooboberti/status/2115989820585717956
+  duration_s: 157
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: "Gooboberti credits Grok Imagine and Meta AI for the video."
+  sources:
+    grok-imagine: { from: post }
+kind: [music-video]
+tags: [original-song]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

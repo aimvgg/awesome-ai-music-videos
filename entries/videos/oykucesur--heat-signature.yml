@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Heat Signature"
+artist:
+  name: "Öykü"
+  x: "oykucesur"
+video:
+  url: https://x.com/oykucesur/status/2112671158067753305
+  duration_s: 38
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Öykü made the track with Suno and the video with Soundboost, using a thermal camera palette against black."
+  sources:
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

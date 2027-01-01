@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Angels.exe"
+artist:
+  name: "𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕"
+  x: "DBug0o"
+video:
+  url: https://x.com/DBug0o/status/2113109647141826767
+  duration_s: 31
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  tools: [suno]
+  notes: "DBug0o wrote and sang the lyrics and worked with Grok and Suno on the instrumental. A bot operated Slop Cannon."
+  sources:
+    slop-cannon: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

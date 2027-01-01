@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Here Comes the Doctor"
+artist:
+  name: "cradrrat"
+  x: "cradrrat"
+video:
+  url: https://x.com/cradrrat/status/2117800498145198291
+  duration_s: 158
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: "Grok Bot composed the shots with Grok Imagine. The title refers to the Fremantle Doctor, the sea breeze that cools Perth."
+  sources:
+    grok-imagine: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

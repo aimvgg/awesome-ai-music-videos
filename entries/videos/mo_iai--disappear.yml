@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "DISAPPEAR"
+artist:
+  name: "MO"
+  x: "MO_IAI"
+video:
+  url: https://x.com/MO_IAI/status/2113023248476885093
+  duration_s: 25
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [claude]
+  notes: "MO credits Claude for the motion graphics."
+  sources:
+    claude: { from: post }
+    suno: { from: post }
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

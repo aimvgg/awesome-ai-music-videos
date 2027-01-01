@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Only The Good Things"
+artist:
+  name: "Kelly Boesch🏳️‍🌈"
+  x: "kellyeld"
+video:
+  url: https://x.com/kellyeld/status/2117984552287346690
+  duration_s: 209
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [midjourney-image, veo]
+  generators: [midjourney]
+  notes: "Kelly Boesch wrote the lyrics, made the song with Suno and animated Midjourney images with Veo."
+  sources:
+    midjourney-image: { from: post }
+    veo: { from: post }
+    midjourney: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

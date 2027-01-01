@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Revolver"
+artist:
+  name: "サンチョ"
+  x: "san_ti_yo1987"
+video:
+  url: https://x.com/san_ti_yo1987/status/2116105337883463787
+  duration_s: 169
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "荒廃した世界を舞台にしたSFウエスタン。"
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

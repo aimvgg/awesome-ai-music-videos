@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Midnight Rain Session"
+artist:
+  name: "David Liang"
+  x: "DavidLi36143625"
+video:
+  url: https://x.com/DavidLi36143625/status/2116092484321411237
+  duration_s: 42
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: "David Liang used Grok Imagine Director Mode and Grok Chat for scene and prompt design."
+  sources:
+    grok-imagine: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

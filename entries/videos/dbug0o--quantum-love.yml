@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "QUANTUM LOVE"
+artist:
+  name: "𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕"
+  x: "DBug0o"
+video:
+  url: https://x.com/DBug0o/status/2114134728500789581
+  duration_s: 246
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [slop-cannon]
+  sources:
+    grok-imagine: { from: post }
+    slop-cannon: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

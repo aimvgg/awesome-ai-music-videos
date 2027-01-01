@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "WHAT AM I TO YOU"
+artist:
+  name: "Astra Blue AI"
+  x: "AstrablueAI"
+video:
+  url: https://x.com/AstrablueAI/status/2114008785274708245
+  duration_s: 256
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "やぶかぶかぶか"
+artist:
+  name: "みつじ"
+  x: "mitsuz777"
+video:
+  url: https://x.com/mitsuz777/status/2114282481587515678
+  duration_s: 113
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [unknown]
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

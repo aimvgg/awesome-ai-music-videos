@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Nobody’s Watching"
+artist:
+  name: "Kelly Boesch🏳️‍🌈"
+  x: "kellyeld"
+video:
+  url: https://x.com/kellyeld/status/2113631290633412726
+  duration_s: 203
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [midjourney-image]
+  generators: [midjourney]
+  notes: "Kelly Boesch wrote the lyrics and used Midjourney for the images."
+  sources:
+    midjourney-image: { from: post }
+    midjourney: { from: post }
+    suno: { from: post }
+kind: [music-video]
+tags: [uncertain]
+inferred: [made_with.method]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "TOKYO PAW TAKEOVER"
+artist:
+  x: "marco_a_b_c"
+video:
+  url: https://x.com/marco_a_b_c/status/2113702630396473530
+  duration_s: 45
+  aspect: "9:16"
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [pixverse]
+  sources:
+    pixverse: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Pumpkin Head"
+artist:
+  name: "Saints of the Sage"
+  x: "saintsofthesage"
+video:
+  url: https://x.com/saintsofthesage/status/2116535825340998003
+  duration_s: 280
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Saints of the Sage used Soundboost to generate the video and then recut it."
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Leave it to me // Claudia"
+artist:
+  name: "Kallistos III"
+  x: "kallistosiii"
+video:
+  url: https://x.com/kallistosiii/status/2117683793159245959
+  duration_s: 175
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [grok-imagine, claude-opus-5-5]
+  tools: [suno]
+  notes: "Kallistos III used Suno, Grok Imagine and Claude Opus 5.5, with direction from anabology’s Grok Bot."
+  sources:
+    grok-imagine: { from: post }
+    claude-opus-5-5: { from: post }
+    suno: { from: post }
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

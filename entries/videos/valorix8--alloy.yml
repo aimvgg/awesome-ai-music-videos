@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "ALLOY"
+artist:
+  name: "Valorix"
+  x: "Valorix8"
+video:
+  url: https://x.com/Valorix8/status/2115397216114204825
+  duration_s: 123
+  aspect: "16:9"
+made_with:
+  method: generative
+  models: [nano-banana-pro, wan-3-0]
+  tools: [blender]
+  frameworks: [hyperframes]
+  notes: "Valorix used Blender to plan camera moves, Nano Banana Pro for stills and Wan 3.0 for video and lip sync. HyperFrames handled typography and motion graphics."
+  sources:
+    nano-banana-pro: { from: post }
+    wan-3-0: { from: post }
+    blender: { from: post }
+    hyperframes: { from: post }
+    suno: { from: post }
+    suno-v5-5: { from: post }
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v5-5]
+evidence: artist-post
+i_am_the_artist: false
+status: listed
