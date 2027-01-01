@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Rabbit Goes Both Ways
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2137413242741784977, duration_s: 175, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A toy rabbit travels between two homes. Suno made the waltz from the artist’s MIDI score before Cover added the vocals., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "warm pastoral folk-pop, dreamy late-60s psychedelia, soft analog electronics, 72 bpm, 3/4 waltz with a lilting strong downbeat, G major" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

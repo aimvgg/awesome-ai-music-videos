@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: またね、その三文字で
+artist: { x: kotakem_ja }
+video: { url: https://x.com/kotakem_ja/status/2131805012531761600, duration_s: 179, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist paired Astra 6.3 with Suno v6 for the song and video., sources: { suno: { from: post }, suno-v6: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated, models: [ suno-v6 ] } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

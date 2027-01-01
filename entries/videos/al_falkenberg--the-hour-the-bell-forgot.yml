@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Hour the Bell Forgot
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2124259309412577500, duration_s: 174, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: "The town waits for a bell that never strikes. A collage of speech, singing and vocoder effects guided Suno Cover.", sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "minimal experimental spoken word collage, sparse pulse, several contrasting female voices taking turns, vocoder and robotic voice layers" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

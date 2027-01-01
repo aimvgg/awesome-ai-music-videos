@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sorry, I’m Dancing!
+artist: { x: AIwithJessica }
+video: { url: https://x.com/AIwithJessica/status/2138149414182994066, duration_s: 30, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], notes: A CEO turns the office into a K-pop set. The artist paired a TopMediai song with Seedance choreography., sources: { seedance-2-5: { from: post }, topmediai: { from: post } } }
+audio: { tracks: [ { role: music, generator: topmediai, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cinder on My Tongue
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2124116379997774229, duration_s: 279, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A MIDI melody guides the baritone vocal in a Suno Cover with drop D guitars., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "early 1990s raw alternative rock, quiet-loud dynamics, drop D tuned fuzz guitars, raw baritone male vocals" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

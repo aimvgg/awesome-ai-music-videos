@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AgenC picks a trending story
+artist: { x: tetsuoai }
+video: { url: https://x.com/tetsuoai/status/2127874871803998453, duration_s: 191, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: AgenC SI-01 took two hours and 41 minutes to turn a trending topic into a song and video. }
+prompt: { shared: full, text: find something trending. make a song for it. make a video using the AgenC SI-01 skills. ping me when you are done. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

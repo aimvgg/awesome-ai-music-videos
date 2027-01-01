@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Poster Grid
+artist: { x: aimikoda }
+video: { url: https://x.com/aimikoda/status/2114167098284839305, duration_s: 39, aspect: 1:1 }
+kind: [ hype-edit ]
+tags: []
+rating: general
+made_with: { method: edit, models: [ claude-opus-5-5 ], notes: Kōda stretches 15 seconds of footage across a square grid. The center panels stay in sync while the outer panels vary with the beat., sources: { claude-opus-5-5: { from: post } } }
+prompt: { shared: partial, text: "Create a 1:1 high-energy poster-grid music video, exactly matching the supplied music's duration. Divide the frame into near-square cells with thin grey lines, keeping the original footage as one continuous, clearly recognizable image across the grid. The center ~6 cells play in sync with distinct visual treatments, while outer cells create independent variations. Fill the composition with dense, rapidly evolving effects, layered motion graphics, typography, icons, flashes and rhythmic transitions. Let the footage and music inspire every creative choice. Push visual intensity with frequent beat-driven bursts, but keep the original characters, action and scene consistently recognizable. Effects enhance the footage rather than replace it." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

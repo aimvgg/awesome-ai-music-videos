@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Soft Boy Dead
+artist: { x: despicable_arts }
+video: { url: https://x.com/despicable_arts/status/2132041071538704598, duration_s: 85, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], generators: [ openart ], notes: The artist used OpenArt and Seedance to tell the story of a man who stops letting himself fall in love., sources: { seedance-2-5: { from: post }, openart: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

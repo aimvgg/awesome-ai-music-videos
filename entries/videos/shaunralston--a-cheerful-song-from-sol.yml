@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A cheerful song from Sol
+artist: { x: shaunralston }
+video: { url: https://x.com/shaunralston/status/2125260680748212357, duration_s: 217, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: "GPT-6.2 Sol wrote lyrics, coded a Suno plugin and timed captions to the beat.", sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Adrian Cole’s retirement song
+artist: { x: Adrian__Cole }
+video: { url: https://x.com/Adrian__Cole/status/2137834759086874931, duration_s: 56, aspect: other }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ mvland ], notes: The artist chose an occasion and an art style in MVLAND to turn a retirement into a musical gift., sources: { mvland: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

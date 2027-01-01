@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Outlaw's Prayer
+artist: { x: IronWolve }
+video: { url: https://x.com/IronWolve/status/2114373416715182405, duration_s: 236, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ maestro ], notes: The artist kept the third attempt at a video for this Suno song made with Maestro., sources: { maestro: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

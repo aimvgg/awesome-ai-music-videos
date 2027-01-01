@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Well Dance
+artist: { x: dvorahfr }
+video: { url: https://x.com/dvorahfr/status/2128746327114645789, duration_s: 72, aspect: other }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ grok, grok-imagine ]
+  generators: [ grok-app ]
+  notes: The artist supplied one animation. Grok Bot wrote the song, ran Suno and used Grok Imagine for the singing shots.
+  sources: { grok: { from: post }, grok-imagine: { from: post }, grok-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: full, text: Make a music video. Keep the style perfectly. Add front shots of her singing. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

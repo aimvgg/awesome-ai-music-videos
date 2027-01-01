@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: First music video at 50
+artist: { x: RakeshMavath }
+video: { url: https://x.com/RakeshMavath/status/2123746404350697904, duration_s: 142, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ nano-banana, minimax-hailuo-3, claude-opus-5-5 ]
+  notes: The artist wrote the lyrics, animated Nano Banana stills with MiniMax H3 and edited with Opus 5.5 and HeyGen.
+  sources: { nano-banana: { from: post }, minimax-hailuo-3: { from: post }, claude-opus-5-5: { from: post }, suno: { from: post }, suno-v6: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated, models: [ suno-v6 ] } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

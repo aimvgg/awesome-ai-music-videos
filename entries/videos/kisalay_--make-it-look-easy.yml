@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Make It Look Easy
+artist: { x: Kisalay_ }
+video: { url: https://x.com/Kisalay_/status/2129614346388926591, duration_s: 186, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ grok-imagine ]
+  generators: [ grok-app ]
+  notes: The artist synced 25 Grok Imagine shots to a K-pop and hip-hop track made in Suno v6.
+  sources: { grok-imagine: { from: post }, grok-app: { from: post }, suno: { from: post }, suno-v6: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated, models: [ suno-v6 ] } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

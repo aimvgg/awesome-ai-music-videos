@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Milepost in Amber
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2137609459262525457, duration_s: 215, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The road tilts as a car passes an amber milepost. The artist asked Suno for wah guitar and a rotating organ speaker., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "late 1960s psychedelic rock, raw live outdoor stage, fuzz and wah electric guitar, warm hammond organ through a rotating speaker, melodic roaming bass" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

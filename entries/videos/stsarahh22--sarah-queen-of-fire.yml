@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sarah, Queen of Fire
+artist: { x: stsarahh22 }
+video: { url: https://x.com/stsarahh22/status/2126919459210453012, duration_s: 105, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], generators: [ openart ], notes: The artist made Sarah’s dark fantasy video with Seedance 2.5 Flash in OpenArt., sources: { seedance-2-5: { from: post }, openart: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

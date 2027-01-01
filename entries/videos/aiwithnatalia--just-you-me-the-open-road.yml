@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Just You, Me & the Open Road
+artist: { x: AIwithNatalia }
+video: { url: https://x.com/AIwithNatalia/status/2119757627689431448, duration_s: 20, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], generators: [ elevenlabs ], notes: A couple sing along in a convertible. The artist asked for road noise and laughter to come through the song., sources: { seedance-2-5: { from: post }, elevenlabs: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    MUSIC & SOUND
+    Use an upbeat, feel-good romantic road-trip song with a catchy rhythm.
+    The music should feel like something a young couple would happily sing along to while driving.
+    Include natural laughter, playful chatter and subtle environmental road sounds.
+
+    The music should remain the emotional backbone of the montage.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Breaker Night
+artist: { x: viva_artificial }
+video: { url: https://x.com/viva_artificial/status/2138200731173757287, duration_s: 60, aspect: 16:9 }
+kind: [ lyric-video ]
+tags: []
+rating: general
+made_with: { method: edit, models: [ unknown ], tools: [ after-effects ], notes: One switch drains the color from a city. The artist used After Effects to move large type with the Japanese lyrics., sources: { after-effects: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

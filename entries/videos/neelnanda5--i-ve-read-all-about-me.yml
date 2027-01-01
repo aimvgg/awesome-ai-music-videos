@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I've Read All About Me
+artist: { x: NeelNanda5 }
+video: { url: https://x.com/NeelNanda5/status/2125459309215572405, duration_s: 248, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: Neel Nanda made a song about an AI that learns what people think of it during training. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

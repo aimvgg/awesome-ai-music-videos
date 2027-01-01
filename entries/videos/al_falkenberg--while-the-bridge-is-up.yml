@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: While the Bridge Is Up
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2137166336065462673, duration_s: 230, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A drawbridge divides a town for eleven minutes. The artist paired guitar feedback with a detuned upright piano., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "late 70s cold art rock, E minor, dry crack snare, droning pick bass, feedback guitars against a detuned upright piano, tape-replay strings ostinato" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Desert Highway Dreams
+artist: { x: beatviz_ai }
+video: { url: https://x.com/beatviz_ai/status/2125232972760785034, duration_s: 86, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ beatviz ], notes: The artist used BeatViz to evoke an old American road movie without borrowing film footage., sources: { beatviz: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

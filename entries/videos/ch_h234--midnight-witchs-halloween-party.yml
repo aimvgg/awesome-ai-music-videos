@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Midnight Witch’s Halloween Party
+artist: { x: ch_h234 }
+video: { url: https://x.com/ch_h234/status/2114367105449787700, duration_s: 53, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ mvland ], notes: The artist used MVLAND for a witch’s Halloween dance among lights and shadows., sources: { mvland: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

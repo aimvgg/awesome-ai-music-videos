@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Blush Circuit
+artist: { x: ImaStudio_ai }
+video: { url: https://x.com/ImaStudio_ai/status/2115709098654335140, duration_s: 15, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ minimax-hailuo-3 ], generators: [ ima-studio ], notes: Nine cuts turn the pages of a pink fashion magazine to a 118 BPM instrumental., sources: { minimax-hailuo-3: { from: post }, ima-studio: { from: post } } }
+prompt: { shared: partial, text: "[OUTPUT] With one authorized person reference @Image 1, create a complete 15-second, 16:9 landscape, 24fps MiniMax live-action fashion MV with a central 9:16 safe crop. Theme BLUSH CIRCUIT; 118 BPM instrumental K-pop / fashion pop, no lead vocal. This is a continuously playing motion film, not a storyboard grid, thumbnail wall or static lookbook. Exactly 9 distinct full-frame cuts, no gaps from 0.0 to 15.0 seconds." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

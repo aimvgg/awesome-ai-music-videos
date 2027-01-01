@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Lantern Man’s Groove
+artist: { x: alizagori1 }
+video: { url: https://x.com/alizagori1/status/2114297129003036881, duration_s: 30, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ mvland ], notes: The Lantern Man plays piano under a full moon in this Halloween video made with MVLAND., sources: { mvland: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

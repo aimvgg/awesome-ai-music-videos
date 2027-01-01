@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Empty Ring
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2124241321305248227, duration_s: 182, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The bass moves under a single chord. The artist sent a WAV of the MIDI part to Suno for the vocal., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "electro glam pop, stomping shuffle beat with handclaps, distorted analog synth bass against a harp, breathy cool female vocals" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

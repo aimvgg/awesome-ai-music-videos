@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Keep the Lanyard
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2135122889946903014, duration_s: 195, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A visitor needs a smile to get past reception. The artist paired the scene with low-tuned twin guitars., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "late 80s los angeles punk sludge rock, 116 bpm, 4/4, D minor, low-tuned dirty distorted twin guitar riffs with sludge weight" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

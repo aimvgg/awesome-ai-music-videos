@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sound / Vision storyboard test
+artist: { x: atomtanstudio }
+video: { url: https://x.com/atomtanstudio/status/2127047680564330726, duration_s: 227, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ seedream, minimax-hailuo-3 ]
+  notes: The artist made the character sheet and storyboard in Seedream and ran MiniMax H3 on an H100 for a Treblo song.
+  sources: { seedream: { from: post }, minimax-hailuo-3: { from: post }, treblo: { from: post } }
+audio: { tracks: [ { role: music, generator: treblo, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

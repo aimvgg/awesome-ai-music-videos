@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Pencil Mark
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2137853209440051483, duration_s: 327, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A pencil mark records a child’s height. The artist used a MIDI score to guide a slow space rock track., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "1970s progressive space rock, 62 bpm slow spacious groove, 4/4, minor add9 chords over a held bass, warm drawbar organ chords" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

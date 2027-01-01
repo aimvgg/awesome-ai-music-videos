@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Smoke in the Mirror
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2126713693950079351, duration_s: 230, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A spoken voice rides a seven-beat synth pattern. The artist supplied a sine wave guide to Suno Cover., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "cold electronic 1980s minimal synth poetry, strong driving analog synth arpeggios, spoken word female vocals, 104 bpm, 7/8, E Dorian" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Yodel dance mix
+artist: { x: cocktailpeanut }
+video: { url: https://x.com/cocktailpeanut/status/2131795830822572159, duration_s: 146, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: "Astra 6.3 turned a yodeler’s breaths into hi-hats and sweeps alongside alphorns, handclaps and cowbells." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

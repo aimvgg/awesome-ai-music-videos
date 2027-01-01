@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Your Bias
+artist: { x: Chaemate_ }
+video: { url: https://x.com/Chaemate_/status/2121122585425707257, duration_s: 30, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ fish-creative ], notes: The artist used Fish Audio Creative Agent for an original English song and five performers dancing in sync., sources: { fish-creative: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

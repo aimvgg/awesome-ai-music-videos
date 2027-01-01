@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 動詞たちの世界
+artist: { x: aicreataro }
+video: { url: https://x.com/aicreataro/status/2123205905378648068, duration_s: 21, aspect: 16:9 }
+kind: [ motion-graphics ]
+tags: []
+rating: general
+made_with:
+  method: code-rendered
+  models: [ claude ]
+  frameworks: [ threejs ]
+  notes: The artist set six Japanese verbs in motion to a Lyria 3.5 track. In one shot the camera flies through a letter.
+  sources: { claude: { from: post }, lyria: { from: post }, threejs: { from: post } }
+audio: { tracks: [ { role: music, generator: lyria, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Got Myself Together (In My Mind Remix)
+artist: { x: huseyinrifatk }
+video: { url: https://x.com/huseyinrifatk/status/2117338878239785174, duration_s: 30, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ midjourney-v8-2, midjourney-video, kling ]
+  generators: [ midjourney, kling-app ]
+  notes: The artist reworked the song in Suno and animated the fashion illustrations in Midjourney. Kling handled the dance sequences.
+  sources: { midjourney-v8-2: { from: post }, midjourney-video: { from: post }, kling: { from: post }, midjourney: { from: post }, kling-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

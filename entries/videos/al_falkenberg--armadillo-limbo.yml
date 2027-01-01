@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Armadillo Limbo
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2131717708567953634, duration_s: 239, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A zookeeper sets a broom across two paint cans. The artist asked for cowbell and three voices on the disco mix., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "art funk, post-punk, extended disco mix, cowbell, 1982, half-spoken exuberant male lead shouting and chanting, two high female voices singing in unison and harmony" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

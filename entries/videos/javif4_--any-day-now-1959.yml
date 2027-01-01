@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Any Day Now (1959)
+artist: { x: javif4_ }
+video: { url: https://x.com/javif4_/status/2112920767511847319, duration_s: 260, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist reset Any Day Now in 1959 and gave it a blues arrangement for Sloptoberfest. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Folded Queen
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2125109324779602157, duration_s: 212, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A waltz in D minor backs a whispered vocal. The artist asked Suno to put a detuned toy piano against the strings., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "3/4 waltz, lush fairytale strings and harp against a detuned toy piano, dreamy cinematic downtempo pop, dark fairytale, whispered airy soprano female vocals" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

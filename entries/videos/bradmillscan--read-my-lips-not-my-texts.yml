@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Read My Lips (Not My Texts)
+artist: { x: bradmillscan }
+video: { url: https://x.com/bradmillscan/status/2133644014708723929, duration_s: 180, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ higgsfield ], notes: "The artist used Astra 6.3 with Chimera, Higgsfield and Suno to stage a Ministry of Fun dance.", sources: { higgsfield: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

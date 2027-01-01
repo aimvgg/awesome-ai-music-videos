@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Midnight Postcards
+artist: { x: HeyRu0by }
+video: { url: https://x.com/HeyRu0by/status/2123287600891113798, duration_s: 40, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ mvland ], notes: The artist used MVLAND for a song about loving someone from far away., sources: { mvland: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

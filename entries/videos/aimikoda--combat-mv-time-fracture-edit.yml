@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Combat MV Time Fracture Edit
+artist: { x: aimikoda }
+video: { url: https://x.com/aimikoda/status/2116580023406567935, duration_s: 62, aspect: 16:9 }
+kind: [ hype-edit ]
+tags: []
+rating: general
+made_with: { method: edit, models: [ claude-opus-5-5 ], notes: Kōda asked Opus 5.5 to split the fight into overlapping timelines and bring them back together on musical accents., sources: { claude-opus-5-5: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    Create a high-energy 16:9 combat music video edit, precisely matching the full duration of the supplied soundtrack.
+
+    Preserve the original fight choreography, character identities and action clarity. Build the edit around controlled time scrambling: different moments of the same fight appear simultaneously, overlap, swap places and chase each other across the frame, while the core combat remains readable.
+
+    Show attacks, dodges, counters and clashes as layered fragments from different points in time. Let earlier and later moments briefly coexist in the same shot through offset duplicates, temporal overlays, staggered repeats, reverse bursts, micro-loops, anticipatory flashes and delayed follow-throughs. Make it feel like the fight is being shuffled, folded and reassembled in real time.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

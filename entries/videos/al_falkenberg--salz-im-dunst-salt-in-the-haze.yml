@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Salz im Dunst, Salt in the Haze
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2123327091404091499, duration_s: 223, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist rendered a MIDI score to WAV and extended the Suno vocals to fit the lyrics., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "chillstep , glitch sound design, subtle electronic elements, instrumental intro, extended outro" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

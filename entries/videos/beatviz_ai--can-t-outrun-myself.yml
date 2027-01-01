@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Can't Outrun Myself
+artist: { x: beatviz_ai }
+video: { url: https://x.com/beatviz_ai/status/2116192239450005690, duration_s: 46, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ beatviz ], notes: The artist used BeatViz to follow a night drive along empty roads lit by neon., sources: { beatviz: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

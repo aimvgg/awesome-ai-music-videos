@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Green Motion
+artist: { x: ImaStudio_ai }
+video: { url: https://x.com/ImaStudio_ai/status/2119638539726094609, duration_s: 16, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ minimax-hailuo-3 ], generators: [ ima-studio ], notes: The artist timed green shapes and oversized type to the percussion of a K-pop instrumental., sources: { minimax-hailuo-3: { from: post }, ima-studio: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    Korean Fashion Editorial × Green Design Collage × Modern Seoul Campaign.
+    A premium fashion magazine brought to life through clean graphic layouts, oversized typography, geometric shapes, and music-synced transitions.
+    Color Palette: Mint, sage, avocado, and apple green, balanced with white, black, and silver. Fresh, minimal, and modern.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

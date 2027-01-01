@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Careless Whisper (AI cover)
+artist: { x: thisaintcanon }
+video: { url: https://x.com/thisaintcanon/status/2129943299007906076, duration_s: 72, aspect: other }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist made an AI cover of Careless Whisper in the voice of Phil Collins. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

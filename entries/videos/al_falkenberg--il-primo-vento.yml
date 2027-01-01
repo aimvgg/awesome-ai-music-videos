@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Il primo vento
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2132360476646633724, duration_s: 159, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The first spring wind reaches a palace garden. The artist set the scene to a four-part Italian madrigal., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "Renaissance Italian madrigal, four-voice a cappella vocal ensemble, gentle chordal declamation with brief imitation, melancholic and tender, 66 bpm, calm duple tactus, A minor" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

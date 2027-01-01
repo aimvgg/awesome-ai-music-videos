@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Buckle Up
+artist: { x: TRAVWORRELL }
+video: { url: https://x.com/TRAVWORRELL/status/2133942506068787542, duration_s: 188, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ seedream, gpt-image, wan-3-0 ]
+  notes: Claudia traces a lifetime from cassette tapes to driverless cars. The artist used Seedream and GPT Image for stills and Wan for motion.
+  sources: { seedream: { from: post }, gpt-image: { from: post }, wan-3-0: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

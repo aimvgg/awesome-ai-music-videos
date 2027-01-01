@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: You Know the Rest
+artist: { x: jdpeterson }
+video: { url: https://x.com/jdpeterson/status/2131997960657633788, duration_s: 221, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ midjourney-image, grok-imagine ]
+  generators: [ midjourney, grok-app ]
+  agent: codex
+  notes: The artist mixed 19 stems from two Suno takes and edited Grok animations in Codex over 14 cuts.
+  sources: { midjourney-image: { from: post }, grok-imagine: { from: post }, midjourney: { from: post }, grok-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

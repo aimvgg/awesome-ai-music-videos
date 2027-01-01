@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ネームとベースライン
+artist: { x: wtry1102 }
+video: { url: https://x.com/wtry1102/status/2133878066623783389, duration_s: 81, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ kling ]
+  generators: [ kling-app ]
+  notes: The artist expanded three prompts into Kling shots and recut them around a Suno opening theme.
+  sources: { kling: { from: post }, kling-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

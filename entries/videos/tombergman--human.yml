@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Human
+artist: { x: TomBergman }
+video: { url: https://x.com/TomBergman/status/2129658867646959823, duration_s: 241, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance ], notes: Tom Bergman paired Suno with Seedance for his first AI music video. He posted take 14., sources: { seedance: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

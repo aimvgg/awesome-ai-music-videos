@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 会いたい！
+artist: { x: MiraMusic_AI }
+video: { url: https://x.com/MiraMusic_AI/status/2127523075675537409, duration_s: 76, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ claude ]
+  generators: [ midjourney ]
+  tools: [ after-effects ]
+  notes: Mira handled the Midjourney images and gave Fable 5.2 the rest of the edit for this Suno pop song.
+  sources: { claude: { from: post }, midjourney: { from: post }, after-effects: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

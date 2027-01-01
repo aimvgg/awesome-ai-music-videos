@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Blazed You
+artist: { x: undrtddrmzmedia }
+video: { url: https://x.com/undrtddrmzmedia/status/2137192172721955312, duration_s: 256, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ seedance ]
+  generators: [ higgsfield, chatgpt ]
+  tools: [ capcut ]
+  notes: The artist sang the vocals, drew up the storyboard with ChatGPT and cut Seedance clips by hand on an iPad.
+  sources: { seedance: { from: post }, higgsfield: { from: post }, chatgpt: { from: post }, capcut: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

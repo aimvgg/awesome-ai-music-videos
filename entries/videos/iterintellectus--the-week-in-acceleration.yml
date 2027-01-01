@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Week in Acceleration
+artist: { x: IterIntellectus }
+video: { url: https://x.com/IterIntellectus/status/2113670682789974361, duration_s: 222, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ grok, midjourney-image ]
+  generators: [ midjourney ]
+  agent: claude-code
+  notes: Grok Bot ranked a week of tech news by scale and made a video with Claude Code, Midjourney, Grok and Suno.
+  sources: { grok: { from: post }, midjourney-image: { from: post }, midjourney: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

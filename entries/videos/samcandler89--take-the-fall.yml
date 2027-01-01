@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Take the Fall
+artist: { x: SamCandler89 }
+video: { url: https://x.com/SamCandler89/status/2137121340905971928, duration_s: 217, aspect: other }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ claude-opus-5-5, seedream, seedance ]
+  generators: [ higgsfield ]
+  tools: [ premiere-pro ]
+  notes: The artist wrote lyrics with Opus 5.5 and edited Seedance footage in Premiere Pro.
+  sources: { claude-opus-5-5: { from: post }, seedream: { from: post }, seedance: { from: post }, higgsfield: { from: post }, premiere-pro: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: クリスマス？なんのこと？
+artist: { x: aimusichubJP }
+video: { url: https://x.com/aimusichubJP/status/2131716365547426036, duration_s: 266, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist revisited last year’s Christmas song in Suno v6 and made a new video for the electropop version., sources: { suno: { from: post }, suno-v6: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated, models: [ suno-v6 ] } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Sunday Shoes
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2128256646883230150, duration_s: 247, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist set a porch scene to psychedelic rock and asked Suno for the sound of an outdoor stage., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "late 1960s psychedelic rock, raw live outdoor stage, 104 bpm loose swaying groove, 4/4, A dorian" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

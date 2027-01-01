@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tense Evolution
+artist: { x: Shinebynous }
+video: { url: https://x.com/Shinebynous/status/2127532011229237422, duration_s: 204, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], tools: [ capcut ], notes: "The artist made the music in Suno, generated clips in Krea and cut them together in CapCut.", sources: { capcut: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Eighty Percent
+artist: { x: Cryptocrazy589 }
+video: { url: https://x.com/Cryptocrazy589/status/2135368922237178041, duration_s: 210, aspect: 16:9 }
+kind: [ motion-graphics ]
+tags: []
+rating: general
+made_with: { method: hybrid, models: [ claude ], notes: A voting simulation drives the animation. The ledger closes every four seconds during the chorus., sources: { claude: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sticker on the Lens
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2127535645627154749, duration_s: 234, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A sticker over a camera lens marks the entrance to a club where nobody films. The artist set the darkwave track at 132 BPM., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "modern darkwave, 132 bpm driving four-on-the-floor, 4/4, F sharp minor" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

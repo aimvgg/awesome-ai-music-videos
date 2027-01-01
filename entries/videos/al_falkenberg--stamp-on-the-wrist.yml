@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Stamp on the Wrist
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2127516679580393483, duration_s: 212, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A woman with a purple ink pad decides who gets into the club. The artist wrote the shuffle in MIDI., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "electro glam pop, 112 bpm, 4/4 shuffle, C minor, lean dry drums, low distorted analog synth bass ostinato, glam chorus saw stabs, staged strings" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

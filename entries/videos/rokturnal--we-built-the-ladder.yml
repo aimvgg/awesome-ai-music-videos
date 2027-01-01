@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: We Built the Ladder
+artist: { x: ROKturnal }
+video: { url: https://x.com/ROKturnal/status/2125421410604700092, duration_s: 200, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ slop-cannon ], notes: The artist put Claudia in a video for an original song and finished the first Slop Cannon edit in under an hour., sources: { slop-cannon: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Halloween dance squad
+artist: { x: Just_sharon7 }
+video: { url: https://x.com/Just_sharon7/status/2113964901446094947, duration_s: 29, aspect: 1:1 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], notes: Five cats and a tiger dance in costume. The artist asked for meows and monster growls on the beat., sources: { seedance-2-5: { from: post } } }
+prompt: { shared: partial, text: "Video Style: Ultra-realistic 3D anthropomorphic animals, adorable Halloween costumes, energetic synchronized dancing, whimsical fantasy atmosphere, vibrant autumn colors, cinematic animation, realistic fur textures, smooth character movements, 9:16 vertical format, 4K quality." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

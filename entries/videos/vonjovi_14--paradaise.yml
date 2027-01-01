@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ParaDAisE！
+artist: { x: vonjovi_14 }
+video: { url: https://x.com/vonjovi_14/status/2113035764045164710, duration_s: 110, aspect: 1:1 }
+kind: [ lyric-video ]
+tags: []
+rating: general
+made_with: { method: edit, models: [ unknown ], notes: The artist paired handwritten lyrics with a Suno track., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

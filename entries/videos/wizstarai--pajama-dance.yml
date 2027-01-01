@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pajama dance
+artist: { x: WizstarAI }
+video: { url: https://x.com/WizstarAI/status/2135651329024704784, duration_s: 21, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ wizstar ], notes: Two friends dance in their pajamas in a short routine made with Wizstar., sources: { wizstar: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

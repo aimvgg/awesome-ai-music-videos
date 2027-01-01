@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Brass Buttons
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2124210982629372184, duration_s: 203, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist paired fuzz guitar with plucked strings and handclaps over a MIDI guide., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "early 70s glam art rock, stomping 4/4 beat with handclaps, fuzz guitar against pizzicato string quartet, theatrical male baritone vocals" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

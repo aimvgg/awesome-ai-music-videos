@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: You Made Me Sing
+artist: { x: Jellyfi66568455 }
+video: { url: https://x.com/Jellyfi66568455/status/2138472167360606484, duration_s: 326, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ kling ]
+  generators: [ chatgpt, kling-app ]
+  notes: The artist spent eight months preparing this animated video and reworked the shots when Kling 4.5 Preview arrived.
+  sources: { kling: { from: post }, chatgpt: { from: post }, kling-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

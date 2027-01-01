@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Someday (Demo)
+artist: { x: Someday_sr }
+video: { url: https://x.com/Someday_sr/status/2138428177018155171, duration_s: 187, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ higgsfield ], notes: The artist wrote and directed a message to a future self and made the video in Higgsfield., sources: { higgsfield: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

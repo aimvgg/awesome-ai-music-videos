@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Kling 4.5 lip sync test
+artist: { x: MO_IAI }
+video: { url: https://x.com/MO_IAI/status/2132966007992127832, duration_s: 45, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ kling ], generators: [ higgsfield ], notes: The artist paired GPT-6.3 Astra with Kling 4.5 on Higgsfield and posted the first cut without edits., sources: { kling: { from: post }, higgsfield: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

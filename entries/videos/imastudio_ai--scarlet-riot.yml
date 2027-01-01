@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Scarlet Riot
+artist: { x: ImaStudio_ai }
+video: { url: https://x.com/ImaStudio_ai/status/2117927485056983505, duration_s: 16, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ minimax-hailuo-3 ], generators: [ ima-studio ], notes: The artist used one reference image to keep the same face through 13 cuts and a series of wardrobe changes., sources: { minimax-hailuo-3: { from: post }, ima-studio: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    Visual Style
+    PINK PATTERN COLLAGE POP × KOREAN FASHION EDITORIAL × FASHION MV
+    Create a polished Korean fashion-magazine world using:
+    pink graphic patterns, checkerboards, stripes, grids, photo-booth frames, geometric color blocks, collage cards, editorial typography, stickers, and clean 2D graphic elements.
+    Keep the character photorealistic.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ZAZA! The Reality Prank
+artist: { x: ZaraIrahh }
+video: { url: https://x.com/ZaraIrahh/status/2125460637547409547, duration_s: 30, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ seedance-2-5 ], generators: [ openart ], notes: The artist timed a series of visual pranks to a 132 BPM electro-funk track., sources: { seedance-2-5: { from: post }, openart: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    MUSIC & VOCALS
+
+    Original 132 BPM electro-funk / nu-disco, 4/4.
+
+    Music includes slap bass, punchy drums, bright synth brass, rhythmic guitar, hand claps, playful elastic boings, and energetic electronic accents.
+
+    Playful, youthful female singing voice with a confident, cheeky, expressive personality.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

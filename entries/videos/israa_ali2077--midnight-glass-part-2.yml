@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Midnight Glass Part 2
+artist: { x: Israa_Ali2077 }
+video: { url: https://x.com/Israa_Ali2077/status/2123141874756006344, duration_s: 15, aspect: 1:1 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ minimax-hailuo-3 ], notes: The artist used the recording to time eight shots of a rock performance on one stage., sources: { minimax-hailuo-3: { from: post } } }
+prompt: { shared: partial, text: "【PROJECT】 MiniMax H3, 15 seconds, 16:9. MIDNIGHT GLASS PART 2: photoreal live-action rock-stage performance. Epic concert lighting, emotionally intense singing and bold layered typography. Audio is the master clock. Eight shots in one stage; no unrelated scene changes." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

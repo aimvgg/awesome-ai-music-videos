@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Crimson Index
+artist: { x: ImaStudio_ai }
+video: { url: https://x.com/ImaStudio_ai/status/2122160843324592416, duration_s: 15, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ minimax-hailuo-3 ], generators: [ ima-studio ], notes: Three outfits and nine shots carry the beat through a collage of red magazine layouts., sources: { minimax-hailuo-3: { from: post }, ima-studio: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    Music and finish
+    Use a 120 BPM K-pop fashion-pop instrumental with no vocals. Time the graphics to the beat or her gestures. Add CRIMSON INDEX and ISSUE 01 in post for clean, readable type.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

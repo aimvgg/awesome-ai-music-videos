@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christmas music video experiment
+artist: { x: gakonst }
+video: { url: https://x.com/gakonst/status/2138723953258405994, duration_s: 178, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: hybrid, models: [ unknown ], notes: "The artist combined local models and MIDI, then built tools to compare tempos, riffs and scenes." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

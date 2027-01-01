@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Take Da Charge (Slop Cannon Edition)
+artist: { x: AirBuddDwyer }
+video: { url: https://x.com/AirBuddDwyer/status/2120604643730522471, duration_s: 187, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ slop-cannon ], notes: The artist used Slop Cannon for a Project Pat cover featuring Chinese Bone and Emiry., sources: { slop-cannon: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

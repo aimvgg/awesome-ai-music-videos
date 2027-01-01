@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sin Intentarlo
+artist: { x: huseyinrifatk }
+video: { url: https://x.com/huseyinrifatk/status/2115380826292564195, duration_s: 38, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ midjourney-v8-2, midjourney-video, kling ]
+  generators: [ midjourney, kling-app, chatgpt ]
+  notes: The artist wrote the Spanish lyrics, animated the dance in Kling and used Midjourney for the other shots in this preview.
+  sources: { midjourney-v8-2: { from: post }, midjourney-video: { from: post }, kling: { from: post }, midjourney: { from: post }, kling-app: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

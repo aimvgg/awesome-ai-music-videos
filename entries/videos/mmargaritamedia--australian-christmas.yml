@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Australian Christmas
+artist: { x: MMargaritaMedia }
+video: { url: https://x.com/MMargaritaMedia/status/2132801192816513047, duration_s: 165, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ pixverse ], notes: The artist brought a Suno song and a short prompt to the music video feature in PixVerse., sources: { pixverse: { from: post }, suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

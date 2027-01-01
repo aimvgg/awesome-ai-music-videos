@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Teto love song with Astra 6.3
+artist: { x: peach2k2 }
+video: { url: https://x.com/peach2k2/status/2131801005784277502, duration_s: 25, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist asked GPT 6.3 Astra to compose a Vocaloid love song featuring Teto. It took two passes. }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

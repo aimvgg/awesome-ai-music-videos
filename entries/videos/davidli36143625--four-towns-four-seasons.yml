@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Four Towns, Four Seasons
+artist: { x: DavidLi36143625 }
+video: { url: https://x.com/DavidLi36143625/status/2136407869675483256, duration_s: 57, aspect: 1:1 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ grok-4-7, grok-imagine ]
+  generators: [ grok-app ]
+  notes: The artist used Grok 4.7 to plan scenes and Grok Imagine to animate them for a Suno instrumental.
+  sources: { grok-4-7: { from: post }, grok-imagine: { from: post }, grok-app: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

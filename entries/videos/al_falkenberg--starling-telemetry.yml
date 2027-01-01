@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Starling Telemetry
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2125108519913578612, duration_s: 224, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist wrote a flock of moving figures in MIDI and used a sine wave to guide the synths in Suno., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "experimental electronic, late 70s analog synth music reimagined with modern sound design, analog sequencer, granular textures" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

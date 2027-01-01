@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Everything Blue
+artist: { x: kellyeld }
+video: { url: https://x.com/kellyeld/status/2116180981992558997, duration_s: 179, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [ midjourney-image, veo ]
+  generators: [ midjourney ]
+  notes: Kelly Boesch wrote the lyrics, made the song in Suno and animated Midjourney fashion images with Veo.
+  sources: { midjourney-image: { from: post }, veo: { from: post }, midjourney: { from: post }, suno: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

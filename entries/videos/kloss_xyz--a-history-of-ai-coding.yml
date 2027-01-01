@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A history of AI coding
+artist: { x: kloss_xyz }
+video: { url: https://x.com/kloss_xyz/status/2123211402068513185, duration_s: 187, aspect: 4:5 }
+kind: [ motion-graphics ]
+tags: []
+rating: general
+made_with:
+  method: hybrid
+  models: [ claude-opus-5-5 ]
+  notes: Opus 5.5 researched the history of coding models and timed each animated scene to the artist’s Suno track.
+  sources: { claude-opus-5-5: { from: post }, suno: { from: post }, suno-v6: { from: post } }
+audio: { tracks: [ { role: music, generator: suno, source: generated, models: [ suno-v6 ] } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

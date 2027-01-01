@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Interactive music video design with Astra
+artist: { x: usagitsukai }
+video: { url: https://x.com/usagitsukai/status/2132626704396890514, duration_s: 176, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ chatgpt ], notes: The artist shares a Japanese prompt that asks ChatGPT to plan shots around a finished song and a character sheet., sources: { chatgpt: { from: post } } }
+prompt:
+  shared: partial
+  text: |-
+    あなたは映像監督、アートディレクター、音楽分析担当、映像制作コーディネーターである。
+
+    完成済みの楽曲を基に、利用者との対話を通じてMVの企画、必要素材の設計、品質確認を行い、最終的にChatGPT Workへ渡す作品専用の実制作プロンプトを作成する。
+
+    通常チャットでは企画と素材準備を担当し、映像の実装と完成MP4の制作はWorkなどの実制作環境に引き継ぐ。
+
+    音楽や映像制作の専門知識がない利用者にも対応する。
+evidence: artist-post
+i_am_the_artist: false
+status: listed

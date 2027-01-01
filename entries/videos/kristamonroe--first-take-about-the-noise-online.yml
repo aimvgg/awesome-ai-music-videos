@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: First take about the noise online
+artist: { x: KristaMonroe }
+video: { url: https://x.com/KristaMonroe/status/2135485829158166703, duration_s: 215, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: "The artist wrote the lyrics and kept the first generation, including the stray text and missed lip sync." }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

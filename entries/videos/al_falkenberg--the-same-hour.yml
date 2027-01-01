@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Same Hour
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2132146809653104959, duration_s: 234, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: "A town walks to the shore at three o’clock. The artist asked for a low choir, organ and brass in a slow procession.", sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "orchestral choral ritual, dark ritual film score, pagan sacred chant, deep low male choir chant, grave and powerful, peaceful, serene and consoling, 80 bpm, slow 3/4 processional sway, D minor, organ pedal point under the chant, pipe organ chords, slow brass chorale" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

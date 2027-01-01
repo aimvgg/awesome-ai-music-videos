@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Voiceだけでいい (Fable 5.2)
+artist: { x: takamasa045 }
+video: { url: https://x.com/takamasa045/status/2120014216753262816, duration_s: 53, aspect: 16:9 }
+kind: [ lyric-video ]
+tags: []
+rating: general
+made_with: { method: edit, models: [ claude ], notes: "The artist gave Fable 5.2 a song and its lyrics, then repeated the motion design brief from an earlier Opus edit.", sources: { claude: { from: post } } }
+prompt: { shared: full, text: 自分がどれほど優れたモーションデザイナーか、ポートフォリオ作品のつもりで披露せよ。ツールも技術も自由。大胆なアートディレクションと力強いモーションで、1秒も無駄にするな。まずは1分くらい }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

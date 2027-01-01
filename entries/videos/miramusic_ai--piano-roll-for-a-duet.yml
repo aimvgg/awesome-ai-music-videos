@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Piano roll for a duet
+artist: { x: MiraMusic_AI }
+video: { url: https://x.com/MiraMusic_AI/status/2131628858193715370, duration_s: 42, aspect: 16:9 }
+kind: [ motion-graphics ]
+tags: []
+rating: general
+made_with: { method: hybrid, models: [ unknown ], notes: "Mira supplied one illustration and a Suno recording, then asked GPT for a piano roll with a moving background.", sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt:
+  shared: partial
+  text: |-
+    この音源のピアノロール動画を作成してほしい。ピアノの音は物理モデリングして実際のグランドピアノに近い音で強弱も守ってください。　美しい連弾です。
+    また背景画像も動的に動かしてほしい。開始から40秒くらいで終わる感じでよい。
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A Christmas video for my mom
+artist: { x: chineseLLM }
+video: { url: https://x.com/chineseLLM/status/2137983623080943922, duration_s: 95, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: The artist made a Christmas gift from their mother’s favorite Suno song., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

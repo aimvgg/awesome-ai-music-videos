@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cowgirl Attitude
+artist: { x: beatviz_ai }
+video: { url: https://x.com/beatviz_ai/status/2114736397286576344, duration_s: 30, aspect: 9:16 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], generators: [ beatviz ], notes: A dance crew in black backs a country pop performance in cowboy boots., sources: { beatviz: { from: post } } }
+evidence: artist-post
+i_am_the_artist: false
+status: listed

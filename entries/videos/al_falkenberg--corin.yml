@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Corin
+artist: { x: Al_Falkenberg }
+video: { url: https://x.com/Al_Falkenberg/status/2131777933169856914, duration_s: 219, aspect: 16:9 }
+kind: [ music-video ]
+tags: []
+rating: general
+made_with: { method: generative, models: [ unknown ], notes: A forester’s son talks to the fog. The artist left space around a fingerpicked guitar and harp in the Suno brief., sources: { suno: { from: post } } }
+audio: { tracks: [ { role: music, generator: suno, source: generated } ] }
+prompt: { shared: partial, text: "intimate chamber folk noir, lots of air around the acoustic instruments, hushed nocturnal storytelling, 80 bpm, slow 4/4, A minor, fingerpicked acoustic guitar, soft harp, sparse hand percussion only, breathy hushed soprano female vocals" }
+evidence: artist-post
+i_am_the_artist: false
+status: listed
