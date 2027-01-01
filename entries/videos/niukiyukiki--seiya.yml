@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 聖夜
+artist:
+  name: Niuki Yukiki
+  x: niukiyukiki
+  youtube: NiukiYukiki
+video:
+  url: https://www.youtube.com/watch?v=t77J6-s6RAM
+  duration_s: 228
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: ユキキは架空のバーチャルシンガーです。音楽と映像の制作にAIを使用しています。
+evidence: artist-post
+i_am_the_artist: false

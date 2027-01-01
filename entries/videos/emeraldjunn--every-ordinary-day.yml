@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Every Ordinary Day
+artist:
+  name: Emerald Junn Mendoza
+  x: emeraldjunn
+  youtube: emeraldjunn
+video:
+  url: https://www.youtube.com/watch?v=yGTktV_uwJY
+  duration_s: 227
+  aspect: 9:16
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: An original song and film, made with AI. The people in it are not real.
+evidence: artist-post
+i_am_the_artist: false

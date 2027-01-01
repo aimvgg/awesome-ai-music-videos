@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fishman Mike Go Go Go!
+artist:
+  name: Captain HaHaa
+  x: CaptainHaHaa
+  youtube: CaptainHaHaa
+video:
+  url: https://www.youtube.com/watch?v=QqItoRh7ACk
+  duration_s: 90
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Made with @Kling_ai
+evidence: artist-post
+i_am_the_artist: false

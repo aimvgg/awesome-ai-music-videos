@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: All Gold Everything - Theo Von
+artist:
+  name: Emily Youcis
+  x: AlfredAlfer77
+  youtube: AlfredAlfer77
+video:
+  url: https://www.youtube.com/watch?v=vwIfaANY7x8
+  duration_s: 191
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  generators:
+    - slop-cannon
+  notes: Minimax H3 + The Slopcannon
+  sources:
+    minimax-hailuo-3:
+      from: post
+    slop-cannon:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hard Knock Life
+artist:
+  name: Emily Youcis
+  x: AlfredAlfer77
+  youtube: AlfredAlfer77
+video:
+  url: https://www.youtube.com/watch?v=6yIFEo8RzQI
+  duration_s: 244
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  generators:
+    - slop-cannon
+  notes: Minimax H3 + The Slop Cannon
+  sources:
+    minimax-hailuo-3:
+      from: post
+    slop-cannon:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

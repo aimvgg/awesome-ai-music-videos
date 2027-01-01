@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Neon Bloom
+artist:
+  name: WorldEverett
+  x: WorldEverett
+  youtube: WorldEverett
+video:
+  url: https://www.youtube.com/watch?v=GtWXvrEH5t8
+  duration_s: 68
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - midjourney-v8-2
+  generators:
+    - midjourney
+  notes: |-
+    For this project, I used Midjourney 8.2 to generate character reference images. The music was generated with Suno v6, and the video sequences were generated with Muse Video 2.
+    In the edit, I shaped the footage around the music generated with Suno v6, balancing fast concert cuts with quieter character moments and longer shots that let the environments breathe.
+  sources:
+    midjourney-v8-2:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

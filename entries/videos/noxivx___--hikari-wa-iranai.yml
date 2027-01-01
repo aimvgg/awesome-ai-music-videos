@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 光はいらない
+artist:
+  name: NØYZZ
+  x: NoXivx___
+  youtube: NØYZZOfficial
+video:
+  url: https://www.youtube.com/watch?v=9VYP3DTEdX0
+  duration_s: 211
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: SUNO AIにて制作したインダストリアルメタル楽曲『光はいらない』です。
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

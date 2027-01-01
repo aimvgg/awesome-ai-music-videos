@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slow It Down
+artist:
+  name: Transitive BS
+  x: transitive_bs
+  youtube: transitive_bs
+video:
+  url: https://www.youtube.com/watch?v=Tz6gQDN9qG0
+  duration_s: 258
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+  agent: claude-code
+  generators:
+    - fal
+  notes: |-
+    When the WSJ ran the headline "Biggest AI Rivals Agree They Need to Slow It Down," I had Claude Code (Opus 5.5) turn THE-DREAM's 2013 slow jam of the same name into an AI safety parody.
+    • made almost entirely with Claude Code, Suno, and fal in about a day
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    fal:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Stellar - "Jenna Ortega"
+artist:
+  name: Phyo Fox
+  x: phyofox
+  youtube: phyofox
+video:
+  url: https://www.youtube.com/watch?v=OgTM774tgUg
+  duration_s: 123
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedream
+    - nano-banana
+    - kling
+    - seedance
+  generators:
+    - openart
+  tools:
+    - topaz
+  notes: |-
+    Made with OpenArt AI - @openart_ai
+    AI Tools used: Seedream 4.0, Nano Banana, Kling AI 2.5, Seedance 1 Pro, Topaz
+  sources:
+    seedream:
+      from: post
+    nano-banana:
+      from: post
+    kling:
+      from: post
+    seedance:
+      from: post
+    openart:
+      from: post
+    topaz:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

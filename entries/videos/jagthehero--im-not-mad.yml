@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Not Mad (怒ってないです)
+artist:
+  name: JagTheHero
+  x: JagTheHero
+  youtube: JagTheHero
+video:
+  url: https://www.youtube.com/watch?v=dR0wUN7qlZI
+  duration_s: 260
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models: [unknown]
+  frameworks:
+    - python
+  notes: |-
+    Song: original lyrics, generated with Suno, then the vocal was replaced: Vela-01 sings all of it.
+    Pictures: AI-generated illustrations and AI animation, put together in code (Python and Skia), timed to every drum hit and every word.
+  sources:
+    python:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

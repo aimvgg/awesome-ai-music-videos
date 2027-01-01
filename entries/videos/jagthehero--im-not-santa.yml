@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I'm Not Santa (サンタじゃないです)
+artist:
+  name: JagTheHero
+  x: JagTheHero
+  youtube: JagTheHero
+video:
+  url: https://www.youtube.com/watch?v=rnWd0t6X9YE
+  duration_s: 253
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models: [unknown]
+  frameworks:
+    - python
+  notes: |-
+    Song: original lyrics, generated with Suno, then the vocal was replaced: Vela-01 sings all of it.
+    Pictures: AI-generated illustrations and AI animation, put together in code (Python and Skia), timed to every brass hit and every word.
+  sources:
+    python:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

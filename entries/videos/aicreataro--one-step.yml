@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 一歩 / ONE STEP
+artist:
+  name: aicreataro  映像×AIで、新しい物語を。
+  x: aicreataro
+  youtube: aicreataro
+video:
+  url: https://www.youtube.com/watch?v=pc2R2Xuy_II
+  duration_s: 36
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude
+  tools:
+    - blender
+  notes: |-
+    音楽：Suno
+    制作：Claude Fable 5.2 × Blender
+  sources:
+    claude:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

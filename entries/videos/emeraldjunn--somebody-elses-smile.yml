@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Somebody Else's Smile
+artist:
+  name: Emerald Junn Mendoza
+  x: emeraldjunn
+  youtube: emeraldjunn
+video:
+  url: https://www.youtube.com/watch?v=7nnC3Ct7zmU
+  duration_s: 333
+  aspect: 9:16
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: AI-assisted music and cinematic filmmaking
+evidence: artist-post
+i_am_the_artist: false

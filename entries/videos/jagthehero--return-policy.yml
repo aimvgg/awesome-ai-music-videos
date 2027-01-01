@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Return Policy (へんぴんします)
+artist:
+  name: JagTheHero
+  x: JagTheHero
+  youtube: JagTheHero
+video:
+  url: https://www.youtube.com/watch?v=-fXkund2X6k
+  duration_s: 207
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models: [unknown]
+  frameworks:
+    - python
+  notes: |-
+    Song: original lyrics, generated with Suno, then the vocal was replaced: Vela-02 sings and speaks all of it.
+    Video: AI-generated illustrations and sprites animated entirely in code (Python and Skia, zero AI video clips), timed to every brass hit and every word.
+  sources:
+    python:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

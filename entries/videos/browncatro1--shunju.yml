@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anna Awai - 春秋 -SHUNJU-
+artist:
+  name: BrownCat
+  x: browncatro1
+  youtube: browncatro1
+video:
+  url: https://www.youtube.com/watch?v=VufEasGktHw
+  duration_s: 316
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+    - gpt-image-2-5
+  notes: |-
+    音楽：SUNO v6
+    作詞補助：Claude Opus 5.5
+    画像生成：GPT-Image-2.5 Sunburst
+    編集 Filmora 16（動画）, Ableton Live 12（音楽・音響）
+  sources:
+    claude-opus-5-5:
+      from: post
+    gpt-image-2-5:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

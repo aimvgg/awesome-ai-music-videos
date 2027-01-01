@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Hymn 2: To Apollo (Εἰς Ἀπόλλωνα)"
+artist:
+  name: Athena Atrytone
+  x: iosif_lazaridis
+  youtube: AthenaAtrytone
+video:
+  url: https://www.youtube.com/watch?v=p6WmRZFK55w
+  duration_s: 912
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude
+  notes: |-
+    • Music, Scansion, Translation & Mastering: Claude (Fable)
+    • 1080p Archival Scrolling-Score Engraving & Shared Instrument Stack: Antigravity (Gemini)
+  sources:
+    claude:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Heaven Has Your Eyes
+artist:
+  name: Emerald Junn Mendoza
+  x: emeraldjunn
+  youtube: emeraldjunn
+video:
+  url: https://www.youtube.com/watch?v=f9mWZAGwnU4
+  duration_s: 262
+  aspect: 9:16
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "#CinematicMusicVideo #AIMusicVideo"
+evidence: artist-post
+i_am_the_artist: false

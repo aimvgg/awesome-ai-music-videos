@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BEYOND
+artist:
+  name: Harema Soundworks
+  x: haremasoundwork
+  youtube: haremasoundworks
+video:
+  url: https://www.youtube.com/watch?v=muO3COe958g
+  duration_s: 219
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: BEYOND is an animated music video created with AI, where sci-fi meets fantasy.
+evidence: artist-post
+i_am_the_artist: false

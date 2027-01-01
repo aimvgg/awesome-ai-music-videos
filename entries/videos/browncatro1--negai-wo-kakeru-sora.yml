@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anna Awai - 願いをかける空
+artist:
+  name: BrownCat
+  x: browncatro1
+  youtube: browncatro1
+video:
+  url: https://www.youtube.com/watch?v=SeRPMNPSGtM
+  duration_s: 245
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+made_with:
+  method: generative
+  models:
+    - gpt-image-2
+    - seedream
+    - nano-banana-pro
+    - claude
+  notes: |-
+    作詞・作曲・編集：Browncat
+    音楽：SUNO 5.5
+    作詞補助：Claude Fable 5 / Opus 5
+    画像生成：GPT-Image-2/Seedream 5.0Pro/Nano Banana Pro
+    編集 Filmora 5
+  sources:
+    gpt-image-2:
+      from: post
+    seedream:
+      from: post
+    nano-banana-pro:
+      from: post
+    claude:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

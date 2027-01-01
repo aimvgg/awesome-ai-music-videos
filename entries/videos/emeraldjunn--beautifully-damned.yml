@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Beautifully Damned
+artist:
+  name: Emerald Junn Mendoza
+  x: emeraldjunn
+  youtube: emeraldjunn
+video:
+  url: https://www.youtube.com/watch?v=SJJ3LYv94b8
+  duration_s: 227
+  aspect: 9:16
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Created using AI-assisted filmmaking
+    - AI-assisted direction, editing and post-production
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sometimes I Think Slow, Sometimes I Think Fast
+artist:
+  name: Transitive BS
+  x: transitive_bs
+  youtube: transitive_bs
+video:
+  url: https://www.youtube.com/watch?v=dZjYGcjS3iQ
+  duration_s: 182
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+  agent: claude-code
+  generators:
+    - fal
+  notes: |-
+    AI remix of the 1991 classic "Sometimes I Rhyme Slow" by Nice & Smooth.
+    AI models think two ways now: fast, in one forward pass, and slow, reasoning at test time, so I had Claude Code (Opus 5.5) turn it into an AI parody that also pays homage to the original lyricists who were so far ahead of their time.
+    • made almost entirely with Claude Code, Suno, and fal in about a day
+  sources:
+    claude-code:
+      from: post
+    claude-opus-5-5:
+      from: post
+    fal:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
