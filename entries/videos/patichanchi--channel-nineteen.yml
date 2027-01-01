@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Channel Nineteen
+artist: {name: Caspian Case Files, x: PatiChanchi, youtube: PatiChanchi}
+video: {url: https://www.youtube.com/watch?v=1b5lX9D9LMM, duration_s: 56, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Caspian wrote, directed and animated this short in which two voices claim the same name. The artist used AI to help animate the original song."
+evidence: artist-post
+i_am_the_artist: false
+status: listed

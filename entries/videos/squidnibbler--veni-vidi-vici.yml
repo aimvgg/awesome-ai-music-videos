@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Veni, Vidi, Vici"
+artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
+video: {url: https://www.youtube.com/watch?v=EnTeA1yOOL4, duration_s: 224, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling, kling-4-0]
+  notes: A saxophone turns up in ancient Rome. Oddwine Simwok mixed Kling 3 and 4 shots and ran every lip sync sequence through LTX 2.5 in WAN2GP.
+  sources: {nano-banana-pro: {from: post}, kling: {from: post}, kling-4-0: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christmas Illumination (Christmas Disco Party)
+artist: {name: stoat790, x: stoat790, youtube: stoat790}
+video: {url: https://www.youtube.com/watch?v=vgyxWDTom3I, duration_s: 101, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  tools: [chatgpt]
+  generators: [higgsfield]
+  notes: "Stoat790 used Suno Visuals alongside ChatGPT, Higgsfield and Canva for the disco cut of Christmas Illumination."
+  sources: {chatgpt: {from: post}, higgsfield: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

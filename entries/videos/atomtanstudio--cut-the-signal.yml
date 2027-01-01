@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cut the Signal
+artist: {name: Atom Tan Studio, x: atomtanstudio, youtube: atomtanstudio}
+video: {url: https://www.youtube.com/watch?v=I9ngeqfK668, duration_s: 222, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: hybrid, models: [seedream], frameworks: [hyperframes, canvas, javascript], tools: [topaz], notes: Atom Tan Studio matched 27 performance clips to the track in Pika H3 Flex. A JavaScript compositor used the beat and individual stems to switch between studio footage and manga ink., sources: {seedream: {from: post}, hyperframes: {from: post}, canvas: {from: post}, javascript: {from: post}, topaz: {from: post}}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, model: seedream, did: Created character and prop references in Seedream 5.5., source: https://www.youtube.com/watch?v=I9ngeqfK668}
+    - {part: motion, did: Generated 27 clips in Pika H3 Flex against the master audio., source: https://www.youtube.com/watch?v=I9ngeqfK668}
+    - {part: graphics, tool: hyperframes, did: Drove the Canvas composite with beat timing and envelopes from the stems., source: https://www.youtube.com/watch?v=I9ngeqfK668}
+    - {part: render, tool: topaz, did: Upscaled the cut locally with Starlight 2.6., source: https://www.youtube.com/watch?v=I9ngeqfK668}

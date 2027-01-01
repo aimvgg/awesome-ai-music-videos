@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Snag It Before It’s Gone
+artist: {x: Snag3r}
+video: {url: https://x.com/Snag3r/status/2127279371522281630, duration_s: 142, aspect: 9:16}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [claude, grok-imagine, grok]
+  notes: The artist wrote the holiday song and had Claude direct the shots. A Grok agent handled lip sync and cut the Grok Imagine footage.
+  sources: {claude: {from: post}, grok-imagine: {from: post}, grok: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

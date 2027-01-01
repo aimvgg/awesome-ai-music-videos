@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Co-Op Mode
+artist: {x: Jay_Sid777}
+video: {url: https://x.com/Jay_Sid777/status/2138637057245192560, duration_s: 178, aspect: 9:16}
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [nano-banana, kling, claude]
+  tools: [blender]
+  notes: A shawarma run turns into a chase involving the police and a duck. The artist blocked the motion in gray Blender scenes before generating the shots in Kling.
+  sources: {nano-banana: {from: post}, kling: {from: post}, claude: {from: post}, blender: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

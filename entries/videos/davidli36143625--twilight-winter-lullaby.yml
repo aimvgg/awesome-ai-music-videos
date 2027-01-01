@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Twilight Winter Lullaby
+artist: {x: DavidLi36143625}
+video: {url: https://x.com/DavidLi36143625/status/2135271112342958187, duration_s: 144, aspect: 1:1}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: Gemini and DeepSeek helped plan the scenes for this instrumental. The artist paired Grok Imagine footage with music from Suno v6.1.
+  sources: {grok-imagine: {from: post}, grok-app: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

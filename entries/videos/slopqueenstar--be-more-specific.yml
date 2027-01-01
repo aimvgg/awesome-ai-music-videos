@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Be More Specific
+artist: {x: SlopQueenStar}
+video: {url: https://x.com/SlopQueenStar/status/2135874259188851193, duration_s: 179, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Claudia sings about a client who asks for nine versions and picks the first. The artist used Suno Studio for the song and mixed Comfy and HappyWan footage.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

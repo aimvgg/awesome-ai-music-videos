@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ada’s introduction
+artist: {x: dvorahfr}
+video: {url: https://x.com/dvorahfr/status/2127779502851870937, duration_s: 161, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok, minimax-hailuo-3]
+  notes: "Déborah made 257 images and 169 takes for Ada’s introduction. MiniMax H3 animated 66 of the takes, with Grok Bot supervising production."
+  sources: {grok: {from: post}, minimax-hailuo-3: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

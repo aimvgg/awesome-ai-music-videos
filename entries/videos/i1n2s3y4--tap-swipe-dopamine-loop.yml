@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: タップ！スワイプ！ドパミン・ループ
+artist: {name: ばやしー, x: i1n2s3y4, youtube: ばやしー-k4r}
+video: {url: https://www.youtube.com/watch?v=5az8ATI4Uqs, duration_s: 166, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist turns late-night scrolling into a pop art video. Each new distraction lasts just long enough for the next swipe.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

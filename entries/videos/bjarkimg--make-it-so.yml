@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Make It So
+artist: {x: bjarkimg}
+video: {url: https://x.com/bjarkimg/status/2117372411754713460, duration_s: 272, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: Claudia sings a tribute to Patrick Stewart. The artist found the transparent blue tablets harder to render in Grok Imagine than the lip sync.
+  sources: {grok-imagine: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

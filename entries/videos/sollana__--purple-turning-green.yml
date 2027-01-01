@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Purple Turning Green
+artist: {x: SolLana__}
+video: {url: https://x.com/SolLana__/status/2133251202020483343, duration_s: 213, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine, seedance-2-5, claude]
+  notes: The city goes dark and the singer turns the lights back on. Sol Lana used Claude for prompts and editing and Suno v6 for the track.
+  sources: {grok-imagine: {from: post}, seedance-2-5: {from: post}, claude: {from: post}, suno: {from: post}, suno-v6: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

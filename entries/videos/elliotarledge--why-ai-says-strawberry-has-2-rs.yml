@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Why AI says strawberry has 2 r’s
+artist: {name: Elliotcodes, x: elliotarledge, youtube: elliotarledge}
+video: {url: https://www.youtube.com/watch?v=OK-Rf8VqfBQ, duration_s: 170, aspect: 16:9}
+kind: [music-video, explainer]
+rating: general
+made_with: {method: code-rendered, models: [claude-opus-5-5], agent: claude-code, frameworks: [threejs], notes: "Elliot Arledge turned a wrong answer from Llama into a song. Claude Code handled the lyrics, word alignment and Three.js scenes. ACE-Step 1.5 made the track.", sources: {claude-code: {from: post}, claude-opus-5-5: {from: post}, threejs: {from: post}, ace-step: {from: post}, ace-step-1-5: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: ace-step, models: [ace-step-1-5]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: song, tool: ace-step-1-5, did: Generated the track for the explanation of the model’s spelling error., source: https://www.youtube.com/watch?v=OK-Rf8VqfBQ}
+    - {part: render, tool: threejs, did: Rendered the token choices and model activity as Three.js scenes., source: https://www.youtube.com/watch?v=OK-Rf8VqfBQ}

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claudia in under four hours
+artist: {x: NURM_Dima}
+video: {url: https://x.com/NURM_Dima/status/2127046670290723135, duration_s: 97, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  notes: Grok Bot wrote the prompt for the Suno track and made the Claudia video in under four hours.
+  sources: {grok: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

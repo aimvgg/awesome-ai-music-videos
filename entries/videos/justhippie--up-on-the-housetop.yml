@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Up on the Housetop
+artist: {x: JustHippie}
+video: {url: https://x.com/JustHippie/status/2129713331548131587, duration_s: 137, aspect: 16:9}
+kind: [music-video]
+tags: [cover-song]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  tools: [ffmpeg]
+  notes: The artist turned the Christmas song into an Irish jig for the grandchildren. The FFmpeg edit lights up each word as it is sung.
+  sources: {grok-imagine: {from: post}, ffmpeg: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

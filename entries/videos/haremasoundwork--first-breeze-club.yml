@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: First Breeze Club
+artist: {name: Harema Soundworks, x: haremasoundwork, youtube: haremasoundworks}
+video: {url: https://www.youtube.com/watch?v=EUx678mvjJc, duration_s: 190, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-0]
+  notes: A summer breeze carries three girls from a seaside cafe into a small adventure. Harema Soundworks spent weeks revising the animation for its first full music video.
+  sources: {seedance-2-0: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

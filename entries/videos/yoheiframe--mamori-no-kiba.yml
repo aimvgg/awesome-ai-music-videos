@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 護りの牙
+artist: {name: 水平線シネマ, x: YoheiFrame, youtube: ys-music-v2r}
+video: {url: https://www.youtube.com/watch?v=DKQNyq9SX_Q, duration_s: 101, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Two cats meet in training after an earthquake changes their lives. The artist generated both stills and motion for the opening sequence set to 覚悟の牙.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: After Hours Transfer
+artist: {x: InfiniteLoadGS}
+video: {url: https://x.com/InfiniteLoadGS/status/2132568021495656898, duration_s: 217, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok, seedance-2-5, claude]
+  notes: An archivist spends the night scanning a stranger’s family photos. Infinite Load Game Studios made the video for its game Forty-Nine Cents.
+  sources: {grok: {from: post}, seedance-2-5: {from: post}, claude: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Under the Sycamore
+artist: {name: aditazzz, x: adita_zzz, youtube: adita_zzz}
+video: {url: https://www.youtube.com/watch?v=MYneGBgP6_w, duration_s: 243, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude, gpt-6-astra]
+  agent: codex
+  tools: [blender]
+  notes: Aditazzz turned the words of the song into sand and timed each one to the vocal. Astra built the scenes in Blender and Claude directed this adaptation of The Alchemist.
+  sources: {codex: {from: post}, claude: {from: post}, gpt-6-astra: {from: post}, blender: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

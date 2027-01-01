@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NOYZISM
+artist: {name: NØYZZ, x: NoXivx___, youtube: NØYZZOfficial}
+video: {url: https://www.youtube.com/watch?v=CI5Ierm0hn0, duration_s: 226, aspect: 16:9}
+kind: [music-video, lyric-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  tools: [chatgpt]
+  notes: NØYZZ follows a deadpan young man through a series of mishaps in orange and black. The artist used Suno for the music and ChatGPT for the video.
+  sources: {chatgpt: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

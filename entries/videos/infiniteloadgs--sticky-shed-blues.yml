@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sticky Shed Blues
+artist: {x: InfiniteLoadGS}
+video: {url: https://x.com/InfiniteLoadGS/status/2132913439253401620, duration_s: 164, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok, seedance-2-5, claude]
+  notes: A sticky tape sends an archivist on a snowboard ride through history. The song comes from the game Forty-Nine Cents.
+  sources: {grok: {from: post}, seedance-2-5: {from: post}, claude: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DEPART.URE
+artist: {x: FTHRMUSIC}
+video: {url: https://x.com/FTHRMUSIC/status/2131773511903367234, duration_s: 209, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-6-astra, claude-opus-5-5]
+  notes: A night drive ends at an empty runway in the opening episode of Pilo.t. The artist shared direction and editing with Claude Opus 5.5.
+  sources: {gpt-6-astra: {from: post}, claude-opus-5-5: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

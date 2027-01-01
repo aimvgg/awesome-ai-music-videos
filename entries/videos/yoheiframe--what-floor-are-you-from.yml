@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 何階の人間ですか？
+artist: {name: 水平線シネマ, x: YoheiFrame, youtube: ys-music-v2r}
+video: {url: https://www.youtube.com/watch?v=L4Kn_4MdS-w, duration_s: 148, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A chair gives testimony and the sea arrives on the wrong floor. The artist pairs the surreal lyrics with animated 3D dolls.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

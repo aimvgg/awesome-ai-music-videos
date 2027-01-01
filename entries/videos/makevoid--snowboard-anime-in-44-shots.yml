@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Snowboard anime in 44 shots
+artist: {x: makevoid}
+video: {url: https://x.com/makevoid/status/2137247141428908521, duration_s: 88, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: general
+made_with:
+  method: hybrid
+  models: [nano-banana, kling]
+  agent: claude-code
+  notes: Claude Code used three small Swift and Metal tools to cut 44 shots of Kling 4.5 animation. The artist spent about $38 on the 88-second snowboard video.
+  sources: {nano-banana: {from: post}, kling: {from: post}, claude-code: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

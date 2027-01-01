@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Columns of the Sunlit Sky
+artist: {x: DavidLi36143625}
+video: {url: https://x.com/DavidLi36143625/status/2135385193003598170, duration_s: 340, aspect: 1:1}
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [grok-imagine]
+  frameworks: [javascript]
+  notes: The artist paired Grok Imagine shots with singing closeups made in Muse Video 2. Clipchamp and a custom JavaScript tool handled the edit and subtitles.
+  sources: {grok-imagine: {from: post}, javascript: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

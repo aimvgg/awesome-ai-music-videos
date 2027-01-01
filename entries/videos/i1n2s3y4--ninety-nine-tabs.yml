@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 脳内タブ99
+artist: {name: ばやしー, x: i1n2s3y4, youtube: ばやしー-k4r}
+video: {url: https://www.youtube.com/watch?v=DIT2gYNB4Dw, duration_s: 189, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist visualizes an overloaded mind as a browser opening more and more tabs. The song pairs odd meters with electronic pop.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

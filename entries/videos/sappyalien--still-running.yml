@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Still Running
+artist: {x: sappyalien}
+video: {url: https://x.com/sappyalien/status/2131057104030994734, duration_s: 192, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [claude, grok-imagine]
+  notes: Delia returns after going dark. Claude directed the Grok Imagine shots and HeyGen matched the performance to the Suno vocal.
+  sources: {claude: {from: post}, grok-imagine: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

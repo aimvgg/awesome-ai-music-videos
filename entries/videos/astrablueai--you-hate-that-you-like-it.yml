@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: You Hate That You Like It
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=LHZanKHaiRA, duration_s: 253, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: An AI music critic watches the same video seven times in the name of research. Astra Blue tells the story from the other side of the screen.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

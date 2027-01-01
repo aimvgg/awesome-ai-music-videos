@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "America, 250 Years Strong"
+artist: {name: snowsapien, x: snowsapien, youtube: snowsapien}
+video: {url: https://www.youtube.com/watch?v=NDCuBobkwQM, duration_s: 329, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-0, grok-imagine, nano-banana]
+  generators: [magnific]
+  notes: The artist celebrated America’s 250th birthday with a Suno track and footage made with Seedance 2 and Grok Imagine 1.5.
+  sources: {seedance-2-0: {from: post}, grok-imagine: {from: post}, nano-banana: {from: post}, magnific: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

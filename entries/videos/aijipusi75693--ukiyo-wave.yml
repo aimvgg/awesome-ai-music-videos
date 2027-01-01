@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 浮世WAVE
+artist: {x: aijipusi75693}
+video: {url: https://x.com/aijipusi75693/status/2124783770188566987, duration_s: 152, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude, nano-banana-2-1, midjourney-image, seedance-2-0, grok-imagine]
+  generators: [tapnow]
+  tools: [blender, capcut]
+  notes: "Three office workers ride Hokusai’s wave. The artist made the images in TapNow, added 3D work in Blender and cut the video in CapCut."
+  sources: {claude: {from: post}, nano-banana-2-1: {from: post}, midjourney-image: {from: post}, seedance-2-0: {from: post}, grok-imagine: {from: post}, tapnow: {from: post}, blender: {from: post}, capcut: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ernie the Hernia
+artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
+video: {url: https://www.youtube.com/watch?v=vy2eK6IE2vo, duration_s: 167, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling, minimax-hailuo-3]
+  notes: Oddwine Simwok combined Kling 3 footage with MiniMax H3 performances in WAN2GP. OpenProteus doubled the resolution for the final cut.
+  sources: {nano-banana-pro: {from: post}, kling: {from: post}, minimax-hailuo-3: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

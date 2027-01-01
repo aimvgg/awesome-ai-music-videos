@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Touch of Cold
+artist: {x: YasinH}
+video: {url: https://x.com/YasinH/status/2133612695262003598, duration_s: 248, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [kling]
+  generators: [higgsfield]
+  notes: "The artist retells the King Midas myth in four minutes. Every shot came from a text prompt in Kling 4.5 Preview on Higgsfield, without reference images."
+  sources: {kling: {from: post}, higgsfield: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

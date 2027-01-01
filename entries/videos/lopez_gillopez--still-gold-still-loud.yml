@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Still Gold, Still Loud"
+artist: {x: lopez_gillopez}
+video: {url: https://x.com/lopez_gillopez/status/2133729354240671954, duration_s: 165, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: hybrid, models: [gpt-6-astra, gpt-image], tools: [demucs, ffmpeg], generators: [higgsfield], notes: "The artist split Evie Marguerite’s track with Demucs. The vocal guided lip sync, the guitar guided the players’ hands and the drums set the cuts. Astra reviewed takes before the FFmpeg edit.", sources: {gpt-6-astra: {from: post}, gpt-image: {from: post}, demucs: {from: post}, higgsfield: {from: post}, ffmpeg: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: vocals, tool: demucs, did: "Separated the vocal, guitar, drums and backing track for different kinds of motion.", source: https://x.com/lopez_gillopez/status/2133729354240671954}
+    - {part: motion, model: gpt-6-astra, did: Planned the shots against timestamps and flagged visual mismatches for another take., source: https://x.com/lopez_gillopez/status/2133729354240671954}
+    - {part: edit, tool: ffmpeg, did: Graded and assembled the footage., source: https://x.com/lopez_gillopez/status/2133729354240671954}

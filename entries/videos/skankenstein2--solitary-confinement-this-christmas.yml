@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Solitary Confinement This Christmas
+artist: {x: Skankenstein2}
+video: {url: https://x.com/Skankenstein2/status/2123920858913849789, duration_s: 188, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  notes: "Skankenstein wrote the lyrics for a first attempt at a Christmas song, then cut the Grok footage in Movavi."
+  sources: {grok: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

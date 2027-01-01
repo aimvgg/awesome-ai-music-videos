@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A WanGP music video with MiniMax H3
+artist: {x: theREALdondeg}
+video: {url: https://x.com/theREALdondeg/status/2133341641876676671, duration_s: 224, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  notes: The artist wrote the song and used ACE-Step to produce it. MiniMax H3 rendered the video in WanGP under the direction of the artist and Google AI.
+  sources: {minimax-hailuo-3: {from: post}, ace-step: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: ace-step}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

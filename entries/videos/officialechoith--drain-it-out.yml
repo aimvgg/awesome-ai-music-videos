@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Drain It Out
+artist: {x: OfficialEchoith}
+video: {url: https://x.com/OfficialEchoith/status/2125094983523065867, duration_s: 183, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling-4-0, seedance-2-5]
+  notes: "Echoith made the stills with Nano Banana Pro in SoundBoost. Kling 4 and Seedance 2.5 handled the performances, followed by a Gaia 2 upscale."
+  sources: {nano-banana-pro: {from: post}, kling-4-0: {from: post}, seedance-2-5: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Toxic Tok
+artist: {name: Serapharium, x: illuminarion, youtube: Serapharium}
+video: {url: https://www.youtube.com/watch?v=VNfNV0xDvD4, duration_s: 415, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Illuminarion brings a cast of virtual performers into a seven-minute song about the hold short videos have on their viewers.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

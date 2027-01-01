@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "O Come, Let Us Adore Him"
+artist: {x: RichSilver}
+video: {url: https://x.com/RichSilver/status/2129441957235536288, duration_s: 265, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  tools: [topaz]
+  notes: Rich Silver directed Grok Bot for Teddy Wonder’s take on Gesù Bambino and upscaled the result with Topaz.
+  sources: {grok: {from: post}, topaz: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

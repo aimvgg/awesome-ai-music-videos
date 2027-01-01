@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Infinite Mind
+artist: {name: WorldEverett, x: WorldEverett, youtube: WorldEverett}
+video: {url: https://www.youtube.com/watch?v=2vOopleb52Y, duration_s: 163, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Everett wrote about consumerism, stolen AI work and the distance between people online. The artist published ChatGPT’s reading of the lyrics alongside the video."
+evidence: artist-post
+i_am_the_artist: false
+status: listed

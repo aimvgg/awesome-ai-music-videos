@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christmas at the station
+artist: {x: Just_sharon7}
+video: {url: https://x.com/Just_sharon7/status/2136028714307821599, duration_s: 30, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [topmediai]
+  notes: The artist turned an original song into a winter romance with TopMediai. The story moves through snowy train stations.
+  sources: {topmediai: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

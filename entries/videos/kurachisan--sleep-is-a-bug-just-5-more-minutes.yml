@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SLEEP IS A BUG (Just 5 More Minutes)
+artist: {x: kurachisan}
+video: {url: https://x.com/kurachisan/status/2125363848802865631, duration_s: 212, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [veo]
+  agent: claude-code
+  notes: "Kurachi rebuilt an animated music video in a live-action style for the full song. The artist used Claude Code, Codex, Gemini Omni and Veo 3.1 Fast without a separate video editor."
+  sources: {veo: {from: post}, claude-code: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

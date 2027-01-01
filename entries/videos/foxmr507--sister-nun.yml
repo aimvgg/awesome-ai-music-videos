@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sister Nun
+artist: {x: foxmr507}
+video: {url: https://x.com/foxmr507/status/2127020226621448415, duration_s: 120, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image, grok]
+  generators: [midjourney]
+  notes: The artist started with a Midjourney reference image from one of Toshi’s prompts and paired Grok footage with distorted garage punk.
+  sources: {midjourney-image: {from: post}, grok: {from: post}, midjourney: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Arise
+artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
+video: {url: https://www.youtube.com/watch?v=1fnPW73P6f4, duration_s: 252, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling]
+  notes: Oddwine Simwok put an Arthurian story to Britpop. Nano Banana Pro supplied the images and Kling 3 made the footage. LTX 2.5 handled most of the singing shots.
+  sources: {nano-banana-pro: {from: post}, kling: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

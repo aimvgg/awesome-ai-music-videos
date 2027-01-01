@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: CHOCO
+artist: {x: sloppytrap}
+video: {url: https://x.com/sloppytrap/status/2126319232241574316, duration_s: 224, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: hybrid, models: [gpt-image-2-5, nano-banana-pro, wan-3-0, kling-4-0], agent: claude-code, frameworks: [python], tools: [ffmpeg], notes: The artists kept faces consistent across more than ten locations by editing the same character sheets. Claude Code built the cut in Python and FFmpeg., sources: {gpt-image-2-5: {from: post}, nano-banana-pro: {from: post}, wan-3-0: {from: post}, kling-4-0: {from: post}, claude-code: {from: post}, python: {from: post}, ffmpeg: {from: post}}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, model: gpt-image-2-5, did: Built a sheet for each character and edited those images to put the same faces in different locations., source: https://x.com/sloppytrap/status/2126319232241574316}
+    - {part: lip-sync, did: Fed the vocal from the song into the singing shots., source: https://x.com/sloppytrap/status/2126319232241574316}
+    - {part: graphics, did: Set the lettering with a graffiti font and added a spray paint effect., source: https://x.com/sloppytrap/status/2126319232241574316}
+    - {part: edit, tool: ffmpeg, did: "Added camera shake, flashes, color grading and lyric subtitles in the scripted edit.", source: https://x.com/sloppytrap/status/2126319232241574316}

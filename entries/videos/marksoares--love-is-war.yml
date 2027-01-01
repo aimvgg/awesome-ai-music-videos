@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Love is War
+artist: {x: marksoares}
+video: {url: https://x.com/marksoares/status/2117016092686381138, duration_s: 226, aspect: 16:9}
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  notes: "Anakin tries to win Padme back with a song in this parody made with Grok, Suno and Runway."
+  sources: {grok: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

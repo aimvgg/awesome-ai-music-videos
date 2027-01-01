@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lately At Night
+artist: {x: GenR8tiv_art}
+video: {url: https://x.com/GenR8tiv_art/status/2113828833816150368, duration_s: 287, aspect: 16:9}
+kind: [music-video]
+tags: [kinetic-typography]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  tools: [chatgpt, capcut]
+  notes: The artist revisited a 25-year-old song with Suno 5.0. SoundBoost mastered the track and timed the words to the lead vocal.
+  sources: {chatgpt: {from: post}, capcut: {from: post}, suno: {from: post}, suno-v5: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v5]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

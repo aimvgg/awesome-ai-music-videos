@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Borrowed Aeons
+artist: {x: AlwaysUhhJustin}
+video: {url: https://x.com/AlwaysUhhJustin/status/2132665704650342653, duration_s: 322, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [gpt-6-astra, gpt-image]
+  tools: [blender]
+  generators: [higgsfield]
+  notes: The artist used Blender and GPT Image to plan shots for a fictional band. MAGI-2 animated the references on Higgsfield and the artist cut them in OpenCut.
+  sources: {gpt-6-astra: {from: post}, gpt-image: {from: post}, blender: {from: post}, higgsfield: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

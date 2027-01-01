@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Outsourced the Battle
+artist: {x: PsyDuckisking}
+video: {url: https://x.com/PsyDuckisking/status/2131711631851769882, duration_s: 199, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: generative, models: [claude, grok-imagine], notes: Claude mapped the isolated vocal to 35 shots at 111 BPM. The artist animated six-second clips in Grok Imagine and saved lip sync for the lines Claudia sings on camera., sources: {claude: {from: post}, grok-imagine: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: vocals, tool: suno, did: "Exported separate lead and backing vocals, drums, bass and synths.", source: https://x.com/PsyDuckisking/status/2131711631851769882}
+    - {part: beat-map, model: claude, did: Matched each of 35 shots to a lyric and timestamp using the lead vocal., source: https://x.com/PsyDuckisking/status/2131711631851769882}
+    - {part: motion, model: grok-imagine, did: Animated about 60 stills into roughly 80 six-second clips., source: https://x.com/PsyDuckisking/status/2131711631851769882}
+    - {part: lip-sync, did: Used the lead vocal to synchronize just the lines sung on camera., source: https://x.com/PsyDuckisking/status/2131711631851769882}
+    - {part: edit, model: claude, did: "Matched cuts to the words, removed repeats and timed flashes to major changes.", source: https://x.com/PsyDuckisking/status/2131711631851769882}

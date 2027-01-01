@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Trip the Wire
+artist: {x: Tony_Omega}
+video: {url: https://x.com/Tony_Omega/status/2132962625302765660, duration_s: 237, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok, grok-imagine]
+  notes: The artist kept several 15-second Grok Imagine shots intact in the four-minute video for Iris.
+  sources: {grok: {from: post}, grok-imagine: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

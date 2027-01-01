@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Now Serving
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=70_xOneZPmc, duration_s: 262, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A helpful robot takes on one job after another. Astra Blue follows the people left waiting in line.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

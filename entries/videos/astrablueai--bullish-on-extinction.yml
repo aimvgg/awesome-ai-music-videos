@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bullish on Extinction
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=nkxvr-vo1l0, duration_s: 197, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue plays out a fictional stock offering. An AI company warns that its product could end humanity and investors line up to buy shares.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

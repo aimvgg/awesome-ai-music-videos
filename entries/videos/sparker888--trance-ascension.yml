@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Trance Ascension
+artist: {x: sparker888}
+video: {url: https://x.com/sparker888/status/2136497095766839498, duration_s: 215, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image]
+  generators: [midjourney]
+  notes: The artist cut a street car journey across seven cities to an original trance track. Each city began with Midjourney V7 references. DaVinci Resolve handled the final grade and mix.
+  sources: {midjourney-image: {from: post}, midjourney: {from: post}, elevenlabs: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: elevenlabs}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

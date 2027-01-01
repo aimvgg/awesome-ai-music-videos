@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Next Page
+artist: {name: Tetsuo, x: tetsuoai, youtube: tetsuosi}
+video: {url: https://www.youtube.com/watch?v=nVhi0w-bkTI, duration_s: 278, aspect: 16:9}
+kind: [music-video]
+tags: [multi-agent]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A woman walks from the first signs of life on Earth to the last page of the future. Tetsuo credits 29 agents with 43 hours of production.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

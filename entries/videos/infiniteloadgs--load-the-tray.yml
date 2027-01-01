@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Load the Tray!
+artist: {x: InfiniteLoadGS}
+video: {url: https://x.com/InfiniteLoadGS/status/2134021884543115706, duration_s: 147, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5, claude]
+  notes: A pirate crew fires slide confetti while a corgi wears a stolen wig. The song comes from the soundtrack to Forty-Nine Cents.
+  sources: {seedance-2-5: {from: post}, claude: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

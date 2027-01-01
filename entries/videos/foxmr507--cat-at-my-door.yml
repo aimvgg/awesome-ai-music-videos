@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cat at My Door
+artist: {x: foxmr507}
+video: {url: https://x.com/foxmr507/status/2131814702304969001, duration_s: 160, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image, grok]
+  generators: [midjourney]
+  notes: The artist paired a cutout collage in the style of a risograph print with 1990s garage punk. Midjourney V9 supplied the pictures and Grok made the video.
+  sources: {midjourney-image: {from: post}, grok: {from: post}, midjourney: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

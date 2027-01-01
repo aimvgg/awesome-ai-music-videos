@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Astra directs Midjourney stills
+artist: {x: Saundersnp}
+video: {url: https://x.com/Saundersnp/status/2132058474511294480, duration_s: 138, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-6-astra, midjourney-image]
+  generators: [midjourney]
+  tools: [fal]
+  notes: The artist handed Astra a Suno song and a folder of Midjourney V9 images. Astra directed the video with HappyWan through fal.
+  sources: {gpt-6-astra: {from: post}, midjourney-image: {from: post}, midjourney: {from: post}, fal: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

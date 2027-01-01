@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 猫背のブルース
+artist: {name: 水平線シネマ, x: YoheiFrame, youtube: ys-music-v2r}
+video: {url: https://www.youtube.com/watch?v=ASo0DIqTPAk, duration_s: 326, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A cat sings the blues on a rainy night in a small bar from Japan’s Showa era.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

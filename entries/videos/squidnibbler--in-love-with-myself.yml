@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: In Love with Myself
+artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
+video: {url: https://www.youtube.com/watch?v=QG4774YmphM, duration_s: 219, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync, retro]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling]
+  notes: Oddwine Simwok staged a 1950s lounge performance with Nano Banana Pro images and Kling 3 footage. The artist ran most of the lip sync in WAN2GP and upscaled the result with OpenProteus.
+  sources: {nano-banana-pro: {from: post}, kling: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

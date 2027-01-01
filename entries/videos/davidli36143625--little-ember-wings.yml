@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Little Ember Wings
+artist: {x: DavidLi36143625}
+video: {url: https://x.com/DavidLi36143625/status/2125918679196107086, duration_s: 127, aspect: 1:1}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  generators: [grok-app]
+  notes: Gemini 4 Hydrogen helped plan the story and prompts. The artist used Grok Imagine in agent mode for both stills and motion.
+  sources: {grok-imagine: {from: post}, grok-app: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

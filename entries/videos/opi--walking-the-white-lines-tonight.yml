@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Walking the White Lines Tonight
+artist: {x: Opi}
+video: {url: https://x.com/Opi/status/2131805509443580335, duration_s: 173, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with: {method: hybrid, models: [gpt-6-astra, midjourney-image, nano-banana], generators: [midjourney, higgsfield], tools: [ffmpeg], frameworks: [python], notes: Opi directed the 58-shot sequence. GPT-6.3 Astra mapped the camera moves in Python before HappyWan generated the footage. Opi wrote the lyrics and arranged the track with Suno., sources: {gpt-6-astra: {from: post}, midjourney-image: {from: post}, nano-banana: {from: post}, midjourney: {from: post}, higgsfield: {from: post}, ffmpeg: {from: post}, python: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, model: midjourney-image, did: Designed the characters and their world in Midjourney., source: https://x.com/Opi/status/2131805509443580335}
+    - {part: 3d, tool: python, did: Mapped the camera path through a 3D scene for each shot with NumPy and Pillow., source: https://x.com/Opi/status/2131805509443580335}
+    - {part: motion, tool: higgsfield, did: Generated shots with HappyWan and replaced objects with Genjutsu., source: https://x.com/Opi/status/2131805509443580335}
+    - {part: edit, tool: ffmpeg, did: Used FFmpeg and OpenCV to cut the shots and correct motion., source: https://x.com/Opi/status/2131805509443580335}

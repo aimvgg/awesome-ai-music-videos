@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A Grok Bot video in 59 scenes
+artist: {x: RichSilver}
+video: {url: https://x.com/RichSilver/status/2129000483578912815, duration_s: 242, aspect: 16:9}
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  tools: [topaz]
+  notes: Grok Bot cut 59 scenes to the beat and timed 54 captions to the vocal. Rich Silver upscaled the finished video with Topaz.
+  sources: {grok: {from: post}, topaz: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

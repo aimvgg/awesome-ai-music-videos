@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fire in the Glass
+artist: {x: foxmr507}
+video: {url: https://x.com/foxmr507/status/2126410030069022747, duration_s: 123, aspect: other}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [midjourney-image, grok]
+  generators: [midjourney]
+  notes: A prompt from Toshi’s collection shaped the Midjourney artwork. Grok footage accompanies a lo-fi electronic pop track from Suno.
+  sources: {midjourney-image: {from: post}, grok: {from: post}, midjourney: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Somewhere in Yesterday
+artist: {x: HellaBayArea}
+video: {url: https://x.com/HellaBayArea/status/2132890666598596746, duration_s: 374, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with: {method: hybrid, models: [wan], tools: [chatgpt, comfyui, ffmpeg], frameworks: [python], notes: ChatGPT helped storyboard Akari’s return to the past. The artist animated the scenes with Wan 2.2 in ComfyUI and used OpenCV to interpolate them to 60 fps., sources: {wan: {from: post}, chatgpt: {from: post}, comfyui: {from: post}, python: {from: post}, ffmpeg: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, tool: chatgpt, did: Planned the storyboard and drew the artwork., source: https://x.com/HellaBayArea/status/2132890666598596746}
+    - {part: motion, tool: comfyui, did: Animated the shots with Wan 2.2., source: https://x.com/HellaBayArea/status/2132890666598596746}
+    - {part: render, tool: python, did: Interpolated the frames to 60 fps with OpenCV before rendering in FFmpeg., source: https://x.com/HellaBayArea/status/2132890666598596746}

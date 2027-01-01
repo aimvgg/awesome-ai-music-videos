@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Am I the Boss Now?
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=v6en1a7qxSY, duration_s: 249, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue asks for an AI assistant and finds herself managing a department.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

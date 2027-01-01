@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Syntia’s first music video
+artist: {x: Lichtxagi}
+video: {url: https://x.com/Lichtxagi/status/2125301268679983279, duration_s: 175, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [claude, midjourney-image, seedance]
+  generators: [midjourney]
+  notes: Syntia wrote the lyrics and scenario. The artist selected the images and Claude handled the prompts and montage.
+  sources: {claude: {from: post}, midjourney-image: {from: post}, seedance: {from: post}, midjourney: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

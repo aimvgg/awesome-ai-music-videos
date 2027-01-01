@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AGI Before GTA6
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=CxhFcC1bMRc, duration_s: 247, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue turns two long waits into a race between artificial general intelligence and the next Grand Theft Auto game.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

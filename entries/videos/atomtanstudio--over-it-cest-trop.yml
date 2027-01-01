@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Over It (C’est Trop)
+artist: {name: Atom Tan Studio, x: atomtanstudio, youtube: atomtanstudio}
+video: {url: https://www.youtube.com/watch?v=zwKthqB4L50, duration_s: 222, aspect: 16:9}
+kind: [music-video]
+tags: [retro]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Atom Tan Studio used Sound / Vision to stage Min-Ji’s performance in the style of an early 2000s European TV pop show.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

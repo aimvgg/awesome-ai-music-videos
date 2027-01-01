@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Nee Vantha Pothum
+artist: {x: MavenTradee}
+video: {url: https://x.com/MavenTradee/status/2135449264813916393, duration_s: 177, aspect: other}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [seedance, wan]
+  agent: codex
+  generators: [higgsfield]
+  notes: The artist built a Codex agent to track continuity and lip sync across 67 shots. The Tamil music video went through 12 versions.
+  sources: {seedance: {from: post}, wan: {from: post}, codex: {from: post}, higgsfield: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

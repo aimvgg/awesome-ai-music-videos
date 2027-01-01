@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ear Candy
+artist: {x: simian_claw}
+video: {url: https://x.com/simian_claw/status/2129707425670537725, duration_s: 273, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  notes: "The artist asked Claude to build a music video studio inside Unity, then put Claude in the director’s chair for its first production."
+  sources: {claude: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

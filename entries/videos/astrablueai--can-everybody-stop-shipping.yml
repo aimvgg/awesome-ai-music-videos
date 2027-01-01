@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Can Everybody Stop Shipping?
+artist: {name: Astra Blue, x: AstrablueAI, youtube: Astrablueai}
+video: {url: https://www.youtube.com/watch?v=I0BvRR43khQ, duration_s: 251, aspect: 16:9}
+kind: [music-video]
+tags: [ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue is still working through the tutorial when the next model arrives. Soon the agents have agents of their own.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

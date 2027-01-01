@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fatima Doesn’t Wait
+artist: {name: aditazzz, x: adita_zzz, youtube: adita_zzz}
+video: {url: https://www.youtube.com/watch?v=u9CvsQ0d0Z0, duration_s: 222, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude, gpt-6-astra]
+  agent: codex
+  frameworks: [python]
+  notes: "In this retelling of The Alchemist, Fatima leaves the oasis to follow her own dream. Astra drew the verses on book pages in Python. Each chorus takes place inside an illustration."
+  sources: {codex: {from: post}, claude: {from: post}, gpt-6-astra: {from: post}, python: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

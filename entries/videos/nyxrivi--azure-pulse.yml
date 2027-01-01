@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Azure Pulse
+artist: {x: NyxRivi}
+video: {url: https://x.com/NyxRivi/status/2133450994981986502, duration_s: 263, aspect: 9:16}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  tools: [chatgpt]
+  notes: Rivi Nyx wrote the lyrics and edited the blue and violet footage. ChatGPT and Claude helped with the motion design.
+  sources: {claude: {from: post}, chatgpt: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

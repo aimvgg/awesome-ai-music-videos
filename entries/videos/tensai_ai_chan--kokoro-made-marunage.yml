@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 心まで丸投げ？
+artist: {x: tensai_ai_chan}
+video: {url: https://x.com/tensai_ai_chan/status/2125168045081690196, duration_s: 158, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [claude-opus-5-5, gpt-image, seedance-2-5]
+  notes: Claude Opus 5.5 wrote the lyrics for a Suno v6 track. The artist paired GPT Image 2.6 Sunburst artwork with Seedance 2.5 video.
+  sources: {claude-opus-5-5: {from: post}, gpt-image: {from: post}, seedance-2-5: {from: post}, suno: {from: post}, suno-v6: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

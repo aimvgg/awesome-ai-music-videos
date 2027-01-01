@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A K-pop summer by the coast
+artist: {x: Caden_Flux}
+video: {url: https://x.com/Caden_Flux/status/2124434895179325749, duration_s: 25, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [topmediai]
+  notes: The artist used TopMediai to make both the K-pop track and the video for a 25-second trip to the coast.
+  sources: {topmediai: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

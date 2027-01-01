@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "We’re Doomed, We’re Doomed (We’re Probably Fine)"
+artist: {x: VoidStateKate}
+video: {url: https://x.com/VoidStateKate/status/2128289854727290980, duration_s: 181, aspect: 16:9}
+kind: [music-video]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  tools: [chatgpt]
+  notes: The artist wrote the lyrics and combined Suno with Logic Pro for the VYLØX track. ChatGPT supplied reference images for a Grok Imagine performance in the artist’s likeness.
+  sources: {grok-imagine: {from: post}, chatgpt: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

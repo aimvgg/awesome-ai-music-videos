@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bump Bump Bump in the Night
+artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
+video: {url: https://www.youtube.com/watch?v=wPWzPRHxA2s, duration_s: 270, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: generative
+  models: [nano-banana-pro, kling, wan-3-0]
+  generators: [higgsfield]
+  notes: Oddwine Simwok mixed Kling 3 footage with two Wan 3.0 shots for this Halloween hair metal video. LTX 2.5 handled most of the lip sync.
+  sources: {nano-banana-pro: {from: post}, kling: {from: post}, wan-3-0: {from: post}, higgsfield: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Three voices for the GLXXXTCH Girls
+artist: {x: Artmancer404}
+video: {url: https://x.com/Artmancer404/status/2132210786277916856, duration_s: 256, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: general
+made_with:
+  method: generative
+  models: [gpt-6-astra, gpt-image]
+  tools: [capcut]
+  notes: The artist trained three voices in Suno and planned 232 shots from 111 stills. Astra assembled the shots and added lyrics before the final sound and effects pass in CapCut.
+  sources: {gpt-6-astra: {from: post}, gpt-image: {from: post}, capcut: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

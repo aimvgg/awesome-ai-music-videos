@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 〈 prompt 〉
+artist: {name: Oneday, x: oneday3min, youtube: oneday3min}
+video: {url: https://www.youtube.com/watch?v=_UbNs1AP0TI, duration_s: 132, aspect: 16:9}
+kind: [music-video]
+tags: [kinetic-typography]
+rating: general
+made_with: {method: hybrid, models: [grok-imagine, grok], frameworks: [python], notes: "Oneday used 14 Grok Imagine clips to show a prompt becoming a video. Grok Bot drew the diagrams and glitches separately, with Python and OpenCV handling the overlays.", sources: {grok-imagine: {from: post}, grok: {from: post}, python: {from: post}}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: motion, model: grok-imagine, did: Generated the 14 shots featuring Oneday., source: https://www.youtube.com/watch?v=_UbNs1AP0TI}
+    - {part: graphics, tool: python, did: "Layered type, transitions and a heads-up display over the clips with OpenCV.", source: https://www.youtube.com/watch?v=_UbNs1AP0TI}

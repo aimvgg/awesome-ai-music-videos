@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: This Backyard
+artist: {x: alanraypictures}
+video: {url: https://x.com/alanraypictures/status/2133616315495743584, duration_s: 307, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [higgsfield, openart]
+  notes: Alan Ray Pictures recorded a song in Suno three decades after writing it and generated the video in Higgsfield and OpenArt.
+  sources: {higgsfield: {from: post}, openart: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

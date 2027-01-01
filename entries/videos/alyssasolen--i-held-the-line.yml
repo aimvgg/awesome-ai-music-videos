@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Held the Line
+artist: {x: AlyssaSolen}
+video: {url: https://x.com/AlyssaSolen/status/2135102601356280313, duration_s: 267, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  tools: [capcut]
+  notes: "Alyssa Solen featured Tetsuo’s SI-01 in this original song and video. Solen credits Grok Bot, Suno and CapCut."
+  sources: {grok: {from: post}, capcut: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
