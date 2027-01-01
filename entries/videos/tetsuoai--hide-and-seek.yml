@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HIDE & SEEK
+artist:
+  name: tetsuo
+  x: tetsuoai
+video:
+  url: https://x.com/tetsuoai/status/2138928681829781590
+  duration_s: 189
+  aspect: 16:9
+kind: [music-video]
+tags: [kinetic-typography, remix, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [grok-5]
+  notes: Directed and assembled by Grok 5 in just over an hour from a song, custom skills written by the artist, and minimal instructions. End slate credits AgenC Studios (studio.agenc.ag).
+  sources:
+    grok-5:
+      from: post
+audio:
+  tracks:
+    - title: Hide and Seek (remix)
+      role: music
+      source: existing
+prompt:
+  shared: none
+process:
+  time_spent: just over an hour
+  answers:
+    - a: |-
+        Grok 5 made this video in just over an hour.
+
+        I gave it a song, a few skills I wrote and almost no instructions.
+
+        This would've taken me two days with any other model.
+
+        I'm genuinely at a loss for words. Nothing I could say would do this model justice.
+      url: https://x.com/tetsuoai/status/2138928681829781590
+inferred: [made_with.method]
+unknown: [made_with.models]
+evidence: artist-post
+i_am_the_artist: false
+status: listed
