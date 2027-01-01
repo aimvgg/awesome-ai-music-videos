@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MASQUERADE
+artist: { name: NØYZZ, x: NoXivx___, youtube: NØYZZOfficial }
+video: { url: https://www.youtube.com/watch?v=wgVuWqWLg5Y, duration_s: 218, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: NØYZZ used Suno for the gothic heavy rock song and labels the video AIMV.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 첫눈이 오면 내가
+artist: { name: Oneday, x: oneday3min, youtube: oneday3min }
+video: { url: https://www.youtube.com/watch?v=PZO3dQaJ6sk, duration_s: 233, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Oneday wrote the lyrics, planned the video and edited the winter ballad. Ludyte generated the song and footage.
+evidence: artist-post
+i_am_the_artist: false

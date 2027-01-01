@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ミュエット・ミュエット
+artist: { name: WTRoom, x: wtry1102, youtube: wtry1102 }
+video: { url: https://www.youtube.com/watch?v=PpR68mgZcR4, duration_s: 89, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ claude-opus-5-5 ]
+  agent: claude-code
+  tools: [ capcut, elevenlabs ]
+  notes: WTROOM credits Opus 5.5 for lyrics and storyboards, Claude Code for editing and prompt design, and Suno for composition and arrangement. Nijijourney V8 designed the characters. HappyWan in CapCut generated the footage and ElevenLabs supplied sound.
+  sources: { claude-code: { from: post }, claude-opus-5-5: { from: post }, capcut: { from: post }, elevenlabs: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

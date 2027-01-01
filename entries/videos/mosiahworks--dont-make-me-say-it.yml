@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DON'T MAKE ME SAY IT
+artist: { name: MOSIAH, x: mosiahworks, youtube: MosiahWorks }
+video: { url: https://www.youtube.com/watch?v=ZnOCMJICbsY, duration_s: 180, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: MOSIAH used Suno for the song and AI tools to generate and edit the footage.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

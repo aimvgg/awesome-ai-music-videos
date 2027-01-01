@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Turn It Over
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=HewQO1Rivpg, duration_s: 210, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ neural-frames ]
+  notes: Ben Nash animated DOVIAK's song in Neural Frames for a contest.
+  sources: { neural-frames: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, source: existing, artist: DOVIAK, title: Turn It Over } ] }

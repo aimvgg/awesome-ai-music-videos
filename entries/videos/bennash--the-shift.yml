@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Shift
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=E_zgcYIK1ww, duration_s: 223, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ veo ]
+  notes: Ben Nash used Veo and Suno for the story of Marcus, a man who returns to a simulation after seeing the world outside it.
+  sources: { veo: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

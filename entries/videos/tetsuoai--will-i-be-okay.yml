@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Will I Be Okay (One Infinite Zoom)
+artist: { name: Tetsuo, x: tetsuoai, youtube: tetsuosi }
+video: { url: https://www.youtube.com/watch?v=8dJlPnBRyYc, duration_s: 274, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ unknown ]
+  notes: Tetsuo nested 40 painted worlds inside one another. A custom renderer zooms through AI-generated images to an emerald point and back to the opening frame. Music by Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

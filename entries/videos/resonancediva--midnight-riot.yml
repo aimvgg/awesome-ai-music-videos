@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Midnight Riot!
+artist: { name: 【AIBand】Resonance_Diva, x: resonancediva, youtube: resonance_diva }
+video: { url: https://www.youtube.com/watch?v=gigskVRnymg, duration_s: 248, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Resonance Diva brought NERA and LUA into the band for a New Year's Eve track mixing K-pop, electro and thrash metal. The artists tag AI music and dance.
+evidence: artist-post
+i_am_the_artist: false

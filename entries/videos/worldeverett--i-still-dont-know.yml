@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I still don't know
+artist: { name: WorldEverett, x: WorldEverett, youtube: WorldEverett }
+video: { url: https://www.youtube.com/watch?v=pSxsK-0TENE, duration_s: 66, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ midjourney-image ]
+  generators: [ midjourney ]
+  tools: [ capcut ]
+  notes: WorldEverett combined architecture and interior photography in Midjourney 6.1, animated the images with Runway Gen-3 and cut the video in CapCut to music from Udio 1.5.
+  sources: { midjourney-image: { from: post }, midjourney: { from: post }, capcut: { from: post }, udio: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: udio } ] }

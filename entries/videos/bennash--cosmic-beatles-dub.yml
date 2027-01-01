@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cosmic Beatles Dub
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=i4ds0C1wy74, duration_s: 137, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ neural-frames ]
+  notes: For day five of a 60-day music video challenge, Ben Nash used Suno and Neural Frames.
+  sources: { neural-frames: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: YOU DON'T GET TO KEEP ME
+artist: { name: EchoxStudio, x: EchoxStudio, youtube: Echox-h6t }
+video: { url: https://www.youtube.com/watch?v=rYL4eeBDaf8, duration_s: 243, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ minimax-hailuo-3, claude-opus-5-5 ]
+  notes: EchoxStudio used MiniMax H3 locally and Claude Opus 5.5 for color grading and the interface. Grounding DINO, SAM 2.1 and Cutie track a face, a ring and a buckle so the type can slip behind them. The artist also names Suno in the tags.
+  sources: { minimax-hailuo-3: { from: post }, claude-opus-5-5: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

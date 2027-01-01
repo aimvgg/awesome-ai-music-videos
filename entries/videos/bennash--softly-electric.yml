@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Softly Electric
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=BzEbEXxm8KM, duration_s: 124, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Ben Nash pairs Luma Labs visuals with music from Udio in this vaporwave video.
+  sources: { udio: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: udio } ] }

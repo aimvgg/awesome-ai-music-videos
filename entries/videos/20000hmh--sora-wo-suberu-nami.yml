@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 空を滑る波
+artist: { name: Pon, x: 20000Hmh, youtube: pon01580 }
+video: { url: https://www.youtube.com/watch?v=v_xRWwT7mSI, duration_s: 213, aspect: 9:16 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Pon used Suno for the music in this summer video about the sky and sea.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

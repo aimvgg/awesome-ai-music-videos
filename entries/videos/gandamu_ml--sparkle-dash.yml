@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sparkle Dash
+artist: { name: gandamu_ml, x: gandamu_ml, youtube: gandamu_ml }
+video: { url: https://www.youtube.com/watch?v=PrLnFzVcZoM, duration_s: 102, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Gandamu generated the animation with machine learning and set it to U by Abstrakt. NoCopyrightSounds provided the music.
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, title: U, artist: Abstrakt, source: existing } ] }

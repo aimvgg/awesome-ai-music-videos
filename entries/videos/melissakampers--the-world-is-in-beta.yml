@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The World Is in Beta
+artist: { name: melissakampers, x: MelissaKampers, youtube: melissakampers }
+video: { url: https://www.youtube.com/watch?v=jXy3dnRAaBI, duration_s: 209, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Tribal Blaze Studio directed and edited Amber's cyberpunk video with AI-assisted visuals. MOSIAH used Suno for the music and vocals.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

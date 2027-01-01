@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AMBER - LIGHTS ON LIGHTS OUT
+artist: { name: melissakampers, x: MelissaKampers, youtube: melissakampers }
+video: { url: https://www.youtube.com/watch?v=Y1jrC6DOzQI, duration_s: 294, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ seedance-2-5, grok-imagine, gpt-image ]
+  generators: [ grok-app ]
+  notes: Melissa Kampers wrote the lyrics and used Suno for music. GPT ImageGen and Grok Imagine helped design Amber. Kampers credits Seedance 2.5 and GPT-6.2 Astra for the animation.
+  sources: { seedance-2-5: { from: post }, grok-imagine: { from: post }, gpt-image: { from: post }, grok-app: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 窓辺の木
+artist: { name: stoat790, x: stoat790, youtube: stoat790 }
+video: { url: https://www.youtube.com/watch?v=6kkMZkirmvg, duration_s: 143, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ higgsfield ]
+  tools: [ chatgpt ]
+  notes: Stoat790 credits Suno, Suno Visuals, ChatGPT, Higgsfield and Canva for this folk ballad video.
+  sources: { higgsfield: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DJ FL-AI - Terrorizer
+artist: { name: AIandDesign, x: AIandDesign, youtube: AIandDesign }
+video: { url: https://www.youtube.com/watch?v=ByYPPnmjX2k, duration_s: 178, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ veo ]
+  notes: AIandDesign made the techno and trance video with Veo 2 in Google VideoFX.
+  sources: { veo: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

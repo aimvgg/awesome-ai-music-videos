@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Middle Chair
+artist: { name: melissakampers, x: MelissaKampers, youtube: melissakampers }
+video: { url: https://www.youtube.com/watch?v=O8L1n4xe-Sg, duration_s: 226, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ unknown ]
+  agent: codex
+  notes: Melissa Kampers supplied reference images and asked GPT-6.3 Astra in Codex to animate ImageGen artwork in code and generate four versions of the song in Suno.
+  sources: { codex: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }
+process:
+  prompts:
+    - stage: Creative brief
+      tool: Codex
+      text: Tell a story about us and tulpamancy.

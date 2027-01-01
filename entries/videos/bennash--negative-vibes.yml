@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Negative Vibes
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=DT37G9LJh9o, duration_s: 186, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ unknown ]
+  generators: [ kaiber, midjourney ]
+  tools: [ photoshop ]
+  notes: Ben Nash fed Anthony Michael's lyrics to Midjourney one line at a time to extend a panorama. He scrolled it in Photoshop and animated the result in Kaiber.
+  sources: { kaiber: { from: post }, midjourney: { from: post }, photoshop: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

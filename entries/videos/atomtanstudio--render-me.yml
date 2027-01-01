@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Render Me
+artist: { name: Atom Tan Studio, x: atomtanstudio, youtube: atomtanstudio }
+video: { url: https://www.youtube.com/watch?v=zxwOBCde1us, duration_s: 200, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Min-Ji takes over the prompt bar inside an overheating render node. Atom Tan Studio made the AI music video with Sound / Vision.
+evidence: artist-post
+i_am_the_artist: false

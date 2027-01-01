@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Just an Illusion
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=GTJzREXAwIg, duration_s: 213, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro, kling, minimax-hailuo-3 ]
+  notes: Oddwine Simwok started with Nano Banana Pro images, animated them in Kling 3 and 4.5 and used MiniMax H3 through WAN2GP for lip sync. OpenProteus doubled the resolution.
+  sources: { nano-banana-pro: { from: post }, kling: { from: post }, minimax-hailuo-3: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

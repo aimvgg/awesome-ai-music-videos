@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 残響、灯る
+artist: { name: 【AIBand】Resonance_Diva, x: resonancediva, youtube: resonance_diva }
+video: { url: https://www.youtube.com/watch?v=rSAZIPb0b2E, duration_s: 205, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Resonance Diva credits the band for an original rock song and tags the video as AI animation and AI music.
+evidence: artist-post
+i_am_the_artist: false

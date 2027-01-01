@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Orbital Sunrise
+artist: { name: Jade Q Wang, x: qiqing, youtube: JadeQWang }
+video: { url: https://www.youtube.com/watch?v=GKVOH-Tjd2U, duration_s: 252, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ claude-opus-5-5, gpt-6-1-sol ]
+  notes: Jade Wang wrote the song and used Suno for her voice model and the instruments. She and Claude Opus 5.5 reconstructed the orbit for the equations around Leonov's head. Leonov's drawings inspired the pencil art. GPT-6.1 Sol helped with encoding and checked the math.
+  sources: { claude-opus-5-5: { from: post }, gpt-6-1-sol: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

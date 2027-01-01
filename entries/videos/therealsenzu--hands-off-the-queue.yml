@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hands Off the Queue
+artist: { name: Senzu, x: TheRealSenzu, youtube: TheRealSenzu }
+video: { url: https://www.youtube.com/watch?v=AqUo_vhMq5c, duration_s: 59, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ unknown ]
+  tools: [ blender ]
+  notes: Senzu animated a birthday song for Nemyra in Blender and made the original music with Suno.
+  sources: { blender: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

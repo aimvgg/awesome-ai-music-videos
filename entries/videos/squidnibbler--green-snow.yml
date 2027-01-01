@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Green Snow
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=ukGMtiQAByo, duration_s: 197, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro, kling ]
+  notes: Oddwine Simwok animated Nano Banana Pro images in Kling 3 and used LTX 2.5 through WAN2GP for all the lip sync.
+  sources: { nano-banana-pro: { from: post }, kling: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

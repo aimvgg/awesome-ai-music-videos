@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Collective Ego Death
+artist: { name: aditazzz, x: adita_zzz, youtube: adita_zzz }
+video: { url: https://www.youtube.com/watch?v=JIa_zQeYtlc, duration_s: 287, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: code-rendered
+  models: [ claude ]
+  frameworks: [ canvas, javascript ]
+  notes: Aditazzz and Claude Fable 5.2 timed a golden line to a Suno song. They drew the animation with Canvas 2D in JavaScript and rendered each frame in headless Chromium.
+  sources: { claude: { from: post }, canvas: { from: post }, javascript: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

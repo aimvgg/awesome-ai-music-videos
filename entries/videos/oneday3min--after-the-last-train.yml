@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 막차 뒤에
+artist: { name: Oneday, x: oneday3min, youtube: oneday3min }
+video: { url: https://www.youtube.com/watch?v=IUts1stAOEk, duration_s: 146, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Oneday planned and edited the video. The credits name Ludyte for the footage and Miuro for the song.
+evidence: artist-post
+i_am_the_artist: false

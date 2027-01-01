@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Tongs Are on a Chain
+artist: { name: Atom Tan Studio, x: atomtanstudio, youtube: atomtanstudio }
+video: { url: https://www.youtube.com/watch?v=QGo-4SVvoC8, duration_s: 192, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ seedream, kling ]
+  agent: codex
+  notes: Atom Tan Studio used Codex in Sound / Vision. ACE Music v1.1 Preview made the song, Seedream 5.5 made the artwork and Kling 4.5 Preview animated the trip to the bakery.
+  sources: { codex: { from: post }, seedream: { from: post }, kling: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

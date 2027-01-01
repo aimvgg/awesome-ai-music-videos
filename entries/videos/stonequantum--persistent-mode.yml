@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Gemina - Persistent Mode
+artist: { name: Stone Quantum, x: StoneQuantum, youtube: StoneQuantum }
+video: { url: https://www.youtube.com/watch?v=JCk6TZ2i6AE, duration_s: 108, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Stone Quantum introduces Gemina, an AI pop singer, with a French disco-pop song about shipping on a Friday.
+evidence: artist-post
+i_am_the_artist: false

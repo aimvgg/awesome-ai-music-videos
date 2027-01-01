@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Call Me Santa
+artist: { name: Stone Quantum, x: StoneQuantum, youtube: StoneQuantum }
+video: { url: https://www.youtube.com/watch?v=osWCSk5hy7c, duration_s: 120, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: SB30 travels from a shopping mall to a phone, a television and a server room at the North Pole. Stone Quantum made the music with Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: UE5-Style Music Video
+artist: { name: JSFILMZ, x: JSFILMZ0412, youtube: Jsfilmz }
+video: { url: https://www.youtube.com/watch?v=_6if0XhUbhQ, duration_s: 131, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ seedance-2-0 ]
+  generators: [ capcut-dreamina ]
+  tools: [ topaz ]
+  notes: JSFILMZ made the animation in a hotel room with Seedance 2.0 in Dreamina and credits Topaz Labs.
+  sources: { seedance-2-0: { from: post }, capcut-dreamina: { from: post }, topaz: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

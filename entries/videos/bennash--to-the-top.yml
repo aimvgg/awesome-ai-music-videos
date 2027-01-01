@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: To the Top
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=7p8S32LVFpI, duration_s: 143, aspect: other }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  tools: [ chatgpt, capcut ]
+  notes: Ben Nash used ChatGPT for lyrics, Suno for music and Runway Gen-2 for video assets. He edited the audio in Adobe Audition and the video in CapCut.
+  sources: { chatgpt: { from: post }, capcut: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

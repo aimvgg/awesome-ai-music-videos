@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Got Todd's Riff
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=OTRdpTImLQE, duration_s: 194, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro, kling, minimax-hailuo-3 ]
+  notes: Todd Russell supplied the guitar riff. Oddwine Simwok used Nano Banana Pro for starting images, Kling 3 for motion and MiniMax H3 through WAN2GP for lip sync.
+  sources: { nano-banana-pro: { from: post }, kling: { from: post }, minimax-hailuo-3: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

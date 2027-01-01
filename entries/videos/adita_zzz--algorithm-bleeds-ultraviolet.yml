@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Algorithm Bleeds Ultraviolet
+artist: { name: aditazzz, x: adita_zzz, youtube: adita_zzz }
+video: { url: https://www.youtube.com/watch?v=ld_fdfL-vIo, duration_s: 231, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: hybrid
+  models: [ claude, claude-opus-5-5 ]
+  tools: [ blender ]
+  notes: Claude Fable 5.2 and Claude Opus 5.5 helped build a town in Blender. Code draws the screens. The artist wrote the lyrics for a Suno track mastered with Mixea.
+  sources: { claude: { from: post }, claude-opus-5-5: { from: post }, blender: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }
