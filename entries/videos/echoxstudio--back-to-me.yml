@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BACK TO ME
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=T8utkHebHn4
+  duration_s: 245
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - gpt-image
+    - claude
+  agent: codex
+  notes: |-
+    2,409 AI-generated drawings across 49 shots, animated at 4 to 12 drawings per second, like a flipbook.
+    Music: Suno
+    Artwork: GPT Image / Codex
+    Animation & Compositing: Claude
+  sources:
+    codex:
+      from: post
+    gpt-image:
+      from: post
+    claude:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

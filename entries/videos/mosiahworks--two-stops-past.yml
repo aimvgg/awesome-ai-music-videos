@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Two Stops Past
+artist:
+  name: MOSIAH
+  x: mosiahworks
+  youtube: MosiahWorks
+video:
+  url: https://www.youtube.com/watch?v=IaWXvcPDrsE
+  duration_s: 187
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A MosiahWorks music film made with AI-assisted visuals and music.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      artist: Sienna Vale

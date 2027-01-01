@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Hugged the Horse (Nietzsche Goes to Emo Night)
+artist:
+  name: aditazzz
+  x: adita_zzz
+  youtube: adita_zzz
+video:
+  url: https://www.youtube.com/watch?v=u1WErweksTo
+  duration_s: 226
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  agent: codex
+  frameworks:
+    - python
+  notes: "I wrote the lyrics and made the song with Suno. The video is code I made with Claude and Codex: GPT-6.3 Astra drew the picture in Python, Claude directed the film, and every frame was rendered on my Mac."
+  sources:
+    codex:
+      from: post
+    claude:
+      from: post
+    python:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

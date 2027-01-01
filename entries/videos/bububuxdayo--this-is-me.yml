@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: This Is Me
+artist:
+  name: bububu
+  x: bububuXdayo
+  youtube: bububu-z7k
+video:
+  url: https://www.youtube.com/watch?v=UOXyl5loX9E
+  duration_s: 65
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - seedance
+  agent: claude-code
+  generators:
+    - capcut-dreamina
+  tools:
+    - chatgpt
+  frameworks:
+    - remotion
+  notes: |-
+    曲：Suno
+    キャラ・一枚絵：ChatGPT
+    ダンス：Dreamina（Seedance）
+    映像と文字：Claude Code（Remotion）
+  sources:
+    claude-code:
+      from: post
+    seedance:
+      from: post
+    remotion:
+      from: post
+    capcut-dreamina:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

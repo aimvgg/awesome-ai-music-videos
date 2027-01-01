@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BAD CONNECTION
+artist:
+  name: MOSIAH
+  x: mosiahworks
+  youtube: MosiahWorks
+video:
+  url: https://www.youtube.com/watch?v=g1_bgfqtgTQ
+  duration_s: 235
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: BAD CONNECTION by Romy Sayer. An AI music video by MosiahWorks.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      artist: Romy Sayer

@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: あなたをハック！
+artist:
+  name: bububu
+  x: bububuXdayo
+  youtube: bububu-z7k
+video:
+  url: https://www.youtube.com/watch?v=h5gebG5pymQ
+  duration_s: 197
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude
+  tools:
+    - chatgpt
+  frameworks:
+    - remotion
+  notes: 曲・映像：AI で制作（曲 Suno／絵 自作LoRA「つりえ」・ChatGPT／映像 Claude・Remotion）
+  sources:
+    claude:
+      from: post
+    remotion:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

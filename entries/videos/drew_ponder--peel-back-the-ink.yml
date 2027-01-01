@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Peel Back the Ink!
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+  youtube: drew_ponder
+video:
+  url: https://www.youtube.com/watch?v=DwgFdYJ25UY
+  duration_s: 129
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: This is an independent satirical LEGO-style AI music video created for commentary and parody.
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BLAZE - Fade to Grey
+artist:
+  name: Alex Patrascu
+  x: maxescu
+  youtube: supermaxai
+video:
+  url: https://www.youtube.com/watch?v=JlOP3H_CUTM
+  duration_s: 163
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - openart
+  notes: |-
+    I vibe directed a full music video through conversation.
+    The AI handled everything else: story, scenes, lip-sync, edit, consistency across 3 minutes.
+    This is Director, by OpenArt.
+  sources:
+    openart:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

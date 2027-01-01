@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ΕΝΟΠΛΟΣ ΝΟΥΣ (Mind in Arms)
+artist:
+  name: Athena Atrytone
+  x: iosif_lazaridis
+  youtube: AthenaAtrytone
+video:
+  url: https://www.youtube.com/watch?v=rzsb-OjXeOU
+  duration_s: 594
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude
+    - nano-banana
+  notes: |-
+    • Conception, direction & visual prompting: Iosif Lazaridis
+    • Words & music: Iosif Lazaridis & Claude (Fable 5.2, implementation)
+    • Imagery & animation: Google Nano Banana 3 · GPT · Google Flow
+    • Editing, assembly & engineering: Antigravity
+  sources:
+    claude:
+      from: post
+    nano-banana:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

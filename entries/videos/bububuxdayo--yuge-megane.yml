@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ゆげメガネ
+artist:
+  name: bububu
+  x: bububuXdayo
+  youtube: bububu-z7k
+video:
+  url: https://www.youtube.com/watch?v=PRSi9LM78Uw
+  duration_s: 221
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - seedream
+  agent: claude-code
+  frameworks:
+    - remotion
+    - threejs
+  tools:
+    - chatgpt
+    - blender
+  notes: 曲：Suno／絵：ChatGPT・Seedream（Blenderでレイアウト）／映像：Claude Code（Remotion + three.js）／高精細化：Real-ESRGAN
+  sources:
+    claude-code:
+      from: post
+    seedream:
+      from: post
+    remotion:
+      from: post
+    threejs:
+      from: post
+    chatgpt:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

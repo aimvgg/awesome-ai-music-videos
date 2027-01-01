@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 秋の夜の帰り道
+artist:
+  name: ニョロメの暇つぶし
+  x: nyorome10
+  youtube: nyorome
+video:
+  url: https://www.youtube.com/watch?v=5ZvQMpA45ic
+  duration_s: 190
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Music: Suno AI
+    Vocal: Suno AI
+    Lyrics: Suno AI, ニョロメ
+    Art, Design: DomoAI
+    Direction: ニョロメ
+    Original novel:
+    『秋めく月見団子』／ナノハ
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

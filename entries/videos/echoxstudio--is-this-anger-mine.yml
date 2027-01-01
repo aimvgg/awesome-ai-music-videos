@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: IS THIS ANGER MINE?
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=ic4Q12dx--4
+  duration_s: 252
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  agent: claude-code
+  notes: |-
+    156 shots, each brought to life from a single still frame with MiniMax-H3.
+    Music: Suno
+    Motion: MiniMax-H3
+    Review: GPT-6.3 Astra
+    Edit: Claude Code
+  sources:
+    claude-code:
+      from: post
+    minimax-hailuo-3:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

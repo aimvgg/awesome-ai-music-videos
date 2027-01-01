@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Founder Hounder (Show Me the Deck)
+artist:
+  name: aditazzz
+  x: adita_zzz
+  youtube: adita_zzz
+video:
+  url: https://www.youtube.com/watch?v=UOqY5uDqOQY
+  duration_s: 243
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  tools:
+    - blender
+  notes: "I wrote the lyrics and made the song with Suno. The video is code I made with Claude Opus 5.6: the café, the hoodies, the road and the ducks were built in Blender with code, and rendered on my Macs."
+  sources:
+    claude:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

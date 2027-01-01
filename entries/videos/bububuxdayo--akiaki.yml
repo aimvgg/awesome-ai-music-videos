@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: あきあき
+artist:
+  name: bububu
+  x: bububuXdayo
+  youtube: bububu-z7k
+video:
+  url: https://www.youtube.com/watch?v=8ZOa6kDn2nQ
+  duration_s: 238
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  agent: claude-code
+  generators:
+    - pika-labs
+  tools:
+    - chatgpt
+  notes: |-
+    Music: Suno
+    Image: ChatGPT
+    Video: Pika (Comfy Cloud)
+    Edit: Claude Code
+  sources:
+    claude-code:
+      from: post
+    pika-labs:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

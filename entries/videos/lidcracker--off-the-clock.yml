@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Off the Clock
+artist:
+  name: LidCracker
+  x: LidCracker
+  youtube: lidcracker7271
+video:
+  url: https://www.youtube.com/watch?v=N94zSo-jaOM
+  duration_s: 165
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  tools:
+    - elevenlabs
+  notes: |-
+    Video clips are from Grok Imagine, plus 13 ElevenLabs lip-syncs (my most yet) from isolated vocals, with source images upscaled with Real-ESRGAN.
+    Beat-synced edit, a color look for each part of the story, and lyrics hidden in the world on a receipt and a club sign.
+  sources:
+    grok-imagine:
+      from: post
+    elevenlabs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

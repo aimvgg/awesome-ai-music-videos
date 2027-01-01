@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jingle, Jingle, Ship It
+artist:
+  name: aditazzz
+  x: adita_zzz
+  youtube: adita_zzz
+video:
+  url: https://www.youtube.com/watch?v=_OOzrkSQM3M
+  duration_s: 246
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  frameworks:
+    - python
+  tools:
+    - blender
+  notes: |-
+    Song: Suno (lyrics, concept and direction by aditazzz), mastered through DistroKid (Mixea)
+    Film: Claude Opus 5.5 (early look frames with Claude Fable 5.2), Python and Blender, rendered on my Mac
+  sources:
+    claude-opus-5-5:
+      from: post
+    python:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

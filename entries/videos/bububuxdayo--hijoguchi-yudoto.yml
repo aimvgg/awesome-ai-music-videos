@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ひじょうぐちゆうどうとう
+artist:
+  name: bububu
+  x: bububuXdayo
+  youtube: bububu-z7k
+video:
+  url: https://www.youtube.com/watch?v=JXgwCy70skY
+  duration_s: 164
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedream
+  agent: claude-code
+  generators:
+    - pika-labs
+  tools:
+    - chatgpt
+    - blender
+  notes: |-
+    Music / Vocal：Suno（作詞・ディレクション：bububu）
+    Visual：ChatGPT（デザイン）／ Blender（セット・プレビズ）／ Seedream（静止画）／ Pika H3 Flex（動画）／ SeedVR2（2K仕上げ）
+    Direction & Edit：Claude Code
+  sources:
+    claude-code:
+      from: post
+    seedream:
+      from: post
+    pika-labs:
+      from: post
+    chatgpt:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

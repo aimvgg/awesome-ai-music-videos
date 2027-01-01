@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: It's a Fun Christmas
+artist:
+  name: snowsapien
+  x: snowsapien
+  youtube: snowsapien
+video:
+  url: https://www.youtube.com/watch?v=tDpbCRaoIkA
+  duration_s: 179
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedance-2-0
+  notes: "Tools used: Seedance 2 on @RunwayML. Music made with @suno"
+  sources:
+    seedance-2-0:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

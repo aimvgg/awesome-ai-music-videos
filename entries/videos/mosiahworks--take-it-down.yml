@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Take It Down
+artist:
+  name: MOSIAH
+  x: mosiahworks
+  youtube: MosiahWorks
+video:
+  url: https://www.youtube.com/watch?v=L5PsOQ9J-RA
+  duration_s: 152
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A MosiahWorks music video. Created with AI.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      artist: Tatum Lowe

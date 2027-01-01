@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fire In My Head
+artist:
+  name: LidCracker
+  x: LidCracker
+  youtube: lidcracker7271
+video:
+  url: https://www.youtube.com/watch?v=eep25smh7tI
+  duration_s: 285
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: This video was created entirely with Grok Imagine and Grok Build. The lyrics were written by me, Lid Cracker. The music notes and voice were created using MiniMax AI Music Generator.
+  sources:
+    grok-imagine:
+      from: post
+    minimax-music:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: minimax-music

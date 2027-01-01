@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freefall s3rvice
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=yBV3GSrOiUc
+  duration_s: 232
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+    - seedance
+  notes: |-
+    • Music: Suno
+    • Video generation: MiniMax H3, Seedance
+    • Production & editing: ECHOX MV Studio
+  sources:
+    minimax-hailuo-3:
+      from: post
+    seedance:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

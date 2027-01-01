@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Your Name Looks Better on Me
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=cL69PEsEIOk
+  duration_s: 256
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  agent: claude-code
+  notes: |-
+    Music: Suno
+    Video: MiniMax H3, Muse Video
+    Shot design: GPT-6.3 Astra
+    Edit: Claude Code
+  sources:
+    claude-code:
+      from: post
+    minimax-hailuo-3:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

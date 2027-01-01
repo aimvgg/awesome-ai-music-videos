@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Settling the Wind Wave 定风波
+artist:
+  name: A Stranger Here Myself
+  x: RobertCettl
+  youtube: AStrangerHereMyself
+video:
+  url: https://www.youtube.com/watch?v=DmGGI6DM6NE
+  duration_s: 146
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: This is my second AI-animated music video. I created the visuals and animation; the music and original illustrated performance come from a source video by @EmperorShun1 (art by 松石郎 / Songshilang).
+evidence: artist-post
+i_am_the_artist: false

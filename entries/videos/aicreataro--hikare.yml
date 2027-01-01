@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HIKARE
+artist:
+  name: aicreataro  映像×AIで、新しい物語を。
+  x: aicreataro
+  youtube: aicreataro
+video:
+  url: https://www.youtube.com/watch?v=uaeyKUXRo5g
+  duration_s: 42
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+    - claude-opus-5-5
+  generators:
+    - higgsfield
+  tools:
+    - after-effects
+  notes: |-
+    AIが踊った骨格データで、文字も光もカメラも動かしたMVです。
+    Music: Suno
+    Video: MiniMax H3（Higgsfield）
+    Edit: After Effects（Claude Opus 5.5 が操作）
+  sources:
+    minimax-hailuo-3:
+      from: post
+    claude-opus-5-5:
+      from: post
+    higgsfield:
+      from: post
+    after-effects:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Under Glass Rain
+artist:
+  name: WorldEverett
+  x: WorldEverett
+  youtube: WorldEverett
+video:
+  url: https://www.youtube.com/watch?v=2n8a6A8cwpk
+  duration_s: 62
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - midjourney-v8-2
+    - seedance-2-0
+    - seedance-2-5
+  generators:
+    - midjourney
+  tools:
+    - topaz
+  notes: |-
+    Hero shots: Midjourney V8.2
+    Video: Seedance 2.0 and 2.5 on Runway
+    Upscale: Topaz on Runway
+    Music: @suno
+  sources:
+    midjourney-v8-2:
+      from: post
+    seedance-2-0:
+      from: post
+    seedance-2-5:
+      from: post
+    midjourney:
+      from: post
+    topaz:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

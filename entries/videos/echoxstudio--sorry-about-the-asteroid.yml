@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sorry About the Asteroid
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=IIK17_cjWw8
+  duration_s: 173
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  tools:
+    - blender
+  notes: |-
+    Zero video AI. Built entirely from 2,055 still images generated with GPT-6.3 Astra (5,232 frames total, animated on 2s and 3s).
+    Timed on 2s and 3s to the track's beats, then finished compositing, color, and line work in Blender.
+  sources:
+    blender:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

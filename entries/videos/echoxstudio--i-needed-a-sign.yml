@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Needed a Sign
+artist:
+  name: EchoxStudio
+  x: EchoxStudio
+  youtube: Echox-h6t
+video:
+  url: https://www.youtube.com/watch?v=IdGUjB2Q8jk
+  duration_s: 277
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  tools:
+    - blender
+  notes: |-
+    I started with the song, planned the shots, prepared reference images, and used Blender previz to work out the framing and camera movement. The clips were generated with MiniMax, then assembled with inserts and effects.
+    Music: Suno
+    Video generation: MiniMax H3
+    Previz: Blender
+  sources:
+    minimax-hailuo-3:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
