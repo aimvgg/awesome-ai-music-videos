@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Debut in 52 hours
+artist:
+  x: ceoico
+video:
+  url: https://x.com/ceoico/status/2113584097196998927
+  duration_s: 180
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+  tools:
+    - suno
+  notes: The artist used Opus 5.5 and Suno to make a debut song and video, then released the track on Spotify.
+  sources:
+    suno:
+      from: post
+    claude-opus-5-5:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

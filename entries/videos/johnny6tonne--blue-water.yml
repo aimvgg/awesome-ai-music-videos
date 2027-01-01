@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Blue water
+artist:
+  x: Johnny6tonne
+video:
+  url: https://x.com/Johnny6tonne/status/2116762750265512376
+  duration_s: 32
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  tools:
+    - suno
+  notes: Johnny 6tonne made this 32-second video with Grok Imagine and Suno.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

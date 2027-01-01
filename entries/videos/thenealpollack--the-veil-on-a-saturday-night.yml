@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Veil on a Saturday night
+artist:
+  x: thenealpollack
+video:
+  url: https://x.com/thenealpollack/status/2114352959715000736
+  duration_s: 180
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  notes: Neal Pollack used Slop Cannon for this performance by The Veil.
+  sources:
+    slop-cannon:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

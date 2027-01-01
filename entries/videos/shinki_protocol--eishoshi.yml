@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 詠唱師
+artist:
+  x: Shinki_Protocol
+video:
+  url: https://x.com/Shinki_Protocol/status/2117626679007064340
+  duration_s: 179
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist entered this video in AI Music Video Wave 2026 with an original character.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

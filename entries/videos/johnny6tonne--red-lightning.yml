@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Red lightning
+artist:
+  x: Johnny6tonne
+video:
+  url: https://x.com/Johnny6tonne/status/2115723861606154692
+  duration_s: 25
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Johnny 6tonne generated the 25-second video in Grok Imagine and tagged Suno.
+  sources:
+    grok-imagine:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

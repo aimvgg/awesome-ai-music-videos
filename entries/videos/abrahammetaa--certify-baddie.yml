@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Certify baddie
+artist:
+  x: Abrahammetaa
+video:
+  url: https://x.com/Abrahammetaa/status/2113248100961665373
+  duration_s: 17
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

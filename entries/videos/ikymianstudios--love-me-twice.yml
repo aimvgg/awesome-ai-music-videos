@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Love Me Twice
+artist:
+  x: ikymianstudios
+video:
+  url: https://x.com/ikymianstudios/status/2113495572921327768
+  duration_s: 79
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - oiioii
+  notes: The artist made this video in OiiOii.
+  sources:
+    oiioii:
+      from: post
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

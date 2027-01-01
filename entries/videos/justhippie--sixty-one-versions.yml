@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sixty-one versions
+artist:
+  x: JustHippie
+video:
+  url: https://x.com/JustHippie/status/2113028369897980213
+  duration_s: 42
+  aspect: 1:1
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Dawn de Brantes went through 61 versions on her first AI song and video. She describes hearing Suno sing her song for the first time.
+  sources:
+    suno:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

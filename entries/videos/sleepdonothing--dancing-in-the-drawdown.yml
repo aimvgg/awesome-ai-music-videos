@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dancing in the Drawdown
+artist:
+  x: SleepDoNothing
+video:
+  url: https://x.com/SleepDoNothing/status/2114537838536794323
+  duration_s: 247
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist used Grok Bot for the video after making a song about a market downturn in Suno.
+  sources:
+    suno:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

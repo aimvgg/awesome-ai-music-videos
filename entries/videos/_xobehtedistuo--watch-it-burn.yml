@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Watch It Burn
+artist:
+  x: _xobehtedistuO
+video:
+  url: https://x.com/_xobehtedistuO/status/2116384390435467678
+  duration_s: 191
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist shared an updated full cut and tagged Suno.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

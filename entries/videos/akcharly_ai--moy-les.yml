@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Moy Les (My Forest)
+artist:
+  x: akcharly_ai
+video:
+  url: https://x.com/akcharly_ai/status/2115693700617490602
+  duration_s: 30
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Andrew Krivulya made the video for Alesya in ImagineArt. A girl takes a camera into a red forest on Halloween night in 1986.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sloptoberfest bossa nova
+artist:
+  x: lalopenguin
+video:
+  url: https://x.com/lalopenguin/status/2113752699493892452
+  duration_s: 179
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  notes: The artist made this bossa nova entry for Sloptoberfest with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

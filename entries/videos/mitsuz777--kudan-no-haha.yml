@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A new setting for old lyrics
+artist:
+  x: mitsuz777
+video:
+  url: https://x.com/mitsuz777/status/2113889492100923419
+  duration_s: 160
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist reused lyrics from an earlier song and took inspiration from a short story by Sakyo Komatsu.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

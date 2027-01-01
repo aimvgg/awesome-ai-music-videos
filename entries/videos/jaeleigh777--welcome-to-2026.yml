@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Welcome to 2026
+artist:
+  x: JAELEIGH777
+video:
+  url: https://x.com/JAELEIGH777/status/2116388384822472751
+  duration_s: 156
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist made an AI song and video for a YouTube project and tagged OpenArt and Suno.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

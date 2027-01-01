@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Falling petals
+artist:
+  x: ViralRushX
+video:
+  url: https://x.com/ViralRushX/status/2119060045958910175
+  duration_s: 60
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - suno
+  notes: The artist made the song and video in a few hours with Suno and Grok Bot.
+  sources:
+    suno:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

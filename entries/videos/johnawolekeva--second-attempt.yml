@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Second attempt
+artist:
+  x: JohnawolekeVA
+video:
+  url: https://x.com/JohnawolekeVA/status/2117780577302519894
+  duration_s: 61
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: John Awoleke made his first AI music video on his second try.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

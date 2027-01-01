@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: We Built This Dream (Aesthetic Terror)
+artist:
+  x: Emiegie
+video:
+  url: https://x.com/Emiegie/status/2118248955196965220
+  duration_s: 204
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

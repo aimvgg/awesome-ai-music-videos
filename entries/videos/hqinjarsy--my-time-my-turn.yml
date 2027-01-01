@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: My time. My turn. My own way home.
+artist:
+  x: hqinjarsy
+video:
+  url: https://x.com/hqinjarsy/status/2114816312203784524
+  duration_s: 178
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: hybrid
+  models:
+    - unknown
+  notes: Nari, Rin and Sena form a fictional pop group. The team used AI for music, vocals and visuals and handled direction and editing themselves.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

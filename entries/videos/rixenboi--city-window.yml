@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: City window
+artist:
+  x: Rixenboi
+video:
+  url: https://x.com/Rixenboi/status/2113016719228731546
+  duration_s: 88
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist made the video with Flow.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

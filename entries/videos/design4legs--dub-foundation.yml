@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dub Foundation
+artist:
+  x: design4legs
+video:
+  url: https://x.com/design4legs/status/2121213377813106946
+  duration_s: 129
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist made the video with Muse and tagged Suno.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

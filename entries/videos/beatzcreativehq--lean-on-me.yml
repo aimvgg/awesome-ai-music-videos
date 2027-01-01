@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lean on Me
+artist:
+  x: BeatzCreativeHQ
+video:
+  url: https://x.com/BeatzCreativeHQ/status/2113239263177289895
+  duration_s: 186
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Beatz Creative’s tenth AI music video pairs UK garage with a song about friendship.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

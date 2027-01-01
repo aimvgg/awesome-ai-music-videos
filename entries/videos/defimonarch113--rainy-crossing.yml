@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rainy crossing
+artist:
+  x: defimonarch113
+video:
+  url: https://x.com/defimonarch113/status/2117246314794651959
+  duration_s: 128
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

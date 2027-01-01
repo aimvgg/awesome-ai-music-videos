@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WELCOME TO RAIЯA WORLD
+artist:
+  x: raira_metal_ai
+video:
+  url: https://x.com/raira_metal_ai/status/2117468130788429870
+  duration_s: 180
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

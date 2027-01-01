@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Take Me Down, Down to MAGA Town!
+artist:
+  x: ZingoElGringo
+video:
+  url: https://x.com/ZingoElGringo/status/2114089395972411695
+  duration_s: 261
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - chatgpt
+  notes: The artist combined AI animation and help from ChatGPT for a political satire.
+  sources:
+    chatgpt:
+      from: post
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

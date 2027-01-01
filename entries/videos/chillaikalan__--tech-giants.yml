@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tech giants
+artist:
+  x: ChillaiKalan__
+video:
+  url: https://x.com/ChillaiKalan__/status/2113528194984997267
+  duration_s: 19
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist used Pollo AI for this short music video.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

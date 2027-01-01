@@ -1,0 +1,49 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Patch Before Midnight
+artist:
+  x: gustavosalami
+video:
+  url: https://x.com/gustavosalami/status/2113903752130277590
+  duration_s: 209
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - seedance-2-5
+  tools:
+    - magnific
+  notes: Claudia sings a dark electropop song about a PHP security update. Gustavo Salami dances in the choruses.
+  sources:
+    magnific:
+      from: post
+    seedance-2-5:
+      from: post
+    suno:
+      from: post
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: song
+      did: Made the song in Suno.
+      tool: suno
+      source: https://x.com/gustavosalami/status/2113903752130277590
+    - part: motion
+      did: Generated shots with Seedance 2.5 through Magnific.
+      tool: magnific
+      model: seedance-2-5
+      source: https://x.com/gustavosalami/status/2113903752130277590
+    - part: lip-sync
+      did: Used the same workflow for lip sync and the heads-up display.
+      source: https://x.com/gustavosalami/status/2113903752130277590

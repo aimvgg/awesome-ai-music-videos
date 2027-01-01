@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Grand Canyon violin
+artist:
+  x: maniaclove4649
+video:
+  url: https://x.com/maniaclove4649/status/2116045117383647515
+  duration_s: 39
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist submitted this Grand Canyon video to AI Music Video Wave 2026.
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

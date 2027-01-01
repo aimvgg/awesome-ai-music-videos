@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Outside the Frame
+artist:
+  x: _xobehtedistuO
+video:
+  url: https://x.com/_xobehtedistuO/status/2116381865657459192
+  duration_s: 230
+  aspect: other
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist tags Suno on this R&B video.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false

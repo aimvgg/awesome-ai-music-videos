@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Empty room
+artist:
+  x: dy2dx3
+video:
+  url: https://x.com/dy2dx3/status/2116964303161245844
+  duration_s: 228
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - suno
+  notes: The artist paired Grok and Suno for the video.
+  sources:
+    suno:
+      from: post
+inferred:
+  - title
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
