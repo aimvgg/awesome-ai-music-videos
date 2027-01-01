@@ -10,8 +10,12 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [midjourney-image, seedance-2-0]
+  models: [midjourney-image, seedance-2-0, gpt-image]
   generators: [midjourney, topview]
+  agent: claude-code
+  sources:
+    gpt-image: { from: post }
+    claude-code: { from: post }
   notes: "楽曲は作詞を含めオリジナルでSunoを使用。映像はTopviewのSeedance 2.0、キャラクターはMidjourney nijiで制作。"
 kind: [music-video]
 tags: [original-song]

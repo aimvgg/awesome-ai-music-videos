@@ -12,6 +12,9 @@ made_with:
   method: "generative"
   models: [seedance-2-5, minimax-hailuo-3]
   generators: [chatgpt]
+  tools: [premiere-pro]
+  sources:
+    premiere-pro: { from: post }
   notes: "監督・映像制作・音楽はJii Zhang（張 時偉）。音楽はSuno、画像はniji・journey、動画はSeedance 2.5とMiniMax H3、制作補助はChatGPT、編集はPremiere Pro。"
 kind: [music-video]
 tags: []

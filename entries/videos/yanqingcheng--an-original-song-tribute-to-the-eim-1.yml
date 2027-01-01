@@ -11,10 +11,17 @@ video:
 made_with:
   method: "hybrid"
   models: [unknown]
+  sources:
+    code: { from: post }
   notes: "The team scored the song in Python using instrument samples and DiffSinger. They animated the video in code from AI-generated keyframes."
 kind: [music-video]
 tags: [original-song, ai-themed, long-agent-run, multi-agent]
 rating: "general"
+audio:
+  tracks:
+    - role: music
+      generator: code
+      code_engine: Python with open instrument samples and DiffSinger
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

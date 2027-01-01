@@ -12,7 +12,9 @@ made_with:
   method: "generative"
   models: [seedance-2-5]
   generators: [capcut-dreamina, magnific]
-  tools: [capcut, topaz]
+  tools: [capcut, topaz, suno]
+  sources:
+    suno: { from: post }
   notes: "Shikoba wrote the song and directed and edited the video. Magnific for references, Dreamina Seedance 2.5 for performance and lip-sync, Suno for music assistance, Topaz for upscaling and CapCut for post-production."
 kind: [music-video]
 tags: [original-song]

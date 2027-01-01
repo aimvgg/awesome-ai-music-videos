@@ -10,7 +10,9 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [claude-opus-5-5]
+  sources:
+    claude-opus-5-5: { from: post }
   notes: "New song generated with Suno, with lyrics written for the film. Shots redone locally with LTX-2.5 on an M5 with 24 GB of memory."
 kind: [music-video]
 tags: [original-song]

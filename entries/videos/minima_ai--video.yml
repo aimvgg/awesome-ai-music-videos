@@ -12,6 +12,8 @@ made_with:
   method: "generative"
   models: [minimax-hailuo-3]
   generators: [hailuo-app, topview]
+  sources:
+    suno-v6: { from: post }
   notes: "映像はTopview、MiniMax H3、Hailuo、楽曲はSUNO V6 WildとSUNO STUDIOを使用。"
 kind: [music-video]
 tags: []
@@ -21,6 +23,7 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+      models: [suno-v6]
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

@@ -10,8 +10,15 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [minimax-hailuo-3, claude-opus-5-5]
   generators: [az8]
+  tools: [effectcraft]
+  agent: claude-code
+  sources:
+    minimax-hailuo-3: { from: post }
+    claude-opus-5-5: { from: post }
+    effectcraft: { from: post }
+    claude-code: { from: post }
   notes: "MUSEを司令塔に、Suno MCP経由で音楽を生成。BPM140のKawaii BASS系ダンスポップのテイクを延長・結合して45秒に。映像はAZ8 CLIを使用。"
 kind: [music-video]
 tags: [original-song]

@@ -12,6 +12,9 @@ made_with:
   method: "hybrid"
   models: [seedance-2-5]
   tools: [blender]
+  agent: codex
+  sources:
+    codex: { from: post }
   notes: "CodexやCloudeCodeで絵コンテを作成し、BlenderとDepthで構図とカメラを検証。Seedance 2.5で生成した素材から表情や演奏の瞬間を選び、音楽に合わせて編集。専用LUTを作成しカラグレ処理。"
 kind: [music-video]
 tags: []

@@ -12,6 +12,9 @@ made_with:
   method: "generative"
   models: [grok-imagine]
   generators: [grok-app]
+  frameworks: [javascript]
+  sources:
+    javascript: { from: post }
   notes: "Lyrics and song design by DeepSeek, music by Suno. Gemini Helium and DeepSeek for story and prompts, Grok Imagine Image 2.0 and Video 1.5, Muse Video 2 for lip sync, Clipchamp and custom JavaScript CLI for post."
 kind: [music-video]
 tags: [original-song]

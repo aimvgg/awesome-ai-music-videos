@@ -10,7 +10,9 @@ video:
   aspect: "other"
 made_with:
   method: "code-rendered"
-  models: [unknown]
+  models: [claude]
+  sources:
+    claude: { from: post }
   notes: "The artist made the track with Suno and asked Claude to animate puppets in a cartoon style."
 kind: [music-video]
 tags: [cartoon]
@@ -20,6 +22,9 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+prompt:
+  shared: partial
+  text: "music video featuring puppets and scene transitions in an original cartoon style."
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

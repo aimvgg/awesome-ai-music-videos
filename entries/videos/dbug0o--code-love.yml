@@ -18,6 +18,7 @@ made_with:
   tools: [capcut]
   notes: Voice by the artist, lyrics by the artist and Grok, video from Grok Imagine edited in CapCut, instrumental by the artist, Grok and Suno.
   sources:
+    grok: { from: post }
     suno:
       from: post
 audio:
@@ -31,6 +32,9 @@ audio:
       role: music
       source: generated
       generator: suno
+      parts:
+        - { part: lyrics, model: grok }
+        - { part: instrumental, model: grok }
 prompt:
   shared: none
 process:

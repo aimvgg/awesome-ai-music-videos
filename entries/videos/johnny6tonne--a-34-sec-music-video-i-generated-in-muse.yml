@@ -11,6 +11,9 @@ video:
 made_with:
   method: "generative"
   models: [unknown]
+  tools: [suno]
+  sources:
+    suno: { from: post }
   notes: "Made with Muse and Suno."
 kind: [music-video]
 tags: []

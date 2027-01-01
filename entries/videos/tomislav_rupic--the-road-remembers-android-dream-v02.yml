@@ -11,6 +11,9 @@ video:
 made_with:
   method: "generative"
   models: [unknown]
+  agent: codex
+  sources:
+    codex: { from: post }
   notes: "Reworked an analog jam recorded with his son into a new track with Suno. Codex used his ALi-Imagine MCP and DaVinci Resolve plugin to build the video."
 kind: [music-video]
 tags: [original-song]

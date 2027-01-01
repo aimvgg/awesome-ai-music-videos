@@ -11,6 +11,9 @@ video:
 made_with:
   method: "code-rendered"
   models: [claude-opus-5-5]
+  frameworks: [threejs]
+  sources:
+    threejs: { from: post }
   notes: "用 Claude Opus 5.5 编写 three.js 代码，逐帧渲染。"
 kind: [music-video]
 tags: []

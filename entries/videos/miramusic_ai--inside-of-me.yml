@@ -10,8 +10,13 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [seedance-2-0, seedance-2-5]
   tools: [midjourney]
+  agent: claude-code
+  sources:
+    seedance-2-0: { from: post }
+    seedance-2-5: { from: post }
+    claude-code: { from: post }
   notes: "作詞はMiraMusic、楽曲はSUNO、画像はMidjourney、動画はPolloAIのSeedance 2.0と2.5、編集はClaude Code。"
 kind: [music-video]
 tags: []

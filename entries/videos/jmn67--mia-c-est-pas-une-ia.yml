@@ -11,6 +11,9 @@ video:
 made_with:
   method: "generative"
   models: [unknown]
+  agent: claude-code
+  sources:
+    claude-code: { from: post }
   notes: "Musique, voix, images et vidéo générées intégralement en local sur Mac. Sous-titres en anglais."
 kind: [music-video]
 tags: [original-song]

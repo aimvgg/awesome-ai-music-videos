@@ -16,6 +16,7 @@ made_with:
   models: [claude-opus-5-5, gpt-4-5]
   notes: "Song made over a year earlier: lyrics by GPT-4.5, music by Suno v4; the video was re-made with Opus 5.5."
   sources:
+    gpt-4-5: { from: post }
     claude-opus-5-5:
       from: post
     suno:
@@ -28,6 +29,8 @@ audio:
       role: music
       source: generated
       generator: suno
+      parts:
+        - { part: lyrics, model: gpt-4-5 }
       models: [suno-v4]
       url: https://www.youtube.com/watch?v=IYt5CJY3QRA
 prompt:

@@ -10,7 +10,9 @@ video:
   aspect: "16:9"
 made_with:
   method: "hybrid"
-  models: [unknown]
+  models: [minimax-hailuo-3]
+  sources:
+    minimax-hailuo-3: { from: post }
   notes: "Shots were made with MiniMax H3. The artist separated characters and objects into layers, added glitch effects and composited the lyrics and titles into the scenes."
 kind: [music-video]
 tags: []

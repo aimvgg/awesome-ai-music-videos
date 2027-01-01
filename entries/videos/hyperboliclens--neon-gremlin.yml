@@ -11,6 +11,9 @@ video:
 made_with:
   method: "generative"
   models: [unknown]
+  generators: [slop-cannon]
+  sources:
+    slop-cannon: { from: post }
 kind: [music-video]
 tags: []
 rating: "general"

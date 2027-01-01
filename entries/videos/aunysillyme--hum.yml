@@ -11,6 +11,9 @@ video:
 made_with:
   method: "generative"
   models: [gpt-image, grok, veo]
+  agent: codex
+  sources:
+    codex: { from: post }
   notes: "From my album Flatline. Made with Codex, GPT Terra 6.1, GPT Image 2.6, Google Flow Veo 3.1 Fast and Tesseract (GPT plugin). Music by Suno and Grok Bot."
 kind: [music-video]
 tags: [original-song]

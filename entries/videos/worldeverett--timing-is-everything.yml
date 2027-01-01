@@ -13,6 +13,8 @@ made_with:
   models: [midjourney-image, midjourney-v8-2, seedance-2-5]
   generators: [midjourney]
   tools: [capcut]
+  sources:
+    suno-v6: { from: post }
   notes: "Music by Suno V6. Hero images generated in Midjourney V8.2 and used as references in Seedance 2.5 on Runway. Video extended for smoother transitions and edited in CapCut."
 kind: [music-video]
 tags: [original-song]
@@ -22,6 +24,7 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+      models: [suno-v6]
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

@@ -10,7 +10,13 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [minimax-hailuo-3, wan-3-0]
+  tools: [premiere-pro, after-effects]
+  sources:
+    minimax-hailuo-3: { from: post }
+    wan-3-0: { from: post }
+    premiere-pro: { from: post }
+    after-effects: { from: post }
   notes: "歌手はAIシンガーのMAKINA。楽曲はSunoで制作。"
 kind: [music-video]
 tags: []

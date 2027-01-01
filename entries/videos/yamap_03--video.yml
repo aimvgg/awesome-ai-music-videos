@@ -11,6 +11,8 @@ video:
 made_with:
   method: "generative"
   models: [seedance-2-5]
+  sources:
+    suno-v6: { from: post }
   notes: "楽曲はSuno v6、映像はSeedance 2.5で制作。"
 kind: [music-video]
 tags: []
@@ -20,6 +22,7 @@ audio:
     - role: "music"
       source: "generated"
       generator: "suno"
+      models: [suno-v6]
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
