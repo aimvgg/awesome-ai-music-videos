@@ -38,7 +38,8 @@ audio:
       role: music
       source: licensed
 prompt:
-  shared: none
+  shared: partial
+  text: "can you create a new project with the title Evangelion that uses the same premise, but uses a song [Name of Song] from my desktop? Please all the interface needs to match this Google Search with Evangelion UI for the reactivity: [Google Search]. Add 10-15 different visualizations"
 process:
   steps:
     - part: beat-map

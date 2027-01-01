@@ -25,3 +25,11 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+process:
+  steps:
+    - part: stills
+      did: The visual world was created in Grok, with images inspected and corrected before being animated.
+      source: https://x.com/shortsbydaryl/status/2116863044516999519
+    - part: edit
+      did: The cuts followed detected musical accents rather than a fixed timer.
+      source: https://x.com/shortsbydaryl/status/2116922364294484418

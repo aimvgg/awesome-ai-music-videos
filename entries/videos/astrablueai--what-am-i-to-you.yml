@@ -10,7 +10,11 @@ video:
   aspect: "16:9"
 made_with:
   method: generative
-  models: [unknown]
+  models: [claude]
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/AstrablueAI/status/2114018141051515075
 kind: [music-video]
 tags: [uncertain]
 inferred: [made_with.method]

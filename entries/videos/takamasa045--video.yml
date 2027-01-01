@@ -13,6 +13,10 @@ made_with:
   models: [unknown]
   generators: [pixverse]
   notes: "自身の記事をもとに作曲。CodexからPixVerseのProDPを操作して映像を制作。工房のキャラクターに加え、Muse、Grok Bot、dotsも登場。"
+  agent: codex
+  sources:
+    codex:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

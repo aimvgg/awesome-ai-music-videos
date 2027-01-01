@@ -11,6 +11,14 @@ video:
 made_with:
   method: "hybrid"
   models: [unknown]
+  tools: [after-effects, premiere-pro]
+  sources:
+    after-effects:
+      from: reply
+      url: https://x.com/100xMart/status/2119021159367008286
+    premiere-pro:
+      from: reply
+      url: https://x.com/100xMart/status/2119021159367008286
 kind: [music-video]
 tags: [original-song]
 rating: "general"

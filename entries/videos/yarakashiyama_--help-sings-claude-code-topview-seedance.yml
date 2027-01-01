@@ -33,7 +33,8 @@ audio:
       generator: topview
       models: [seedance-2-5]
 prompt:
-  shared: none
+  shared: partial
+  text: ヘルプが歌うMV作って
 evidence: artist-post
 i_am_the_artist: false
 status: listed

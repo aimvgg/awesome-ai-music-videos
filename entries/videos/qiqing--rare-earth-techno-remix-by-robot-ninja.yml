@@ -43,7 +43,8 @@ audio:
       source: generated
       generator: suno
 prompt:
-  shared: none
+  shared: partial
+  text: you have plenty of credits and access to the whole buffet. Have at it bro.
 process:
   steps:
     - part: song

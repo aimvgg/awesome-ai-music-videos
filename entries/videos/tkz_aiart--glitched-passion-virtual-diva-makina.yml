@@ -27,6 +27,11 @@ made_with:
       from: post
     suno:
       from: post
+    codex:
+      from: post
+    chatgpt:
+      from: post
+  agent: codex
 audio:
   tracks:
     - title: Glitched Passion
@@ -34,6 +39,9 @@ audio:
       role: vocals
       source: generated
       generator: suno
+      parts:
+        - part: lyrics
+          tool: chatgpt
 prompt:
   shared: none
 evidence: artist-post

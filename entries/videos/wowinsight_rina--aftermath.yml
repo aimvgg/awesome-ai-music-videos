@@ -13,6 +13,10 @@ made_with:
   models: [unknown]
   generators: [chatgpt, higgsfield]
   notes: "Created with ChatGPT, Codex, Gemini 4 and Higgsfield, featuring LUNA."
+  agent: codex
+  sources:
+    codex:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"

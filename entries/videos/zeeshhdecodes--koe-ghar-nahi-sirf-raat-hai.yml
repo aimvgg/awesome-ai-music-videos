@@ -13,15 +13,30 @@ made_with:
   models: [claude, grok]
   tools: [grok-app]
   notes: "Composition and lyrics with Claude, song generated with Suno V6. The full night concert video was generated from a single prompt in Grok."
+  sources:
+    suno-v6:
+      from: post
+    claude:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"
 audio:
   tracks:
-    - role: "music"
-      source: "generated"
-      generator: "suno"
+    - role: music
+      source: generated
+      generator: suno
+      models:
+        - suno-v6
+      parts:
+        - part: composition
+          model: claude
+        - part: lyrics
+          model: claude
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+prompt:
+  shared: partial
+  text: strings, two voices, a stone amphitheatre under the moon, a crowd holding phone lights like candles.

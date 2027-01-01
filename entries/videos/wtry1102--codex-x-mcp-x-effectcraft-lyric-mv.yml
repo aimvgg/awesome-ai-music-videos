@@ -18,8 +18,14 @@ made_with:
   generators: [effectcraft]
   notes: Codex with Astra drove EffectCraft (After Effects-compatible app in ArtCraft) over MCP from a character sheet, video footage and an MP3; text and keyframes stay editable.
 prompt:
-  shared: none
+  shared: partial
 unknown: [audio.tracks]
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  prompts:
+    - stage: Typography revision
+      text: もっとポップに
+    - stage: Typography revision
+      text: 余白を生かして

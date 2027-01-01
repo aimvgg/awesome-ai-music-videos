@@ -13,7 +13,7 @@ tags: [original-song, uncertain]
 rating: general
 made_with:
   method: generative
-  models: [unknown]
+  models: [midjourney-image]
   generators: [slop-cannon, midjourney]
   notes: The artist's own song plus a few Midjourney reference images; the Slop Cannon agent made and stitched the clips. Cost about $30.
   sources:
@@ -21,6 +21,9 @@ made_with:
       from: reply
       url: https://x.com/StonedApe/status/2108540249035121076
     midjourney:
+      from: reply
+      url: https://x.com/StonedApe/status/2108557420347940935
+    midjourney-image:
       from: reply
       url: https://x.com/StonedApe/status/2108557420347940935
 audio:

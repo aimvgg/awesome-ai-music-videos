@@ -26,7 +26,8 @@ audio:
       source: generated
       generator: suno
 prompt:
-  shared: none
+  shared: partial
+  text: make it dynamic
 evidence: artist-post
 i_am_the_artist: false
 status: listed

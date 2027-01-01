@@ -13,6 +13,10 @@ made_with:
   models: [unknown]
   generators: [slop-cannon]
   notes: "Made my own song and animated the entire video in Slop Cannon using prompts, without text or transition effects."
+  sources:
+    suno:
+      from: reply
+      url: https://x.com/ViceLitty/status/2113405693869097391
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -20,3 +24,8 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno

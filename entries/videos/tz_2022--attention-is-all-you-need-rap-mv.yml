@@ -25,7 +25,8 @@ audio:
       source: generated
       generator: code
 prompt:
-  shared: none
+  shared: partial
+  text: 为 Attention is all you need 论文做一个说唱风格的 MV 吧，英文唱词，中英双语字幕
 evidence: artist-post
 i_am_the_artist: false
 status: listed

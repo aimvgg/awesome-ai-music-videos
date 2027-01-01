@@ -10,8 +10,16 @@ video:
   aspect: "16:9"
 made_with:
   method: "code-rendered"
-  models: [unknown]
+  models: [claude-opus-5-5]
   notes: "AIとの対話でコードを作成し、WebGL2のGLSLシェーダーと文字描画プログラムで全フレームを描画。AI生成の楽曲と架空言語の歌詞を使用。aratamaが演出、構想、音声解析、マスタリング、編集を担当。全454拍を実測して映像を同期。"
+  sources:
+    claude-opus-5-5:
+      from: post
+    webgl-shaders:
+      from: post
+    suno:
+      from: post
+  frameworks: [webgl-shaders]
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -19,3 +27,8 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno

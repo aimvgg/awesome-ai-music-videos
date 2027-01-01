@@ -17,7 +17,7 @@ made_with:
   models: [claude-opus-5-5]
   frameworks: [threejs]
   repos: [okazaky/claude-skill-lyric-mv-3d]
-  tools: [demucs, whisper]
+  tools: [demucs, whisper, ffmpeg]
   notes: 50s vertical lyric MV in three.js, written by Claude Code on the pdoom-video engine; Suno song, stems with Demucs, lyrics aligned with mlx_whisper.
   sources:
     claude-code:
@@ -25,6 +25,8 @@ made_with:
     claude-opus-5-5:
       from: post
     suno:
+      from: post
+    ffmpeg:
       from: post
 audio:
   tracks:
@@ -34,7 +36,7 @@ audio:
       source: generated
       generator: suno
 prompt:
-  shared: none
+  shared: partial
 process:
   guide: [https://youtu.be/gA4FI7OGzxs]
   steps:
@@ -88,6 +90,15 @@ process:
         動画（MVと解説・4分31秒）はYouTubeに置いています。
         https://youtu.be/gA4FI7OGzxs
       url: https://x.com/okazaky/status/2108183239668224105
+  prompts:
+    - stage: Motion revision
+      text: もっと動きが欲しい
+    - stage: Motion revision
+      text: 0:28までは前のほうがいい
+    - stage: Motion revision
+      text: 音の変わり目（0:15と0:28）に映像の変わり目が欲しい
+    - stage: Motion revision
+      text: 若干ずれてる
 source_repo: https://github.com/okazaky/claude-skill-lyric-mv-3d
 evidence: source-repo
 i_am_the_artist: false

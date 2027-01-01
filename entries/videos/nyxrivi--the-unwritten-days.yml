@@ -10,8 +10,11 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [claude]
   notes: "RIVI NYX wrote the lyrics and directed the concept. Kai made the video with help from Claude. Suno provided the music, arrangement and vocals."
+  sources:
+    claude:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

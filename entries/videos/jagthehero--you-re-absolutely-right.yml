@@ -10,8 +10,14 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [claude]
+  models: [claude, wan]
   notes: "Claude wrote the diss track and edited the video. Song by Suno, art by Codex and animation by Wan. Featuring Claude-chan vs GP-Tan."
+  agent: codex
+  sources:
+    codex:
+      from: post
+    wan:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

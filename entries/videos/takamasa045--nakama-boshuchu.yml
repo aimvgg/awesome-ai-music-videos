@@ -11,8 +11,18 @@ made_with:
   method: generative
   models: [unknown]
   notes: "Grok Botで制作。キャラクターはGrok Image、動きはGrok Videoを使用。"
+  tools: [whisper]
+  sources:
+    whisper:
+      from: reply
+      url: https://x.com/takamasa045/status/2113227814774464746
 kind: [music-video]
 rating: general
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  steps:
+    - part: beat-map
+      did: Grok Botが曲から歌声だけを取り出して、Whisper（文字起こしのAI）で「どの言葉が何秒に歌われているか」を拾い、歌詞を1文字ずつ歌声に合わせてくれています。
+      source: https://x.com/takamasa045/status/2113227814774464746

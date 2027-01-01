@@ -10,8 +10,16 @@ video:
   aspect: "16:9"
 made_with:
   method: "hybrid"
-  models: [kling, seedance-2-5, minimax-hailuo-3, claude-opus-5-5]
+  models: [seedance-2-5, minimax-hailuo-3, claude-opus-5-5, kling-4-0]
   notes: "Opus 5.5とThree.jsで3Dプリビズを制作し、カメラ軌道を固定。Seedance 2.5、Kling 4、MiniMax H3、Museで映像生成。Fimoraで編集し、独自のPythonスクリプトで色合わせ、手持ち揺れ合成、ビート同期検品。音響は8ステム分離、カスタムDSP処理、マスタリング。"
+  sources:
+    kling-4-0:
+      from: post
+    threejs:
+      from: post
+    python:
+      from: post
+  frameworks: [threejs, python]
 kind: [music-video]
 tags: []
 rating: "general"

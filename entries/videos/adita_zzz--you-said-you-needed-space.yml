@@ -12,6 +12,10 @@ made_with:
   method: "code-rendered"
   models: [claude-fable-5-1]
   notes: "Written by adita_zzz from Earth’s perspective. Music made with Suno. Video built with Claude Fable 5.1 and Codex Astra."
+  agent: codex
+  sources:
+    codex:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

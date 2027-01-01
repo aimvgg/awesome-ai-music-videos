@@ -10,8 +10,11 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [claude]
   notes: "The artist made the video with Claude for a Suno song from a daily news bot."
+  sources:
+    claude:
+      from: post
 kind: [music-video]
 tags: [ai-themed]
 rating: "general"

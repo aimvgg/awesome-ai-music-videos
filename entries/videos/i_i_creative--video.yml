@@ -12,6 +12,10 @@ made_with:
   method: "code-rendered"
   models: [unknown]
   notes: "作詞はi_i_、作曲はi_i_とSuno、編曲はSuno。映像制作はCodex（Astra 6.3）。"
+  agent: codex
+  sources:
+    codex:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"

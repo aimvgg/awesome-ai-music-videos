@@ -13,14 +13,19 @@ made_with:
   models: [claude-opus-5-5, gpt-image-2-5, midjourney-image, seedance-2-5]
   generators: [midjourney]
   notes: "作詞は本人、楽曲はSuno v6、動画はSeedance 2.5、編集はClaude Opus 5.5、画像はMidjourneyとGPT Image 2.5。"
+  sources:
+    suno-v6:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"
 audio:
   tracks:
-    - role: "music"
-      source: "generated"
-      generator: "suno"
+    - role: music
+      source: generated
+      generator: suno
+      models:
+        - suno-v6
 evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"

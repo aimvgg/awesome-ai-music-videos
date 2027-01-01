@@ -12,6 +12,12 @@ made_with:
   method: "generative"
   models: [grok-imagine]
   notes: "Featuring Natasha. Original song and lyrics made in MiniMax. Visuals with Grok Imagine, hook lip-synced with ElevenLabs and cuts synced to the beat."
+  tools: [elevenlabs]
+  sources:
+    elevenlabs:
+      from: post
+    minimax-music:
+      from: post
 kind: [music-video]
 tags: [original-song]
 rating: "general"
@@ -19,3 +25,8 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: minimax-music

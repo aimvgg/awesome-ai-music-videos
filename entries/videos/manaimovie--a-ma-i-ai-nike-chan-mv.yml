@@ -26,6 +26,9 @@ made_with:
       from: post
     suno-v6:
       from: post
+    codex:
+      from: post
+  agent: codex
 audio:
   tracks:
     - title: A-MA-I

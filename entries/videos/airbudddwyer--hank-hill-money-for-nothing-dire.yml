@@ -14,7 +14,7 @@ rating: general
 made_with:
   method: generative
   models: [claude]
-  generators: [slop-cannon]
+  generators: [slop-cannon, chatgpt]
   notes: Claude drove Slop Cannon to remake the video shot for shot from a YouTube link; ChatGPT generated character assets; about an hour.
   sources:
     claude:
@@ -22,6 +22,9 @@ made_with:
       url: https://x.com/AirBuddDwyer/status/2103451973986963880
     slop-cannon:
       from: post
+    chatgpt:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2103451973986963880
 audio:
   tracks:
     - title: Money for Nothing
@@ -29,7 +32,7 @@ audio:
       role: vocals
       source: generated
 prompt:
-  shared: none
+  shared: partial
 process:
   answers:
     - a: |-
@@ -41,6 +44,9 @@ process:
       url: https://x.com/AirBuddDwyer/status/2103451973986963880
     - a: And if that wasn't clear I used the slop cannon (https://slop.cc) but I made Claude do it. It literally just did everything for me in the background (and asked me to confirm the part that costs money).
       url: https://x.com/AirBuddDwyer/status/2103452756384371090
+  prompts:
+    - stage: Character asset example
+      text: Dale but he looks like the tall guy from Money for Nothing video
 evidence: artist-post
 i_am_the_artist: false
 status: listed

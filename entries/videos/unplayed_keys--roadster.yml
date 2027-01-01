@@ -13,9 +13,16 @@ made_with:
   models: [grok-imagine]
   notes: "Unplayed Keys mixed Tesla and SpaceX footage with Grok Imagine artwork."
   sources:
-    grok-imagine: { from: post }
+    grok-imagine: {from: post}
+    suno:
+      from: post
 kind: [music-video]
 rating: general
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno

@@ -13,13 +13,16 @@ tags: [cover-song, parody]
 rating: general
 made_with:
   method: generative
-  models: [unknown]
+  models: [grok]
   generators: [slop-cannon, grok-app]
   tools: [photoshop]
   notes: Slop Cannon edition; Hank Hill voice cover; propane cylinder cast by hand for consistency; late shots use stills made with Grok and Photoshop.
   sources:
     slop-cannon:
       from: post
+    grok:
+      from: reply
+      url: https://x.com/AirBuddDwyer/status/2095605406076706830
 audio:
   tracks:
     - title: My Own Prison

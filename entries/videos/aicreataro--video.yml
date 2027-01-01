@@ -11,8 +11,14 @@ video:
 made_with:
   method: "code-rendered"
   models: [claude-opus-5-5]
-  tools: [blender]
+  tools: [blender, after-effects]
   notes: "楽曲はSuno、書体はモリサワ。Opus 5.5、Blender、Pythonを使い、歌の音節に合わせて文字の動きと書体を制御。After Effectsで歌詞字幕、粒子、ビネットを加え、楽曲と合わせて仕上げた。"
+  frameworks: [python]
+  sources:
+    python:
+      from: post
+    after-effects:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"
@@ -25,3 +31,8 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+process:
+  steps:
+    - part: 3d
+      did: Opus 5.5 wrote Python scripts that build the scenes inside Blender
+      source: https://x.com/aicreataro/status/2115422302720712852

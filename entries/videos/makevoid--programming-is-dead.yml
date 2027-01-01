@@ -33,7 +33,7 @@ audio:
       source: generated
       generator: suno
 prompt:
-  shared: none
+  shared: partial
 process:
   steps:
     - part: stills
@@ -59,6 +59,11 @@ process:
       url: https://x.com/makevoid/status/2107872585946194377
     - a: External Image model + Video Model. Local animations in processing JS and python PIL + OpenCV, VFX with Swift - on my github you can find a skill/plugin for claude that does this all automatically, including automatic storyboarding, video keyframing for video gen, auto review and rendering via ffmpeg.
       url: https://x.com/makevoid/status/2108088626252816582
+  prompts:
+    - stage: Character sheet
+      text: young woman singer
+    - stage: Song
+      text: booming pop rock
 evidence: artist-post
 i_am_the_artist: false
 status: listed

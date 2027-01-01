@@ -12,6 +12,12 @@ made_with:
   method: "generative"
   models: [claude, kling, veo]
   notes: "Made with Claude Code, Kling, Veo and Suno."
+  agent: claude-code
+  sources:
+    claude-code:
+      from: post
+    suno:
+      from: post
 kind: [music-video]
 tags: []
 rating: "general"
@@ -19,3 +25,8 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno

@@ -26,3 +26,14 @@ evidence: "artist-post"
 i_am_the_artist: false
 submitted_by: "zealous1"
 status: "listed"
+process:
+  steps:
+    - part: beat-map
+      did: Gemini analyzed the audio and suggested approximate musical sections.
+      source: https://x.com/shortsbydaryl/status/2115921259511050658
+    - part: stills
+      did: I used that analysis to prepare a visual brief for Grok Imagine Agent, which generated twelve separate roller-rink images.
+      source: https://x.com/shortsbydaryl/status/2115921259511050658
+    - part: edit
+      did: "I downloaded those images and assembled the video in FFmpeg: 45 shots using different crops, slow pans, zooms, cuts and fades"
+      source: https://x.com/shortsbydaryl/status/2115921259511050658

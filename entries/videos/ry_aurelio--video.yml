@@ -10,10 +10,14 @@ video:
   aspect: "16:9"
 made_with:
   method: "generative"
-  models: [unknown]
+  models: [grok]
   generators: [chatgpt]
   tools: [grok-app]
   notes: "作詞・楽曲設計・音響調整・MV制作はChatGPT 6.3 Astra、楽曲生成はSUNO、映像素材の一部はGrok。クリエイティブディレクターは人間RY。"
+  sources:
+    grok:
+      from: reply
+      url: https://x.com/ry_aurelio/status/2137924407360401545
 kind: [music-video]
 tags: [original-song]
 rating: "general"

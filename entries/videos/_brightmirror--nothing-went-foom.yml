@@ -22,7 +22,7 @@ made_with:
       from: reply
       url: https://x.com/_brightmirror/status/2105005910787846497
 prompt:
-  shared: none
+  shared: partial
 process:
   answers:
     - a: |-
@@ -31,6 +31,13 @@ process:
 
         So, without iterating with AI, the writing won't be as good.
       url: https://x.com/_brightmirror/status/2105005910787846497
+  prompts:
+    - stage: Lyric revision
+      text: What could be a better line here?
+    - stage: Lyric revision
+      text: Give 10 variations of this line
+    - stage: Lyric revision
+      text: Do the syllables match?
 inferred: [made_with.method]
 unknown: [audio.tracks]
 evidence: artist-post
