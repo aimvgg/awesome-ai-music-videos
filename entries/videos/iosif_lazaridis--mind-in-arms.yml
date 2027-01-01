@@ -28,3 +28,8 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Iosif Lazaridis worked with Claude Fable 5.2 on the words and music.
+      source: https://www.youtube.com/watch?v=rzsb-OjXeOU

@@ -31,3 +31,13 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: song
+      did: Wrote the lyrics and made the song in Suno.
+      source: https://www.youtube.com/watch?v=UOqY5uDqOQY
+      tool: suno
+    - part: 3d
+      did: Built the café, hoodies, road and ducks in Blender with code from Claude Opus 5.6.
+      source: https://www.youtube.com/watch?v=UOqY5uDqOQY
+      tool: blender

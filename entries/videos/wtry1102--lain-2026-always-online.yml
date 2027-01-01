@@ -1,15 +1,49 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: lain 2026 - ALWAYS ONLINE
-artist: { name: WTRoom, x: wtry1102, youtube: wtry1102 }
-video: { url: https://www.youtube.com/watch?v=6xZCrQPI9UI, duration_s: 127 }
-kind: [ music-video ]
+artist:
+  name: WTRoom
+  x: wtry1102
+  youtube: wtry1102
+video:
+  url: https://www.youtube.com/watch?v=6xZCrQPI9UI
+  duration_s: 127
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ wan-3-0, seedance-2-5, minimax-hailuo-3, suno-v6 ]
-  generators: [ tapnow ]
+  models:
+    - wan-3-0
+    - seedance-2-5
+    - minimax-hailuo-3
+    - suno-v6
+  generators:
+    - tapnow
   notes: WTR reimagines Lain through phone screens and surveillance cameras. WTR used Wan 3.0, Seedance 2.5 and MiniMax H3 in TapNow, made the music in Suno v6 and edited in Filmora.
-  sources: { wan-3-0: { from: post }, seedance-2-5: { from: post }, minimax-hailuo-3: { from: post }, suno-v6: { from: post }, tapnow: { from: post }, suno: { from: post } }
+  sources:
+    wan-3-0:
+      from: post
+    seedance-2-5:
+      from: post
+    minimax-hailuo-3:
+      from: post
+    suno-v6:
+      from: post
+    tapnow:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used Wan 3.0, Seedance 2.5 and MiniMax H3.
+      source: https://www.youtube.com/watch?v=6xZCrQPI9UI
+    - part: edit
+      did: Edited in Filmora.
+      source: https://www.youtube.com/watch?v=6xZCrQPI9UI

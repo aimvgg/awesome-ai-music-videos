@@ -42,3 +42,15 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Generated the video with MiniMax H3 on Higgsfield.
+      source: https://www.youtube.com/watch?v=uaeyKUXRo5g
+      tool: higgsfield
+      model: minimax-hailuo-3
+    - part: edit
+      did: Used Claude Opus 5.5 to operate After Effects.
+      source: https://www.youtube.com/watch?v=uaeyKUXRo5g
+      tool: after-effects
+      model: claude-opus-5-5

@@ -1,15 +1,37 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Morning Hell
-artist: { name: Ben Nash, x: bennash, youtube: BenNash }
-video: { url: https://www.youtube.com/watch?v=e5bD7jx9XxI, duration_s: 45, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=e5bD7jx9XxI
+  duration_s: 45
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: hybrid
-  models: [ unknown ]
-  generators: [ kaiber, pika-labs ]
-  tools: [ capcut ]
+  models:
+    - unknown
+  generators:
+    - kaiber
+    - pika-labs
+  tools:
+    - capcut
   notes: Ben Nash combined green-screen footage of himself with Pika, Runway Gen-2, Kaiber and CapCut. He credits Stability Audio for the music.
-  sources: { kaiber: { from: post }, pika-labs: { from: post }, capcut: { from: post } }
+  sources:
+    kaiber:
+      from: post
+    pika-labs:
+      from: post
+    capcut:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: edit
+      did: Combined green-screen footage of the artist with material made in Pika, Runway Gen-2 and Kaiber.
+      source: https://www.youtube.com/watch?v=e5bD7jx9XxI

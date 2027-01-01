@@ -35,3 +35,10 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Made the artwork in ChatGPT and animated it with Dreamina Seedance 2.5 Flash.
+      source: https://www.youtube.com/watch?v=rRy7IkXcAi8
+      tool: capcut-dreamina
+      model: seedance-2-5

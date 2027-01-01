@@ -27,3 +27,13 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: song
+      did: Made the music with Suno and mastered it with a custom Python program.
+      source: https://www.youtube.com/watch?v=IJ-tGgexUaQ
+      tool: suno
+    - part: motion
+      did: Animated AI stills with Veo 3.1 Fast in Adobe Firefly.
+      source: https://www.youtube.com/watch?v=IJ-tGgexUaQ
+      model: veo

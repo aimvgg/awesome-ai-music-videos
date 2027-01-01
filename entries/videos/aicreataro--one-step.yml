@@ -33,3 +33,21 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Paired Claude Fable 5.2 with Blender.
+      source: https://www.youtube.com/watch?v=pc2R2Xuy_II
+      tool: blender
+    - part: 3d
+      did: Modeled the pieces, the board and the lyrics in 3D.
+      source: https://www.youtube.com/watch?v=pc2R2Xuy_II
+    - part: 3d
+      did: Added wood grain, lacquer, gold, lighting and fog.
+      source: https://www.youtube.com/watch?v=pc2R2Xuy_II
+    - part: motion
+      did: Divided the sequence into shots and added camera moves.
+      source: https://www.youtube.com/watch?v=pc2R2Xuy_II
+    - part: graphics
+      did: Added sparks, lightning and flying fragments.
+      source: https://www.youtube.com/watch?v=pc2R2Xuy_II

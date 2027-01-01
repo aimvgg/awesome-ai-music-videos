@@ -1,13 +1,31 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: No Signatures
-artist: { name: gandamu_ml, x: gandamu_ml, youtube: gandamu_ml }
-video: { url: https://www.youtube.com/watch?v=nSHfHkEoeao, duration_s: 128, aspect: other }
-kind: [ music-video ]
+artist:
+  name: gandamu_ml
+  x: gandamu_ml
+  youtube: gandamu_ml
+video:
+  url: https://www.youtube.com/watch?v=nSHfHkEoeao
+  duration_s: 128
+  aspect: other
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
+  models:
+    - unknown
   notes: Gandamu used CLIP, AdaBins and RIFE for the visuals. The soundtrack is Circadian by Pictures of the Floating World.
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, title: Circadian, artist: Pictures of the Floating World, source: existing } ] }
+audio:
+  tracks:
+    - role: music
+      title: Circadian
+      artist: Pictures of the Floating World
+      source: existing
+process:
+  steps:
+    - part: motion
+      did: Combined CLIP, AdaBins and RIFE to generate the video.
+      source: https://www.youtube.com/watch?v=nSHfHkEoeao

@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: |-
     Created using Suno
     Generated using VideoExpress.ai, a Generative AI filmmaking platform
@@ -26,3 +27,11 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Generated the visuals and video clips in VideoExpress.ai.
+      source: https://www.youtube.com/watch?v=qXMznTshOpg
+    - part: edit
+      did: Edited the clips in Filmora.
+      source: https://www.youtube.com/watch?v=qXMznTshOpg

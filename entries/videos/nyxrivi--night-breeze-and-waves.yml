@@ -1,12 +1,31 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Night Breeze and Waves
-artist: { name: Rivi Nyx, x: NyxRivi, youtube: RiviNyx }
-video: { url: https://www.youtube.com/watch?v=1pN7YcX-hRU, duration_s: 236, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: Rivi Nyx
+  x: NyxRivi
+  youtube: RiviNyx
+video:
+  url: https://www.youtube.com/watch?v=1pN7YcX-hRU
+  duration_s: 236
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
+  models:
+    - unknown
   notes: RIVI NYX wrote the lyrics and edited in VLLO. Tunee.ai generated the music and visuals for a night by the sea.
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Made the music in Tunee.ai.
+      source: https://www.youtube.com/watch?v=1pN7YcX-hRU
+    - part: motion
+      did: Generated the music video in Tunee.ai.
+      source: https://www.youtube.com/watch?v=1pN7YcX-hRU
+    - part: edit
+      did: Edited the video in VLLO.
+      source: https://www.youtube.com/watch?v=1pN7YcX-hRU

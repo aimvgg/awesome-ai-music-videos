@@ -37,3 +37,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: render
+      did: Used Claude Opus 5.5 to build the snowy city and advent calendar, then rendered each shot on a Mac.
+      source: https://www.youtube.com/watch?v=_OOzrkSQM3M
+      model: claude-opus-5-5

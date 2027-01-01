@@ -1,14 +1,27 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Midwest Steppin
-artist: {name: Chelsea Boddie, x: ChelseaBoddie, youtube: ChelseaBoddie}
-video: {url: https://www.youtube.com/watch?v=uxOJELP3j9E, duration_s: 204, aspect: 16:9}
-kind: [music-video]
+artist:
+  name: Chelsea Boddie
+  x: ChelseaBoddie
+  youtube: ChelseaBoddie
+video:
+  url: https://www.youtube.com/watch?v=uxOJELP3j9E
+  duration_s: 204
+  aspect: 16:9
+kind:
+  - music-video
 rating: general
 made_with:
   method: generative
-  models: [unknown]
-  notes: "Chelsea Boddie designed the characters and wardrobe for Trevern Mazique’s song, then matched the generated motion to the choreography."
+  models:
+    - unknown
+  notes: Chelsea Boddie designed the characters and wardrobe for Trevern Mazique’s song, then matched the generated motion to the choreography.
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  steps:
+    - part: motion
+      did: Directed the character design, wardrobe and movement with AI to match the choreography.
+      source: https://www.youtube.com/watch?v=uxOJELP3j9E

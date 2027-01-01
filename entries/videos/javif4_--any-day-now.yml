@@ -39,3 +39,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Made 116 clips with Kling and Wan.
+      source: https://www.youtube.com/watch?v=-wS4lHfqsbc
+    - part: graphics
+      did: Used Claude to code each word and graphic on the beat.
+      source: https://www.youtube.com/watch?v=-wS4lHfqsbc
+      model: claude

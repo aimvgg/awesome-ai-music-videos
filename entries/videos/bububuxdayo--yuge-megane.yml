@@ -44,3 +44,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Laid out the scene in Blender and made the artwork with ChatGPT and Seedream.
+      source: https://www.youtube.com/watch?v=PRSi9LM78Uw
+      tool: blender
+    - part: render
+      did: Built the video with Remotion and Three.js in Claude Code, then upscaled it with Real-ESRGAN.
+      source: https://www.youtube.com/watch?v=PRSi9LM78Uw

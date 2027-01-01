@@ -15,6 +15,7 @@ made_with:
   method: generative
   models:
     - minimax-hailuo-3
+    - gpt-6-astra
   agent: claude-code
   notes: |-
     156 shots, each brought to life from a single still frame with MiniMax-H3.
@@ -29,9 +30,19 @@ made_with:
       from: post
     suno:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: edit
+      did: Used GPT-6.3 Astra for review.
+      source: https://www.youtube.com/watch?v=ic4Q12dx--4
+    - part: edit
+      did: Edited the video with Claude Code.
+      source: https://www.youtube.com/watch?v=ic4Q12dx--4

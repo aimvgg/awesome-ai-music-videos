@@ -37,3 +37,7 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  time_spent: about a day
+  guide:
+    - https://www.transitivebullsh.it/projects/sometimes-i-think-slow-ai-music-video

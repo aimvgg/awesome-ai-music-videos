@@ -27,3 +27,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Ran Seedance 2 on Runway.
+      source: https://www.youtube.com/watch?v=tDpbCRaoIkA
+      model: seedance-2-0

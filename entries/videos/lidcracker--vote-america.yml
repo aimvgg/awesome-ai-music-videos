@@ -1,25 +1,69 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Vote America
-artist: {name: LidCracker, x: LidCracker, youtube: lidcracker7271}
-video: {url: https://www.youtube.com/watch?v=W77r3XiVBJY, duration_s: 200, aspect: other}
-kind: [music-video]
-tags: [lip-sync]
+artist:
+  name: LidCracker
+  x: LidCracker
+  youtube: lidcracker7271
+video:
+  url: https://www.youtube.com/watch?v=W77r3XiVBJY
+  duration_s: 200
+  aspect: other
+kind:
+  - music-video
+tags:
+  - lip-sync
 rating: general
-made_with: {method: generative, models: [grok-imagine, grok], notes: LidCracker wrote the lyrics and used Grok Imagine for character and location references. Grok Bot cut the footage and added text. ElevenLabs supplied two lip sync shots., sources: {grok-imagine: {from: post}, grok: {from: post}}}
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+    - grok
+  notes: LidCracker wrote the lyrics and used Grok Imagine for character and location references. Grok Bot cut the footage and added text. ElevenLabs supplied two lip sync shots.
+  sources:
+    grok-imagine:
+      from: post
+    grok:
+      from: post
+    elevenlabs:
+      from: post
+  tools:
+    - elevenlabs
 evidence: artist-post
 i_am_the_artist: false
 status: listed
-prompt: {shared: partial}
+prompt:
+  shared: partial
 process:
   prompts:
-    - {stage: Character reference, tool: Grok Imagine, text: "Create a character reference image. Show a full body, front, left, right, and back"}
-    - {stage: Location references, tool: Grok Imagine, text: Create at least two location reference images. Use at least two different camera positions}
-    - {stage: Second camera position, tool: Grok Imagine, text: "[Location Reference Image 1] Create an alternate camera location image. Zoom out 1x and to the right 50 feet"}
-    - {stage: Arrival shot, tool: Grok Imagine, text: "A new Tesla Roadster lands from the sky in an empty parking space, and the [character Reference Image] steps out. No narration. No additional people nearby"}
-    - {stage: Dance shot, tool: Grok Imagine, text: "[Video 1 end frame as first frame][Location Reference Image 1] The character walks, then begins dancing to a 128 BPM pop song. She is alone. Keep all surroundings the same as in the reference image. Do not change any of the surroundings during creation"}
-    - {stage: Final edit, tool: Grok Bot, text: "In this folder, Vote America is a new music file (3. mp3), plus videos, images, and lyrics for the new music video. Make a few changes from the last song. First change: make the text in the video smaller. Second change: use Eleven Labs tools to create 2 lip-sync videos. Use the clearest lyrics for the lip sync videos. Also, this time, keep all new images you create consistent with the location reference images already in the folder. The plot is: Get out and vote, America. The title is Vote America. Make it a banger."}
+    - stage: Character reference
+      tool: Grok Imagine
+      text: Create a character reference image. Show a full body, front, left, right, and back
+    - stage: Location references
+      tool: Grok Imagine
+      text: Create at least two location reference images. Use at least two different camera positions
+    - stage: Second camera position
+      tool: Grok Imagine
+      text: "[Location Reference Image 1] Create an alternate camera location image. Zoom out 1x and to the right 50 feet"
+    - stage: Arrival shot
+      tool: Grok Imagine
+      text: A new Tesla Roadster lands from the sky in an empty parking space, and the [character Reference Image] steps out. No narration. No additional people nearby
+    - stage: Dance shot
+      tool: Grok Imagine
+      text: "[Video 1 end frame as first frame][Location Reference Image 1] The character walks, then begins dancing to a 128 BPM pop song. She is alone. Keep all surroundings the same as in the reference image. Do not change any of the surroundings during creation"
+    - stage: Final edit
+      tool: Grok Bot
+      text: "In this folder, Vote America is a new music file (3. mp3), plus videos, images, and lyrics for the new music video. Make a few changes from the last song. First change: make the text in the video smaller. Second change: use Eleven Labs tools to create 2 lip-sync videos. Use the clearest lyrics for the lip sync videos. Also, this time, keep all new images you create consistent with the location reference images already in the folder. The plot is: Get out and vote, America. The title is Vote America. Make it a banger."
   steps:
-    - {part: stills, model: grok-imagine, did: Made character turnarounds and alternate views of the parking space., source: https://www.youtube.com/watch?v=W77r3XiVBJY}
-    - {part: motion, model: grok-imagine, did: Used the last frame of the arrival shot as the first frame of the dance., source: https://www.youtube.com/watch?v=W77r3XiVBJY}
-    - {part: edit, model: grok, did: "Combined the clips with lyrics, effects and a visualizer.", source: https://www.youtube.com/watch?v=W77r3XiVBJY}
+    - part: stills
+      model: grok-imagine
+      did: Made character turnarounds and alternate views of the parking space.
+      source: https://www.youtube.com/watch?v=W77r3XiVBJY
+    - part: motion
+      model: grok-imagine
+      did: Used the last frame of the arrival shot as the first frame of the dance.
+      source: https://www.youtube.com/watch?v=W77r3XiVBJY
+    - part: edit
+      model: grok
+      did: Combined the clips with lyrics, effects and a visualizer.
+      source: https://www.youtube.com/watch?v=W77r3XiVBJY

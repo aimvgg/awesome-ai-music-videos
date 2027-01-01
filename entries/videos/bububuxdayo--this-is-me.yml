@@ -46,3 +46,17 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Designed the character and illustration in ChatGPT.
+      source: https://www.youtube.com/watch?v=UOXyl5loX9E
+      tool: chatgpt
+    - part: motion
+      did: Generated the dance with Seedance in Dreamina.
+      source: https://www.youtube.com/watch?v=UOXyl5loX9E
+      tool: capcut-dreamina
+      model: seedance
+    - part: graphics
+      did: Used Claude Code and Remotion for the visuals and text.
+      source: https://www.youtube.com/watch?v=UOXyl5loX9E

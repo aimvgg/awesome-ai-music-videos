@@ -39,3 +39,15 @@ audio:
       generator: suno
       models:
         - suno-v6
+process:
+  steps:
+    - part: song
+      did: Made the music in Suno v6.
+      source: https://www.youtube.com/watch?v=VufEasGktHw
+      tool: suno
+    - part: lyrics
+      did: Used Claude Opus 5.5 to help write the lyrics.
+      source: https://www.youtube.com/watch?v=VufEasGktHw
+    - part: edit
+      did: Edited the video in Filmora 16 and the sound in Ableton Live 12.
+      source: https://www.youtube.com/watch?v=VufEasGktHw

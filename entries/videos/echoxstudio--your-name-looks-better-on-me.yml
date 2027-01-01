@@ -17,6 +17,7 @@ made_with:
     - minimax-hailuo-3
     - gpt-image
     - nano-banana
+    - gpt-6-astra
   agent: claude-code
   notes: |-
     Music: Suno
@@ -34,9 +35,22 @@ made_with:
       from: post
     nano-banana:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: idea
+      did: Designed shots with GPT-6.3 Astra.
+      source: https://www.youtube.com/watch?v=cL69PEsEIOk
+    - part: motion
+      did: Generated video with MiniMax H3 and Muse Video.
+      source: https://www.youtube.com/watch?v=cL69PEsEIOk
+    - part: edit
+      did: Edited with Claude Code.
+      source: https://www.youtube.com/watch?v=cL69PEsEIOk

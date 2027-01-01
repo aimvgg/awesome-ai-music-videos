@@ -37,3 +37,8 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Animated 2,409 drawings across 49 shots at four to twelve drawings per second.
+      source: https://www.youtube.com/watch?v=T8utkHebHn4

@@ -1,14 +1,42 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Crazy Cat Lady
-artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
-video: { url: https://www.youtube.com/watch?v=Qqol93HYK1w, duration_s: 200 }
-kind: [ music-video ]
+artist:
+  name: Oddwine Simwok
+  x: squidnibbler
+  youtube: OddwineSimwok
+video:
+  url: https://www.youtube.com/watch?v=Qqol93HYK1w
+  duration_s: 200
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ nano-banana-pro ]
-  generators: [ kling-app ]
+  models:
+    - nano-banana-pro
+    - kling
+  generators:
+    - kling-app
   notes: Oddwine Simwok built the punk video from Nano Banana Pro images and Kling 3 footage. LTX 2.5 running in WAN2GP on Pinokio handled most of the lip sync.
-  sources: { nano-banana-pro: { from: post }, kling-app: { from: post } }
+  sources:
+    nano-banana-pro:
+      from: post
+    kling-app:
+      from: post
+    kling:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: stills
+      did: Generated the starting images with Nano Banana Pro.
+      source: https://www.youtube.com/watch?v=Qqol93HYK1w
+      model: nano-banana-pro
+    - part: motion
+      did: Generated footage with Kling 3.
+      source: https://www.youtube.com/watch?v=Qqol93HYK1w
+      model: kling
+    - part: lip-sync
+      did: Ran LTX 2.5 in WAN2GP on Pinokio for most of the lip sync shots.
+      source: https://www.youtube.com/watch?v=Qqol93HYK1w

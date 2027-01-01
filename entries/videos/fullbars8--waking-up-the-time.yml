@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: |-
     企画・作詞・演出・キャラクターデザイン：FULLBARS8 制作チーム
     作曲・編曲：FULLBARS8 制作チーム、AIツール
@@ -26,3 +27,8 @@ audio:
   tracks:
     - role: music
       title: Waking Up the Time
+process:
+  steps:
+    - part: edit
+      did: The production team selected, edited and finished each shot by hand.
+      source: https://www.youtube.com/watch?v=G7RNkRDfFbo

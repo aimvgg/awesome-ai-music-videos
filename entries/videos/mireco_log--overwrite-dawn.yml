@@ -1,17 +1,43 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: OVERWRITE DAWN
-artist: { name: みれー★AILOG, x: mireco_log, youtube: mireco_log }
-video: { url: https://www.youtube.com/watch?v=yTvRdTmwIVo, duration_s: 179 }
-kind: [ music-video ]
+artist:
+  name: みれー★AILOG
+  x: mireco_log
+  youtube: mireco_log
+video:
+  url: https://www.youtube.com/watch?v=yTvRdTmwIVo
+  duration_s: 179
+kind:
+  - music-video
 made_with:
   method: hybrid
-  models: [ unknown ]
+  models:
+    - unknown
   agent: claude-code
-  frameworks: [ python ]
-  tools: [ blender ]
+  frameworks:
+    - python
+  tools:
+    - blender
   notes: Each chorus fills more of a line drawing of the city with color. The artist composited the sequence in Python and Blender with Claude Code for a 180 BPM track.
-  sources: { claude-code: { from: post }, python: { from: post }, blender: { from: post }, suno: { from: post } }
+  sources:
+    claude-code:
+      from: post
+    python:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: edit
+      did: Composited the frames with Python and Blender in Claude Code.
+      source: https://www.youtube.com/watch?v=yTvRdTmwIVo
+      tool: blender

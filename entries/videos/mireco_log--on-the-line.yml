@@ -1,16 +1,42 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: ON THE LINE
-artist: { name: みれー★AILOG, x: mireco_log, youtube: mireco_log }
-video: { url: https://www.youtube.com/watch?v=leXlel-aUvQ, duration_s: 167 }
-kind: [ music-video, lyric-video ]
+artist:
+  name: みれー★AILOG
+  x: mireco_log
+  youtube: mireco_log
+video:
+  url: https://www.youtube.com/watch?v=leXlel-aUvQ
+  duration_s: 167
+kind:
+  - music-video
+  - lyric-video
 made_with:
   method: hybrid
-  models: [ unknown ]
+  models:
+    - unknown
   agent: codex
-  frameworks: [ python ]
+  frameworks:
+    - python
   notes: The artist animated a drawing with video AI and used Codex with Python and Skia to composite each frame. At 2:38 a single line of light connects two distant windows.
-  sources: { codex: { from: post }, python: { from: post }, suno: { from: post } }
+  sources:
+    codex:
+      from: post
+    python:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: motion
+      did: Animated facial expressions and dance moves from illustrations.
+      source: https://www.youtube.com/watch?v=leXlel-aUvQ
+    - part: edit
+      did: Drew and composited each frame in Codex with Python and Skia.
+      source: https://www.youtube.com/watch?v=leXlel-aUvQ

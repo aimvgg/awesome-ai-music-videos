@@ -29,3 +29,16 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Made the song in ACE Music v1.1 Preview.
+      source: https://www.youtube.com/watch?v=MaAoHGXIT1M
+    - part: stills
+      did: Made the character and storyboard stills with Seedream 5.5 in Recraft.
+      source: https://www.youtube.com/watch?v=MaAoHGXIT1M
+      model: seedream
+    - part: motion
+      did: Ran two passes of MiniMax H3 locally at 1080p.
+      source: https://www.youtube.com/watch?v=MaAoHGXIT1M
+      model: minimax-hailuo-3

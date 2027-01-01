@@ -1,17 +1,53 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Fatima Doesn’t Wait
-artist: {name: aditazzz, x: adita_zzz, youtube: adita_zzz}
-video: {url: https://www.youtube.com/watch?v=u9CvsQ0d0Z0, duration_s: 222, aspect: 16:9}
-kind: [music-video]
+artist:
+  name: aditazzz
+  x: adita_zzz
+  youtube: adita_zzz
+video:
+  url: https://www.youtube.com/watch?v=u9CvsQ0d0Z0
+  duration_s: 222
+  aspect: 16:9
+kind:
+  - music-video
 rating: general
 made_with:
   method: code-rendered
-  models: [claude, gpt-6-astra]
+  models:
+    - claude
+    - gpt-6-astra
   agent: codex
-  frameworks: [python]
-  notes: "In this retelling of The Alchemist, Fatima leaves the oasis to follow her own dream. Astra drew the verses on book pages in Python. Each chorus takes place inside an illustration."
-  sources: {codex: {from: post}, claude: {from: post}, gpt-6-astra: {from: post}, python: {from: post}}
+  frameworks:
+    - python
+  notes: In this retelling of The Alchemist, Fatima leaves the oasis to follow her own dream. Astra drew the verses on book pages in Python. Each chorus takes place inside an illustration.
+  sources:
+    codex:
+      from: post
+    claude:
+      from: post
+    gpt-6-astra:
+      from: post
+    python:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: song
+      did: Made the song in Suno with lyrics and direction by aditazzz.
+      source: https://www.youtube.com/watch?v=u9CvsQ0d0Z0
+      tool: suno
+    - part: graphics
+      did: Used GPT-6.3 Astra in Codex to draw the pictures in Python and Skia.
+      source: https://www.youtube.com/watch?v=u9CvsQ0d0Z0
+    - part: edit
+      did: Used Claude for direction, story, editing and review.
+      source: https://www.youtube.com/watch?v=u9CvsQ0d0Z0

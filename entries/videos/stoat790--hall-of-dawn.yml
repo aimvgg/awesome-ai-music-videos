@@ -34,3 +34,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used Nano Banana Pro, Kling 3.0 and Kling 2.6 on Higgsfield.
+      source: https://www.youtube.com/watch?v=lA7CUmY1kLg
+      tool: higgsfield

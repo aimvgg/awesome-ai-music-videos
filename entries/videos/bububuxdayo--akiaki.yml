@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   agent: claude-code
   generators:
     - pika-labs
@@ -39,3 +40,16 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Made the image with ChatGPT.
+      source: https://www.youtube.com/watch?v=8ZOa6kDn2nQ
+      tool: chatgpt
+    - part: motion
+      did: Generated the video with Pika in Comfy Cloud.
+      source: https://www.youtube.com/watch?v=8ZOa6kDn2nQ
+      tool: pika-labs
+    - part: edit
+      did: Edited with Claude Code.
+      source: https://www.youtube.com/watch?v=8ZOa6kDn2nQ

@@ -16,6 +16,7 @@ made_with:
   models:
     - claude
     - kling
+    - gpt-6-astra
   generators:
     - higgsfield
   notes: "I wrote the lyrics and made the song with Suno. Most of the film is code I made with Claude Opus 5.6: the ducks, the timing, the edit. The pictures were made with GPT-6.3 Astra, and the moving shots with Muse Video 2.0 and Kling 4.5 on Higgsfield."
@@ -28,9 +29,20 @@ made_with:
       from: post
     suno:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Made the pictures with GPT-6.3 Astra.
+      source: https://www.youtube.com/watch?v=unCvDGRvFUo
+    - part: motion
+      did: Generated moving shots with Muse Video 2.0 and Kling 4.5 on Higgsfield.
+      source: https://www.youtube.com/watch?v=unCvDGRvFUo
+      tool: higgsfield

@@ -1,16 +1,41 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: "The Starlet: Never Letting Go"
-artist: { name: "Darby Bailey McDonough, Ph.D.", x: Darbybailey, youtube: darbybailey }
-video: { url: https://www.youtube.com/watch?v=HbuSGWBWpTg, duration_s: 82, aspect: other }
-kind: [ music-video ]
+artist:
+  name: Darby Bailey McDonough, Ph.D.
+  x: Darbybailey
+  youtube: darbybailey
+video:
+  url: https://www.youtube.com/watch?v=HbuSGWBWpTg
+  duration_s: 82
+  aspect: other
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
-  generators: [ midjourney ]
-  tools: [ capcut ]
+  models:
+    - unknown
+  generators:
+    - midjourney
+  tools:
+    - capcut
   notes: Darby Bailey used Midjourney to keep the character consistent across shots, made music in Suno and cut the video on a phone with CapCut.
-  sources: { midjourney: { from: post }, capcut: { from: post }, suno: { from: post } }
+  sources:
+    midjourney:
+      from: post
+    capcut:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: edit
+      did: Edited on mobile in CapCut.
+      source: https://www.youtube.com/watch?v=HbuSGWBWpTg
+      tool: capcut

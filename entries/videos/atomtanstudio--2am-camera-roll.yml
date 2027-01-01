@@ -32,3 +32,17 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Made the song in ACE Music v1.1 Preview.
+      source: https://www.youtube.com/watch?v=dx1vuDj0X_Q
+    - part: stills
+      did: Made the character sheet and 33-shot storyboard with Seedream 5.5 in Recraft.
+      source: https://www.youtube.com/watch?v=dx1vuDj0X_Q
+      model: seedream
+    - part: lip-sync
+      did: Ran MiniMax H3 locally in two passes and aligned the vocal stem with Demucs.
+      source: https://www.youtube.com/watch?v=dx1vuDj0X_Q
+      tool: demucs
+      model: minimax-hailuo-3

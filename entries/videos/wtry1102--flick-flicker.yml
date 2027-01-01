@@ -48,3 +48,11 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Used GPT Image and Grok Image for the image board.
+      source: https://www.youtube.com/watch?v=SL4M0y4wLfY
+    - part: motion
+      did: Generated video with TapNow, CapCut and Seedance 2.
+      source: https://www.youtube.com/watch?v=SL4M0y4wLfY

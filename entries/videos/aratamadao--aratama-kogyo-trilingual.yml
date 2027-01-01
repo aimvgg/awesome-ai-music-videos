@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [midjourney-image]
+  models:
+    - midjourney-image
   notes: |-
     Video: Runway Gen-3
     Sound: Suno
@@ -32,3 +33,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Made the images in Midjourney.
+      source: https://www.youtube.com/watch?v=G0fYJFxfkXs
+      tool: midjourney
+    - part: motion
+      did: Generated the video with Runway Gen-3.
+      source: https://www.youtube.com/watch?v=G0fYJFxfkXs

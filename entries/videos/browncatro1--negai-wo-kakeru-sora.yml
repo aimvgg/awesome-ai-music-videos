@@ -49,3 +49,15 @@ audio:
       generator: suno
       models:
         - suno-v5-5
+process:
+  steps:
+    - part: song
+      did: Made the music in Suno 5.5.
+      source: https://www.youtube.com/watch?v=SeRPMNPSGtM
+      tool: suno
+    - part: lyrics
+      did: Used Claude Fable and Opus to help write the lyrics.
+      source: https://www.youtube.com/watch?v=SeRPMNPSGtM
+    - part: edit
+      did: Edited the video in Filmora 5.
+      source: https://www.youtube.com/watch?v=SeRPMNPSGtM

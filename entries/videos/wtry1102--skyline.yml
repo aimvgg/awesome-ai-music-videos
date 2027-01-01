@@ -66,3 +66,17 @@ audio:
       generator: suno
     - role: sfx
       generator: elevenlabs
+process:
+  steps:
+    - part: stills
+      did: Designed the character with Midjourney and Muse Image.
+      source: https://www.youtube.com/watch?v=NefbQFKf-u8
+      tool: midjourney
+    - part: motion
+      did: Used Kling 4.5 Preview and HappyWan in CapCut.
+      source: https://www.youtube.com/watch?v=NefbQFKf-u8
+      tool: capcut
+    - part: edit
+      did: Used Claude, Codex, Python, OpenCV and FFmpeg for effects and editing.
+      source: https://www.youtube.com/watch?v=NefbQFKf-u8
+      tool: ffmpeg

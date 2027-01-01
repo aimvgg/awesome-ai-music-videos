@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: hybrid
-  models: [unknown]
+  models:
+    - unknown
   frameworks:
     - python
   notes: |-
@@ -30,3 +31,14 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: vocals
+      did: Built the English and Japanese singing voice with OpenSing.
+      source: https://www.youtube.com/watch?v=dR0wUN7qlZI
+    - part: vocals
+      did: Replaced the Suno vocal with Vela-01 throughout the song.
+      source: https://www.youtube.com/watch?v=dR0wUN7qlZI
+    - part: motion
+      did: Used Python and Skia to time illustrations and animation to every drum hit and word.
+      source: https://www.youtube.com/watch?v=dR0wUN7qlZI

@@ -13,7 +13,16 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: An experimental music video created with Sora2.
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: motion
+      did: Made the experimental video in Sora 2.
+      source: https://www.youtube.com/watch?v=vLYNS_ZJtdM
+    - part: idea
+      did: Wrote prompts that left the progression open.
+      source: https://www.youtube.com/watch?v=vLYNS_ZJtdM

@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   generators:
     - tapnow
   notes: 音楽制作にはSuno、映像制作にはTapNowなどの生成AIを使用しています。
@@ -28,3 +29,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used TapNow for the visuals and Suno for the music.
+      source: https://www.youtube.com/watch?v=XQz2ln5caL0
+      tool: tapnow

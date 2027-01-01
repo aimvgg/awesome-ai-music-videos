@@ -1,13 +1,29 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Rain Night Lift
-artist: { name: Rivi Nyx, x: NyxRivi, youtube: RiviNyx }
-video: { url: https://www.youtube.com/watch?v=UWPxszvt-1k, duration_s: 178, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: Rivi Nyx
+  x: NyxRivi
+  youtube: RiviNyx
+video:
+  url: https://www.youtube.com/watch?v=UWPxszvt-1k
+  duration_s: 178
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ seedance-2-0 ]
+  models:
+    - seedance-2-0
   notes: RIVI NYX directed a story set in a city where memories can be erased. The credits name Tunee AI and Seedance 2.0 for the visuals.
-  sources: { seedance-2-0: { from: post } }
+  sources:
+    seedance-2-0:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: motion
+      did: Generated the visuals with Seedance 2.0.
+      source: https://www.youtube.com/watch?v=UWPxszvt-1k
+      model: seedance-2-0

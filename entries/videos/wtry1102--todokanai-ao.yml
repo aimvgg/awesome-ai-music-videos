@@ -39,3 +39,8 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Worked in Flova, used Higgsfield for one shot and included material from Grok.
+      source: https://www.youtube.com/watch?v=VL8M3-rLDNg

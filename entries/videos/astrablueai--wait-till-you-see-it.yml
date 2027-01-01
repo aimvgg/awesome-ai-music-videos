@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: Made by AI. Zero human edits. Just prompting.
 evidence: artist-post
 i_am_the_artist: false
@@ -21,3 +22,8 @@ audio:
   tracks:
     - role: music
       title: Wait Till You See It
+process:
+  steps:
+    - part: agent-run
+      did: Made the video through prompting alone, with no manual edits.
+      source: https://www.youtube.com/watch?v=YZGLA_F_UGw

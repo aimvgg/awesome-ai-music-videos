@@ -27,3 +27,8 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: motion
+      did: Made the visuals with Meta AI, Kaiber and Kling.
+      source: https://www.youtube.com/watch?v=m2-bMR11zGM

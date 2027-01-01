@@ -35,3 +35,13 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Used a custom LoRA called つりえ and ChatGPT for the art.
+      source: https://www.youtube.com/watch?v=h5gebG5pymQ
+      tool: chatgpt
+    - part: motion
+      did: Made the video with Claude and Remotion.
+      source: https://www.youtube.com/watch?v=h5gebG5pymQ
+      model: claude

@@ -15,6 +15,7 @@ made_with:
   method: hybrid
   models:
     - claude-opus-5-5
+    - midjourney-image
   generators:
     - midjourney
   notes: |-
@@ -31,9 +32,25 @@ made_with:
       from: post
     suno:
       from: post
+    midjourney-image:
+      from: post
+  agent: claude-code
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: song
+      did: Composed the piece in Strudel with Claude Code.
+      source: https://www.youtube.com/watch?v=dsxMeV-p1zs
+    - part: vocals
+      did: Used Suno for vocals and production.
+      source: https://www.youtube.com/watch?v=dsxMeV-p1zs
+      tool: suno
+    - part: stills
+      did: Made the images in Midjourney v9.
+      source: https://www.youtube.com/watch?v=dsxMeV-p1zs
+      tool: midjourney

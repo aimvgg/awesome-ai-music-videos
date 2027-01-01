@@ -1,15 +1,41 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: 白に隠れし誠
-artist: { name: 月下美少女, x: gekkabishoujo, youtube: Gekkabishoujo }
-video: { url: https://www.youtube.com/watch?v=hG6yR_An_o0, duration_s: 299 }
-kind: [ music-video ]
+artist:
+  name: 月下美少女
+  x: gekkabishoujo
+  youtube: Gekkabishoujo
+video:
+  url: https://www.youtube.com/watch?v=hG6yR_An_o0
+  duration_s: 299
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ grok ]
-  tools: [ chatgpt, capcut ]
+  models:
+    - grok
+  tools:
+    - chatgpt
+    - capcut
   notes: The floor of a white cathedral gives way to reveal a buried altar and erased murals. The artist credits Suno for music and ChatGPT, Grok, CapCut and Clipchamp for the video.
-  sources: { grok: { from: post }, chatgpt: { from: post }, capcut: { from: post }, suno: { from: post } }
+  sources:
+    grok:
+      from: post
+    chatgpt:
+      from: post
+    capcut:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: edit
+      did: Made the visuals with ChatGPT, Grok, CapCut and Clipchamp.
+      source: https://www.youtube.com/watch?v=hG6yR_An_o0
+      tool: capcut

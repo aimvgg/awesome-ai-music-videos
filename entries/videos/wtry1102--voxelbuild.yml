@@ -49,3 +49,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Made images and keyframes with Nano Banana and Midjourney.
+      source: https://www.youtube.com/watch?v=adHsF606fXU
+      tool: midjourney
+    - part: lip-sync
+      did: Used Kling, Sora 2, Veo, Vidu and Grok for video and lip sync.
+      source: https://www.youtube.com/watch?v=adHsF606fXU

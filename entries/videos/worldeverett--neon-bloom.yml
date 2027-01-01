@@ -42,5 +42,9 @@ process:
     - stage: Character reference image
       text: editorial photo, close-up of a white woman, violet and white clothes, brown hair, streetwear clothes, coat, in a house room at night, smiling, cold color palette, looking at the camera
   prompt_post: https://www.youtube.com/watch?v=GtWXvrEH5t8
+  steps:
+    - part: motion
+      did: Asked Muse Video 2 to keep the seats in place and move from a flower close-up to the brunette walking down the aisle.
+      source: https://www.youtube.com/watch?v=GtWXvrEH5t8
 prompt:
   shared: partial

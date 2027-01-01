@@ -1,15 +1,29 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: The Speaking Clock
-artist: {name: Atom Tan Studio, x: atomtanstudio, youtube: atomtanstudio}
-video: {url: https://www.youtube.com/watch?v=CH3BBMc5yO8, duration_s: 257, aspect: other}
-kind: [music-video]
-tags: [original-song]
+artist:
+  name: Atom Tan Studio
+  x: atomtanstudio
+  youtube: atomtanstudio
+video:
+  url: https://www.youtube.com/watch?v=CH3BBMc5yO8
+  duration_s: 257
+  aspect: other
+kind:
+  - music-video
+tags:
+  - original-song
 rating: general
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: A man calls the speaking clock at 3:12 each morning to hear a familiar voice. Atom Tan Studio made the song with ACE Music and set the two rooms in different eras.
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  steps:
+    - part: song
+      did: Made the song in ACE Music.
+      source: https://www.youtube.com/watch?v=CH3BBMc5yO8

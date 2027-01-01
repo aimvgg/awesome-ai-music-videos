@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: |-
     企画・作詞・演出・キャラクターデザイン：FULLBARS8 制作チーム
     作曲・編曲：FULLBARS8 制作チーム、AIツール
@@ -21,3 +22,8 @@ made_with:
     カットの選定・編集・仕上げも制作チームが一つずつ手作業で行っています。登場人物は架空の人物です。
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: edit
+      did: The production team selected, edited and finished each shot by hand.
+      source: https://www.youtube.com/watch?v=kX4zjJzFFi0

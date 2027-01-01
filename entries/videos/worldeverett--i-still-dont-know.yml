@@ -1,16 +1,54 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: I still don't know
-artist: { name: WorldEverett, x: WorldEverett, youtube: WorldEverett }
-video: { url: https://www.youtube.com/watch?v=pSxsK-0TENE, duration_s: 66, aspect: other }
-kind: [ music-video ]
+artist:
+  name: WorldEverett
+  x: WorldEverett
+  youtube: WorldEverett
+video:
+  url: https://www.youtube.com/watch?v=pSxsK-0TENE
+  duration_s: 66
+  aspect: other
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ midjourney-image ]
-  generators: [ midjourney ]
-  tools: [ capcut ]
+  models:
+    - midjourney-image
+  generators:
+    - midjourney
+  tools:
+    - capcut
   notes: WorldEverett combined architecture and interior photography in Midjourney 6.1, animated the images with Runway Gen-3 and cut the video in CapCut to music from Udio 1.5.
-  sources: { midjourney-image: { from: post }, midjourney: { from: post }, capcut: { from: post }, udio: { from: post } }
+  sources:
+    midjourney-image:
+      from: post
+    midjourney:
+      from: post
+    capcut:
+      from: post
+    udio:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: udio } ] }
+audio:
+  tracks:
+    - role: music
+      generator: udio
+process:
+  steps:
+    - part: song
+      did: Made the music with Udio 1.5.
+      source: https://www.youtube.com/watch?v=pSxsK-0TENE
+      tool: udio
+    - part: stills
+      did: Generated images with Midjourney 6.1.
+      source: https://www.youtube.com/watch?v=pSxsK-0TENE
+      tool: midjourney
+    - part: motion
+      did: Made the video clips in Runway Gen-3.
+      source: https://www.youtube.com/watch?v=pSxsK-0TENE
+    - part: edit
+      did: Edited in CapCut.
+      source: https://www.youtube.com/watch?v=pSxsK-0TENE
+      tool: capcut

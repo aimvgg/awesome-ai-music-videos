@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   generators:
     - midjourney
   notes: |-
@@ -34,3 +35,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: edit
+      did: kinoP credits Premiere for the edit.
+      source: https://www.youtube.com/watch?v=yibQZz_mkWo
+      tool: premiere-pro

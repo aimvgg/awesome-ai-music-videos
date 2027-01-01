@@ -43,3 +43,10 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used Draft and 1080p modes in Dreamina Seedance 2.5.
+      source: https://www.youtube.com/watch?v=Kiib3tfBKuI
+      tool: capcut-dreamina
+      model: seedance-2-5

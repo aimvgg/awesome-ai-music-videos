@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: |-
     Music: Suno AI
     Vocal: Suno AI
@@ -31,3 +32,16 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: lyrics
+      did: ニョロメ and Suno share the lyric credit.
+      source: https://www.youtube.com/watch?v=aIMnWDi-Kfg
+      tool: suno
+    - part: vocals
+      did: Generated the vocal in Suno.
+      source: https://www.youtube.com/watch?v=aIMnWDi-Kfg
+      tool: suno
+    - part: stills
+      did: Used DomoAI for art and design.
+      source: https://www.youtube.com/watch?v=aIMnWDi-Kfg

@@ -16,6 +16,7 @@ made_with:
   models:
     - claude-opus-5-5
     - flux
+    - gpt-6-astra
   notes: |-
     Lyrics: Pavel Kasík + Opus 5.5 + Astra 6.3
     Animation: Opus 5.6 + FLUX
@@ -27,9 +28,20 @@ made_with:
       from: post
     suno:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: lyrics
+      did: Pavel Kasík wrote the lyrics with Opus 5.5 and Astra 6.3.
+      source: https://www.youtube.com/watch?v=nuW5sDIi-CE
+    - part: motion
+      did: Used Opus 5.6 and FLUX for the animation.
+      source: https://www.youtube.com/watch?v=nuW5sDIi-CE
+      model: flux

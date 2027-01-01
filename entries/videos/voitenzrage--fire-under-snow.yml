@@ -34,3 +34,13 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: stills
+      did: Generated stills and fluid elements in Grok Imagine.
+      source: https://www.youtube.com/watch?v=LS_jV86o_jc
+      model: grok-imagine
+    - part: motion
+      did: Used Claude Opus 5.5 for the fluid simulation, animation, compositing and mastering.
+      source: https://www.youtube.com/watch?v=LS_jV86o_jc
+      model: claude-opus-5-5

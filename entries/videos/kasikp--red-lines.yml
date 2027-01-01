@@ -46,3 +46,11 @@ audio:
       source: generated
       models:
         - suno-v6
+process:
+  steps:
+    - part: lyrics
+      did: Co-wrote the lyrics with Claude and checked the quotes against the original sources.
+      source: https://www.youtube.com/watch?v=Rm4Gbm6a-dU
+    - part: graphics
+      did: Drew each frame with JavaScript written by Claude Opus 5.5.
+      source: https://www.youtube.com/watch?v=Rm4Gbm6a-dU

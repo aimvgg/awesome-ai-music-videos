@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   generators:
     - openart
   notes: |-
@@ -25,3 +26,11 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: idea
+      did: Supplied the song, visual direction and lead character.
+      source: https://www.youtube.com/watch?v=JlOP3H_CUTM
+    - part: edit
+      did: Left the story, scenes, lip sync and edit to the AI across the three-minute video.
+      source: https://www.youtube.com/watch?v=JlOP3H_CUTM

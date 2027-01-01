@@ -1,15 +1,39 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: DJ FL-AI - Eclipse
-artist: { name: AIandDesign, x: AIandDesign, youtube: AIandDesign }
-video: { url: https://www.youtube.com/watch?v=NJ1PwIHmON8, duration_s: 209, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: AIandDesign
+  x: AIandDesign
+  youtube: AIandDesign
+video:
+  url: https://www.youtube.com/watch?v=NJ1PwIHmON8
+  duration_s: 209
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
-  generators: [ pika-labs ]
-  tools: [ topaz ]
+  models:
+    - unknown
+  generators:
+    - pika-labs
+  tools:
+    - topaz
   notes: AIandDesign combined regular Pika Labs 2.2 generations with Pika Frames and used Topaz Video AI to turn the 1080p output into 4K HDR.
-  sources: { pika-labs: { from: post }, topaz: { from: post } }
+  sources:
+    pika-labs:
+      from: post
+    topaz:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: motion
+      did: Combined standard Pika Labs 2.2 generations with Pika Frames.
+      source: https://www.youtube.com/watch?v=NJ1PwIHmON8
+      tool: pika-labs
+    - part: render
+      did: Converted the 1080p output to 4K HDR in Topaz Video AI.
+      source: https://www.youtube.com/watch?v=NJ1PwIHmON8
+      tool: topaz

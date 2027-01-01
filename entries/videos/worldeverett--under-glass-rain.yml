@@ -52,3 +52,20 @@ audio:
       generator: suno
       models:
         - suno-v6
+process:
+  steps:
+    - part: stills
+      did: Made the hero shots in Midjourney 8.2.
+      source: https://www.youtube.com/watch?v=2n8a6A8cwpk
+      tool: midjourney
+    - part: motion
+      did: Generated video with Seedance 2.0 and 2.5 on Runway.
+      source: https://www.youtube.com/watch?v=2n8a6A8cwpk
+    - part: edit
+      did: Edited the footage in CapCut.
+      source: https://www.youtube.com/watch?v=2n8a6A8cwpk
+      tool: capcut
+    - part: render
+      did: Upscaled with Topaz on Runway.
+      source: https://www.youtube.com/watch?v=2n8a6A8cwpk
+      tool: topaz

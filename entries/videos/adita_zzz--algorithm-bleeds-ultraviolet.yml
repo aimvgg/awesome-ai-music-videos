@@ -1,15 +1,49 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Algorithm Bleeds Ultraviolet
-artist: { name: aditazzz, x: adita_zzz, youtube: adita_zzz }
-video: { url: https://www.youtube.com/watch?v=ld_fdfL-vIo, duration_s: 231, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: aditazzz
+  x: adita_zzz
+  youtube: adita_zzz
+video:
+  url: https://www.youtube.com/watch?v=ld_fdfL-vIo
+  duration_s: 231
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: hybrid
-  models: [ claude, claude-opus-5-5 ]
-  tools: [ blender ]
+  models:
+    - claude
+    - claude-opus-5-5
+  tools:
+    - blender
   notes: Claude Fable 5.2 and Claude Opus 5.5 helped build a town in Blender. Code draws the screens. The artist wrote the lyrics for a Suno track mastered with Mixea.
-  sources: { claude: { from: post }, claude-opus-5-5: { from: post }, blender: { from: post }, suno: { from: post } }
+  sources:
+    claude:
+      from: post
+    claude-opus-5-5:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Built the town, billboards and 911 in Blender with Claude Fable 5.2.
+      source: https://www.youtube.com/watch?v=ld_fdfL-vIo
+      tool: blender
+    - part: graphics
+      did: Drew the phone screens in code and cut the scenes to the song.
+      source: https://www.youtube.com/watch?v=ld_fdfL-vIo
+    - part: song
+      did: Mastered the Suno track with Mixea through DistroKid.
+      source: https://www.youtube.com/watch?v=ld_fdfL-vIo
+      tool: suno

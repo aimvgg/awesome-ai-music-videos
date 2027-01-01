@@ -44,3 +44,16 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Built the set and previewed the shots in Blender.
+      source: https://www.youtube.com/watch?v=JXgwCy70skY
+      tool: blender
+    - part: motion
+      did: Generated stills with Seedream and video with Pika H3 Flex.
+      source: https://www.youtube.com/watch?v=JXgwCy70skY
+      tool: pika-labs
+    - part: render
+      did: Finished at 2K with SeedVR2.
+      source: https://www.youtube.com/watch?v=JXgwCy70skY

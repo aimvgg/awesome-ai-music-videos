@@ -35,3 +35,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Planned the shots, prepared references and previewed framing and camera moves in Blender.
+      source: https://www.youtube.com/watch?v=IdGUjB2Q8jk
+      tool: blender

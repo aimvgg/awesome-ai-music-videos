@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - gpt-6-astra
   tools:
     - blender
   notes: |-
@@ -22,5 +23,16 @@ made_with:
   sources:
     blender:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: stills
+      did: Generated grids of nine or sixteen frames with GPT-6.3 Astra, using neighboring frames as motion references.
+      source: https://www.youtube.com/watch?v=IIK17_cjWw8
+    - part: edit
+      did: Timed the animation to the beat on twos and threes and finished the color and line work in Blender.
+      source: https://www.youtube.com/watch?v=IIK17_cjWw8
+      tool: blender

@@ -1,15 +1,46 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: We'll Find Our Love
-artist: { name: WorldEverett, x: WorldEverett, youtube: WorldEverett }
-video: { url: https://www.youtube.com/watch?v=yqqo4R0P0qE, duration_s: 55, aspect: other }
-kind: [ music-video ]
+artist:
+  name: WorldEverett
+  x: WorldEverett
+  youtube: WorldEverett
+video:
+  url: https://www.youtube.com/watch?v=yqqo4R0P0qE
+  duration_s: 55
+  aspect: other
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ flux ]
-  tools: [ capcut ]
+  models:
+    - flux
+  tools:
+    - capcut
   notes: WorldEverett used Flux Pro on Remix for the images and Luma Dream Machine for motion. The artist edited in CapCut to a Udio 1.5 track.
-  sources: { flux: { from: post }, capcut: { from: post }, udio: { from: post } }
+  sources:
+    flux:
+      from: post
+    capcut:
+      from: post
+    udio:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: udio } ] }
+audio:
+  tracks:
+    - role: music
+      generator: udio
+process:
+  steps:
+    - part: song
+      did: Made the music with Udio 1.5.
+      source: https://www.youtube.com/watch?v=yqqo4R0P0qE
+      tool: udio
+    - part: stills
+      did: Used Flux on Remix for the images.
+      source: https://www.youtube.com/watch?v=yqqo4R0P0qE
+      model: flux
+    - part: motion
+      did: Generated footage in Luma Dream Machine.
+      source: https://www.youtube.com/watch?v=yqqo4R0P0qE

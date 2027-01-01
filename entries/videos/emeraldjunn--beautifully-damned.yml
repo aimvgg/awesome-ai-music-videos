@@ -13,9 +13,24 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - nano-banana
   notes: |-
     Created using AI-assisted filmmaking
     - AI-assisted direction, editing and post-production
+  sources:
+    nano-banana:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Made the music and vocals in Mozart AI.
+      source: https://www.youtube.com/watch?v=SJJ3LYv94b8
+    - part: stills
+      did: Designed the characters, clothes and environments with Nano Banana 3.
+      source: https://www.youtube.com/watch?v=SJJ3LYv94b8
+    - part: motion
+      did: Generated the video in Muse Video 2.0.
+      source: https://www.youtube.com/watch?v=SJJ3LYv94b8

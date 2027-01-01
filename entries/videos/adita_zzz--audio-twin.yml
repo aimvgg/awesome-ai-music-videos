@@ -33,3 +33,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: graphics
+      did: Used Claude Opus 5.5 to build the cards in Remotion and time each lyric to the vocal.
+      source: https://www.youtube.com/watch?v=8_h_6MnGlwg
+      model: claude-opus-5-5
+    - part: edit
+      did: Timed 93 story cards to the vocal.
+      source: https://www.youtube.com/watch?v=8_h_6MnGlwg

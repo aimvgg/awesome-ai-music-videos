@@ -23,3 +23,9 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: song
+      did: Used Claude Fable for the music, scansion, translation and mastering.
+      source: https://www.youtube.com/watch?v=1rgyVY6tyYw
+      model: claude

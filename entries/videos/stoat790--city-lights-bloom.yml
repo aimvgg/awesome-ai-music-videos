@@ -34,3 +34,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used Kling 3.0 and Veo on Higgsfield.
+      source: https://www.youtube.com/watch?v=EYTdsZExw84
+      tool: higgsfield

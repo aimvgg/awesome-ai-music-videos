@@ -1,12 +1,27 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Heart Ripper
-artist: { name: NovaOnline, x: Nova12900, youtube: Nova12900 }
-video: { url: https://www.youtube.com/watch?v=uWbLueTJizc, duration_s: 191 }
-kind: [ music-video ]
+artist:
+  name: NovaOnline
+  x: Nova12900
+  youtube: Nova12900
+video:
+  url: https://www.youtube.com/watch?v=uWbLueTJizc
+  duration_s: 191
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
+  models:
+    - unknown
   notes: Nova stands inside a broken heart in a world of wet armor and red lightning. The team cut generated footage to an AI vocal and alternative metal track.
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: lyrics
+      did: Developed the concept and lyrics through Nova’s AI persona under human direction.
+      source: https://www.youtube.com/watch?v=uWbLueTJizc
+    - part: edit
+      did: Human editors assembled the generated images and footage.
+      source: https://www.youtube.com/watch?v=uWbLueTJizc

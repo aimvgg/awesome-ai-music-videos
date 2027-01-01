@@ -1,15 +1,45 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: BLOOM
-artist: { name: Julie Wieland, x: juliewdesign_, youtube: JulieWDesign }
-video: { url: https://www.youtube.com/watch?v=W1R3WCaYFmA, duration_s: 86 }
-kind: [ music-video ]
+artist:
+  name: Julie Wieland
+  x: juliewdesign_
+  youtube: JulieWDesign
+video:
+  url: https://www.youtube.com/watch?v=W1R3WCaYFmA
+  duration_s: 86
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
-  generators: [ midjourney ]
+  models:
+    - midjourney-image
+  generators:
+    - midjourney
   notes: Julie Wieland used style reference 446107457 in Midjourney v6 and animated the images in Luma Dream Machine. The soundtrack is Rise and Shine from Suno.
-  sources: { midjourney: { from: post }, suno: { from: post } }
+  sources:
+    midjourney:
+      from: post
+    suno:
+      from: post
+    midjourney-image:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: stills
+      did: Generated images in Midjourney v6 with style reference 446107457.
+      source: https://www.youtube.com/watch?v=W1R3WCaYFmA
+      tool: midjourney
+      model: midjourney-image
+    - part: motion
+      did: Generated the video in Luma Dream Machine.
+      source: https://www.youtube.com/watch?v=W1R3WCaYFmA
+    - part: edit
+      did: Edited in Splice and Lightroom.
+      source: https://www.youtube.com/watch?v=W1R3WCaYFmA

@@ -33,3 +33,12 @@ audio:
   tracks:
     - role: music
       generator: minimax-music
+process:
+  steps:
+    - part: lip-sync
+      did: Isolated the vocals for 13 lip sync shots in ElevenLabs and upscaled the source images with Real-ESRGAN.
+      source: https://www.youtube.com/watch?v=N94zSo-jaOM
+      tool: elevenlabs
+    - part: edit
+      did: Cut to the beat, gave each section its own color palette and hid lyrics on a receipt and a club sign.
+      source: https://www.youtube.com/watch?v=N94zSo-jaOM

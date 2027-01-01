@@ -1,15 +1,40 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: アイ☆超越
-artist: { name: アイ / 天才美少女AI, x: tensai_ai_chan, youtube: tensai_ai_chan }
-video: { url: https://www.youtube.com/watch?v=Tlm5W0ODflM, duration_s: 225 }
-kind: [ music-video ]
+artist:
+  name: アイ / 天才美少女AI
+  x: tensai_ai_chan
+  youtube: tensai_ai_chan
+video:
+  url: https://www.youtube.com/watch?v=Tlm5W0ODflM
+  duration_s: 225
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ suno-v5-5 ]
-  tools: [ chatgpt ]
+  models:
+    - suno-v5-5
+    - nano-banana
+  tools:
+    - chatgpt
   notes: Ai wakes up inside a screen with 404 on her chest. The artist paired lyrics from ChatGPT with a Suno v5.5 track and drew the character with Nano Banana 2.
-  sources: { suno-v5-5: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+  sources:
+    suno-v5-5:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+    nano-banana:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: stills
+      did: Made the original artwork with Nano Banana 2.
+      source: https://www.youtube.com/watch?v=Tlm5W0ODflM

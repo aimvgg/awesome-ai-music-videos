@@ -1,15 +1,47 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Naughty List
-artist: { name: SLOP★QUEEN, x: SlopQueenStar, youtube: slopqueenstar }
-video: { url: https://www.youtube.com/watch?v=crwUV93a5OY, duration_s: 179 }
-kind: [ music-video ]
+artist:
+  name: SLOP★QUEEN
+  x: SlopQueenStar
+  youtube: slopqueenstar
+video:
+  url: https://www.youtube.com/watch?v=crwUV93a5OY
+  duration_s: 179
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
-  generators: [ pika-labs ]
+  models:
+    - unknown
+  generators:
+    - pika-labs
   notes: SlopQueen built an advent calendar around Claudia. A custom character LoRA on MiniMax H3 Image kept the stills consistent, and the Suno recording drove Claudia’s performance in Pika H3.
-  sources: { pika-labs: { from: post }, suno: { from: post } }
+  sources:
+    pika-labs:
+      from: post
+    suno:
+      from: post
+    blender:
+      from: post
+  tools:
+    - blender
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: 3d
+      did: Built the calendar, paper rooms and Krampus in Blender.
+      source: https://www.youtube.com/watch?v=crwUV93a5OY
+      tool: blender
+    - part: stills
+      did: Generated stills of Claudia with a custom character LoRA on MiniMax H3 Image.
+      source: https://www.youtube.com/watch?v=crwUV93a5OY
+    - part: lip-sync
+      did: Used the song to drive the singing performance in Pika H3.
+      source: https://www.youtube.com/watch?v=crwUV93a5OY
+      tool: pika-labs

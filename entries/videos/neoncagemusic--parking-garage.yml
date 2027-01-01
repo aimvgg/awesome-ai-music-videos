@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   tools:
     - capcut
   notes: |-
@@ -24,3 +25,9 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: edit
+      did: Edited the AI anime footage in CapCut.
+      source: https://www.youtube.com/watch?v=T_6cnh5-6B4
+      tool: capcut

@@ -31,3 +31,13 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: song
+      did: Wrote the lyrics and made the song in Suno.
+      source: https://www.youtube.com/watch?v=RVl9LNceSa0
+      tool: suno
+    - part: 3d
+      did: Built the brides, lanterns and paperclips in Blender and rendered them on Macs.
+      source: https://www.youtube.com/watch?v=RVl9LNceSa0
+      tool: blender

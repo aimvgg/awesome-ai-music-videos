@@ -33,3 +33,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: edit
+      did: Selected fewer than a quarter of more than 1,100 generated clips for the final cut.
+      source: https://www.youtube.com/watch?v=yBV3GSrOiUc
+    - part: edit
+      did: Cut separate red and black silhouette animations into the color shots on the beat.
+      source: https://www.youtube.com/watch?v=yBV3GSrOiUc
+  time_spent: about four weeks

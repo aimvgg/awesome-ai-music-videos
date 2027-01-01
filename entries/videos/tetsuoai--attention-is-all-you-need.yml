@@ -1,15 +1,31 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Attention Is All You Need
-artist: {name: Tetsuo, x: tetsuoai, youtube: tetsuosi}
-video: {url: https://www.youtube.com/watch?v=gxYjLaJ1UTk, duration_s: 326, aspect: 16:9}
-kind: [music-video, explainer]
-tags: [multi-agent]
+artist:
+  name: Tetsuo
+  x: tetsuoai
+  youtube: tetsuosi
+video:
+  url: https://www.youtube.com/watch?v=gxYjLaJ1UTk
+  duration_s: 326
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+tags:
+  - multi-agent
 rating: general
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: SI-01 sings through the steps a language model takes to read a question. Tetsuo credits 129 agents with making 91 images and 112 clips over 25 hours.
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  time_spent: 25 hours
+  steps:
+    - part: agent-run
+      did: 129 agents made the video in 25 hours.
+      source: https://www.youtube.com/watch?v=gxYjLaJ1UTk

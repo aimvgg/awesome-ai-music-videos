@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: |-
     歌：KOTOHA（FULLBARS8）
     ※本作品は、FULLBARS8 制作チームが企画・作詞・演出・キャラクターデザインを行い、作曲・歌声・映像の生成にAIツールを用いて制作しています。
@@ -24,3 +25,8 @@ audio:
   tracks:
     - role: music
       title: 霧の谷を抜けて
+process:
+  steps:
+    - part: edit
+      did: The production team selected, edited and finished each shot by hand.
+      source: https://www.youtube.com/watch?v=e34ZzxvH9_U

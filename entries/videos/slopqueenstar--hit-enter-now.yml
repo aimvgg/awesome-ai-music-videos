@@ -1,12 +1,24 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Hit Enter Now
-artist: { name: SLOP★QUEEN, x: SlopQueenStar, youtube: slopqueenstar }
-video: { url: https://www.youtube.com/watch?v=z2KWMRM20qM, duration_s: 166 }
-kind: [ music-video ]
+artist:
+  name: SLOP★QUEEN
+  x: SlopQueenStar
+  youtube: slopqueenstar
+video:
+  url: https://www.youtube.com/watch?v=z2KWMRM20qM
+  duration_s: 166
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
+  models:
+    - unknown
   notes: A man thinks he is writing Claudia into existence. SlopQueen reverses their roles in this dance pop video, directing and editing the performance by the virtual singer.
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: edit
+      did: SlopQueen directed and edited the video.
+      source: https://www.youtube.com/watch?v=z2KWMRM20qM

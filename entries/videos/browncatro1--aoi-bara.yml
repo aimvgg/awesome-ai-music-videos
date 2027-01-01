@@ -21,6 +21,7 @@ made_with:
     - claude
     - claude-opus-5
     - claude-fable-5-1
+    - midjourney-v8-2
   notes: |-
     作詞・作曲・編集：Browncat
     音楽：SUNO 5.5
@@ -44,6 +45,12 @@ made_with:
       from: post
     claude-fable-5-1:
       from: post
+    midjourney:
+      from: post
+    midjourney-v8-2:
+      from: post
+  tools:
+    - midjourney
 evidence: artist-post
 i_am_the_artist: false
 audio:
@@ -52,3 +59,20 @@ audio:
       generator: suno
       models:
         - suno-v5-5
+process:
+  steps:
+    - part: song
+      did: Made the music in Suno 5.5.
+      source: https://www.youtube.com/watch?v=mF8hFCaS8Tg
+      tool: suno
+    - part: lyrics
+      did: Used Claude Fable and Opus to help write the lyrics.
+      source: https://www.youtube.com/watch?v=mF8hFCaS8Tg
+    - part: stills
+      did: Used Midjourney 8.2 alongside GPT Image 2, Seedream 5.0 Pro and Nano Banana Pro.
+      source: https://www.youtube.com/watch?v=mF8hFCaS8Tg
+      tool: midjourney
+      model: midjourney-v8-2
+    - part: edit
+      did: Edited the video in Filmora 5.
+      source: https://www.youtube.com/watch?v=mF8hFCaS8Tg

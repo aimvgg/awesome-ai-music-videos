@@ -13,7 +13,8 @@ kind:
   - music-video
 made_with:
   method: code-rendered
-  models: [unknown]
+  models:
+    - unknown
   agent: codex
   frameworks:
     - remotion
@@ -39,3 +40,8 @@ audio:
     - role: music
       generator: suno
       title: 夜の鏡、朝の窓
+process:
+  steps:
+    - part: motion
+      did: Used Codex and Remotion for animation and video production.
+      source: https://www.youtube.com/watch?v=1qTEZliov6I

@@ -1,19 +1,37 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: "2024: An AI Odyssey"
-artist: { name: Ben Nash, x: bennash, youtube: BenNash }
-video: { url: https://www.youtube.com/watch?v=s5qbtg6HpVM, duration_s: 728, aspect: other }
-kind: [ music-video ]
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=s5qbtg6HpVM
+  duration_s: 728
+  aspect: other
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
+  models:
+    - unknown
   notes: Ben Nash folded friends' music suggestions into one Suno prompt and mixed several tracks into a 12-minute set. He credits Runway in the video title.
-  sources: { suno: { from: post } }
+  sources:
+    suno:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, generator: suno } ] }
+audio:
+  tracks:
+    - role: music
+      generator: suno
 process:
   prompts:
     - stage: Song
       tool: Suno
       text: Deep tech psi dub Future Disco runway cinematic house, soma
+  steps:
+    - part: song
+      did: Combined the suggested styles in one Suno prompt, generated several tracks and mixed a 12-minute set.
+      source: https://www.youtube.com/watch?v=s5qbtg6HpVM
+      tool: suno

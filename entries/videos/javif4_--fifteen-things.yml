@@ -21,3 +21,9 @@ made_with:
       from: post
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: graphics
+      did: Used Claude to write 3,200 lines of code for a video with 400 photos and 12 clips.
+      source: https://www.youtube.com/watch?v=edM4UhJ8re4
+      model: claude

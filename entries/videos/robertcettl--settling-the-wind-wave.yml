@@ -13,7 +13,13 @@ kind:
   - music-video
 made_with:
   method: generative
-  models: [unknown]
+  models:
+    - unknown
   notes: This is my second AI-animated music video. I created the visuals and animation; the music and original illustrated performance come from a source video by @EmperorShun1 (art by 松石郎 / Songshilang).
 evidence: artist-post
 i_am_the_artist: false
+process:
+  steps:
+    - part: motion
+      did: Made new visuals and animation for a performance from @EmperorShun1, with original art by Songshilang.
+      source: https://www.youtube.com/watch?v=DmGGI6DM6NE

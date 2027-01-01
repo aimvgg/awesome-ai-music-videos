@@ -1,16 +1,46 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Ernie the Hernia
-artist: {name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok}
-video: {url: https://www.youtube.com/watch?v=vy2eK6IE2vo, duration_s: 167, aspect: 16:9}
-kind: [music-video]
-tags: [lip-sync]
+artist:
+  name: Oddwine Simwok
+  x: squidnibbler
+  youtube: OddwineSimwok
+video:
+  url: https://www.youtube.com/watch?v=vy2eK6IE2vo
+  duration_s: 167
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - lip-sync
 rating: general
 made_with:
   method: generative
-  models: [nano-banana-pro, kling, minimax-hailuo-3]
+  models:
+    - nano-banana-pro
+    - kling
+    - minimax-hailuo-3
   notes: Oddwine Simwok combined Kling 3 footage with MiniMax H3 performances in WAN2GP. OpenProteus doubled the resolution for the final cut.
-  sources: {nano-banana-pro: {from: post}, kling: {from: post}, minimax-hailuo-3: {from: post}}
+  sources:
+    nano-banana-pro:
+      from: post
+    kling:
+      from: post
+    minimax-hailuo-3:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 status: listed
+process:
+  steps:
+    - part: stills
+      did: Generated the starting images with Nano Banana Pro.
+      source: https://www.youtube.com/watch?v=vy2eK6IE2vo
+      model: nano-banana-pro
+    - part: motion
+      did: Generated footage with Kling 3.
+      source: https://www.youtube.com/watch?v=vy2eK6IE2vo
+      model: kling
+    - part: lip-sync
+      did: Used MiniMax H3 in WAN2GP on Pinokio for lip sync.
+      source: https://www.youtube.com/watch?v=vy2eK6IE2vo

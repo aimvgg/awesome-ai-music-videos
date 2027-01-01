@@ -34,3 +34,9 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Used Seedance 2.0 and Veo 3.1 Lite on Higgsfield.
+      source: https://www.youtube.com/watch?v=xbfiNoIzvYs
+      tool: higgsfield

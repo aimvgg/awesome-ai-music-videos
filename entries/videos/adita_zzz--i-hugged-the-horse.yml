@@ -15,6 +15,7 @@ made_with:
   method: code-rendered
   models:
     - claude
+    - gpt-6-astra
   agent: codex
   frameworks:
     - python
@@ -28,9 +29,16 @@ made_with:
       from: post
     suno:
       from: post
+    gpt-6-astra:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
 audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: graphics
+      did: Used GPT-6.3 Astra to draw in Python and Claude to direct the film.
+      source: https://www.youtube.com/watch?v=u1WErweksTo

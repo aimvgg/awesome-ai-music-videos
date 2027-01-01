@@ -1,15 +1,40 @@
 # yaml-language-server: $schema=../../schema/video.json
 type: video
 title: Good Truth
-artist: { name: Ben Nash, x: bennash, youtube: BenNash }
-video: { url: https://www.youtube.com/watch?v=S13uFkn6qdo, duration_s: 184, aspect: 16:9 }
-kind: [ music-video ]
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=S13uFkn6qdo
+  duration_s: 184
+  aspect: 16:9
+kind:
+  - music-video
 made_with:
   method: generative
-  models: [ unknown ]
-  generators: [ neural-frames ]
+  models:
+    - unknown
+  generators:
+    - neural-frames
   notes: Ben Nash recorded guitar and keyboard in Logic Pro and animated the track with Juggernaut SDXL in Neural Frames. The riff comes from Missy Mazzoli's Lies You Can Believe In.
-  sources: { neural-frames: { from: post } }
+  sources:
+    neural-frames:
+      from: post
 evidence: artist-post
 i_am_the_artist: false
-audio: { tracks: [ { role: music, source: recorded, artist: Ben Nash, title: Good Truth } ] }
+audio:
+  tracks:
+    - role: music
+      source: recorded
+      artist: Ben Nash
+      title: Good Truth
+process:
+  steps:
+    - part: song
+      did: Made the music in Logic Pro with a keyboard and guitar.
+      source: https://www.youtube.com/watch?v=S13uFkn6qdo
+    - part: motion
+      did: Made the audio-reactive video with Juggernaut SDXL in Neural Frames.
+      source: https://www.youtube.com/watch?v=S13uFkn6qdo
+      tool: neural-frames

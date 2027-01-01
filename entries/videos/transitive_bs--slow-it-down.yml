@@ -36,3 +36,7 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  time_spent: about a day
+  guide:
+    - https://www.transitivebullsh.it/projects/slow-it-down-ai-music-video

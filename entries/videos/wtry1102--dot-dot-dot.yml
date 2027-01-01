@@ -40,3 +40,12 @@ audio:
   tracks:
     - role: music
       generator: suno
+process:
+  steps:
+    - part: motion
+      did: Animated the video with Kling 4.5 Preview.
+      source: https://www.youtube.com/watch?v=C1BvT7tE7so
+      model: kling
+    - part: edit
+      did: Used Python and Claude Code for the dot effects and edit.
+      source: https://www.youtube.com/watch?v=C1BvT7tE7so
