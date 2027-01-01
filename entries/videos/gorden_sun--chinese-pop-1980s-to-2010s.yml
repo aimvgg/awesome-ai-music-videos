@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 华语乐坛，从1980年代到2010年代的流行音乐风格
+artist:
+  name: Gorden Sun
+  x: Gorden_Sun
+video:
+  url: https://x.com/Gorden_Sun/status/2120069883597832595
+  duration_s: 231
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Gorden Sun asked Fable 5.2 to play four decades of Chinese pop styles.
+  sources:
+    claude:
+      from: post
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

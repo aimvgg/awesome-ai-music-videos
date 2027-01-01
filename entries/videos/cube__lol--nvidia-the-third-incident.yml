@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "nvidia: the third incident"
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2121008441926017129
+  duration_s: 124
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  notes: Cube used the anime option in Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

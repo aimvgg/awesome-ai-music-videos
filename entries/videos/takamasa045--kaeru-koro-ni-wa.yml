@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 帰る頃には
+artist:
+  name: 伊藤貴將（いとぱん）
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2115729406618751102
+  duration_s: 59
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - grok
+  notes: Grok Bot drew the night road and streetlights in code and timed the lights and lyrics to the track.
+  sources:
+    grok:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

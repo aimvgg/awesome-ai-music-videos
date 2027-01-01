@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ドイツのカウントダウンイベント
+artist:
+  name: Schalke55
+  x: maniaclove4649
+video:
+  url: https://x.com/maniaclove4649/status/2116329672824992075
+  duration_s: 54
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Is it cringe if I try?
+artist:
+  name: Déborah
+  x: dvorahfr
+video:
+  url: https://x.com/dvorahfr/status/2115817636441256146
+  duration_s: 48
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  sources:
+    grok-imagine:
+      from: reply
+      url: https://x.com/dvorahfr/status/2115818022258581872
+    suno:
+      from: reply
+      url: https://x.com/dvorahfr/status/2115818022258581872
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

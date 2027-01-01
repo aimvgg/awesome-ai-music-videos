@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Second Birth
+artist:
+  name: Déborah
+  x: dvorahfr
+video:
+  url: https://x.com/dvorahfr/status/2115907524679381300
+  duration_s: 182
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Déborah reworked the opening and lip sync after taking down the first cut. The artist credits Grok Imagine and Suno.
+  sources:
+    grok-imagine:
+      from: reply
+      url: https://x.com/dvorahfr/status/2115909156083249506
+    suno:
+      from: reply
+      url: https://x.com/dvorahfr/status/2115909156083249506
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  steps:
+    - part: edit
+      did: Déborah revisited the opening and lip sync after taking down the first version.
+      source: https://x.com/dvorahfr/status/2115907810785394954
+evidence: artist-post
+i_am_the_artist: false
+status: listed

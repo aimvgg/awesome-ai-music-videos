@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I don't think those were regular brownies
+artist:
+  name: Captain HaHaa
+  x: CaptainHaHaa
+video:
+  url: https://x.com/CaptainHaHaa/status/2113648130709393708
+  duration_s: 109
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+rating: general
+made_with:
+  method: generative
+  models:
+    - kling-4-0
+  sources:
+    kling-4-0:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/CaptainHaHaa/status/2113654332445073903
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  answers:
+    - a: All the dialog was native the song was suno, that I added as a source in the prompt
+      url: https://x.com/CaptainHaHaa/status/2113654332445073903
+evidence: artist-post
+i_am_the_artist: false
+status: listed

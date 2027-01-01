@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: afterglow
+artist:
+  name: Leon Lin
+  x: LexnLin
+video:
+  url: https://x.com/LexnLin/status/2114422260346110358
+  duration_s: 231
+  aspect: 16:9
+kind:
+  - music-video
+  - 3d-scene
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  sources:
+    claude-opus-5-5:
+      from: post
+source_repo: https://github.com/Leonxlnx/afterglow
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: code
+      models:
+        - claude-opus-5-5
+process:
+  answers:
+    - a: |-
+        this is how I made this:
+        - Let Opus 5.5 Ultracode set up multi-agent workflows (builders, critics, fixers agents)
+        - Let Opus 5.5 write the song in code (1,131 notes) and play it with grand piano samples
+        - Let Opus 5.5 create the pianist using a MakeHuman base, then rig, dress and animate it
+        - and in the end rendered offline in headless Chrome with real motion blur on my integrated gpu 😭🙏🏻
+      url: https://x.com/LexnLin/status/2114422264389157313
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

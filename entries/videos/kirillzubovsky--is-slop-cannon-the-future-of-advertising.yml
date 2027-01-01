@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Is Slop Cannon the future of advertising?
+artist:
+  name: Kirill Zubovsky
+  x: kirillzubovsky
+video:
+  url: https://x.com/kirillzubovsky/status/2112643615302238622
+  duration_s: 167
+  aspect: 16:9
+kind:
+  - music-video
+  - product-promo
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: reply
+      url: https://x.com/kirillzubovsky/status/2112644260663050415
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  answers:
+    - a: |-
+        $37 for the whole thing. 
+
+        Bot wrote the lyrics, Suno I made them into a song, Bot uploaded everything into Slop Cannon, and finally SubtitlesKing gave me the closed captions.
+
+        Booya!
+      url: https://x.com/kirillzubovsky/status/2112644260663050415
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

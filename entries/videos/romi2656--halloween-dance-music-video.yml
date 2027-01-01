@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Halloween dance music video
+artist:
+  name: Romana
+  x: Romi2656
+video:
+  url: https://x.com/Romi2656/status/2116853063176581419
+  duration_s: 26
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Romana made the dance video with Sonilo.
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

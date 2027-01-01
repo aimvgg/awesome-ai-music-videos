@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude版チュートリアルMV
+artist:
+  name: 伊藤貴將（いとぱん）
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2116311292478976385
+  duration_s: 58
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  agent: claude-app
+  tools:
+    - suno
+  notes: The quoted instruction connects Suno MCP. The artist requested the song and video later in the same Claude chat.
+  sources:
+    claude:
+      from: post
+    suno:
+      from: post
+    claude-app:
+      from: post
+prompt:
+  shared: partial
+  text: SunoのMCPをつないで
+process:
+  prompt_post: https://x.com/takamasa045/status/2116311292478976385
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

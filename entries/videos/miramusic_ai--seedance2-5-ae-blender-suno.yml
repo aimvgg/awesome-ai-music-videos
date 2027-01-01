@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Seedance2.5×AE×blender×SUNO
+artist:
+  name: MiraMusic
+  x: MiraMusic_AI
+video:
+  url: https://x.com/MiraMusic_AI/status/2116449106222870682
+  duration_s: 55
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - seedance-2-5
+  tools:
+    - after-effects
+    - blender
+    - suno
+  sources:
+    seedance-2-5:
+      from: post
+    after-effects:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+process:
+  answers:
+    - a: ダンスモーションに関してはSeedance2.5！
+      url: https://x.com/MiraMusic_AI/status/2116492474386686223
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

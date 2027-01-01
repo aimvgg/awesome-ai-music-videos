@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Specs Make the World More Spexy
+artist:
+  name: Ranju
+  x: whatRanjuSaid
+video:
+  url: https://x.com/whatRanjuSaid/status/2116555038474572275
+  duration_s: 114
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: reply
+      url: https://x.com/whatRanjuSaid/status/2116556334212477141
+evidence: artist-post
+i_am_the_artist: false
+status: listed

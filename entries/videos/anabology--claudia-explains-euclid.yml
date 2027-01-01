@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Claudia Explains: Euclid"
+artist:
+  name: anabology
+  x: anabology
+video:
+  url: https://x.com/anabology/status/2112601639672566182
+  duration_s: 172
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+rating: general
+made_with:
+  method: hybrid
+  models:
+    - claude
+    - wan-3-0
+  tools:
+    - elevenlabs
+    - suno
+  frameworks:
+    - manim
+  sources:
+    claude:
+      from: post
+    wan-3-0:
+      from: reply
+      url: https://x.com/anabology/status/2112602156457197770
+    elevenlabs:
+      from: reply
+      url: https://x.com/anabology/status/2112602156457197770
+    suno:
+      from: reply
+      url: https://x.com/anabology/status/2112602156457197770
+    manim:
+      from: reply
+      url: https://x.com/anabology/status/2112602156457197770
+process:
+  answers:
+    - a: Pretty fun to make, Elevenlabs + Suno + Earshot + Manim -> wan 3.0 prime
+      url: https://x.com/anabology/status/2112602156457197770
+    - a: Cloned her voice from suno into elevenlabs
+      url: https://x.com/anabology/status/2112603019372028236
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

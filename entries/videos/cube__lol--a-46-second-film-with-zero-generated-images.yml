@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A 46-second film with zero generated images
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2119904449556832554
+  duration_s: 46
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Claude Fable 5.2 wrote the code for every frame and every note.
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: code
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

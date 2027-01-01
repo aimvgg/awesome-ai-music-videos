@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Drive to heaven
+artist:
+  name: Synopsis
+  x: abhinavflac
+video:
+  url: https://x.com/abhinavflac/status/2119875975131676827
+  duration_s: 75
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: The artist credits Fable 5.2.
+  sources:
+    claude:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

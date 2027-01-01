@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: My first AI music video
+artist:
+  name: トラッカーちゃん
+  x: truckerchan
+video:
+  url: https://x.com/truckerchan/status/2114135726921290079
+  duration_s: 38
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: edit
+  models:
+    - unknown
+  notes: The artist used SD 1.5 and a pixelization LoRA for the chip sequence, alongside screenshots and gameplay from a game made in Godot.
+process:
+  steps:
+    - part: graphics
+      did: The artist made the game in Godot.
+      source: https://x.com/truckerchan/status/2114139326640763307
+  answers:
+    - a: Thank you, I think this one was pretty easy since it's mainly screenshots and a little gameplay, Just the one trick is all.
+      url: https://x.com/truckerchan/status/2114148318309933387
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

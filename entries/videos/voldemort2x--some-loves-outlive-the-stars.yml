@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Some loves outlive the stars.
+artist:
+  name: SPACELESS
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2118762496626401363
+  duration_s: 315
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  sources:
+    grok-imagine:
+      from: post
+audio:
+  tracks:
+    - role: vocals
+      artist: SPACELESS
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Can AI Play?
+artist:
+  name: SarfarazH+
+  x: _sarfarazh
+video:
+  url: https://x.com/_sarfarazh/status/2115127571537150139
+  duration_s: 70
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  notes: The artist tagged MiniMax H3 in a test of how closely the instruments follow a supplied track.
+  sources:
+    minimax-hailuo-3:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

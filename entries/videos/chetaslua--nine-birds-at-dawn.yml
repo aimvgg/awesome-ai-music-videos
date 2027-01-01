@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Nine birds at dawn
+artist:
+  name: Chetaslua
+  x: chetaslua
+video:
+  url: https://x.com/chetaslua/status/2120616372434837677
+  duration_s: 211
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Claude Fable 5.2 modeled nine birds in code. A mourning dove sings the first note.
+  sources:
+    claude:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: code
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

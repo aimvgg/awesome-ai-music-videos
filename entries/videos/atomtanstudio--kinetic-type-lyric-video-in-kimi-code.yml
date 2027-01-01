@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Kinetic type lyric video in Kimi Code
+artist:
+  name: Rich · Atom Tan Studio
+  x: atomtanstudio
+video:
+  url: https://x.com/atomtanstudio/status/2114475719648743441
+  duration_s: 285
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+  - motion-graphics
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - unknown
+  notes: The artist used Kimi Code desktop with K3.1 Pro Max. The video took 58 minutes to complete.
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

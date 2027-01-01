@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: What Shall We Do with the Drunken Hegseth?
+artist:
+  name: Drew Ponder
+  x: drew_ponder
+video:
+  url: https://x.com/drew_ponder/status/2113042650651644340
+  duration_s: 30
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok
+  notes: The artist used Grok bots for the entire video.
+  sources:
+    grok:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

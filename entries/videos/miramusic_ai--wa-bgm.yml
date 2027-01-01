@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 雰囲気だけはカッコいい和BGM
+artist:
+  name: MiraMusic
+  x: MiraMusic_AI
+video:
+  url: https://x.com/MiraMusic_AI/status/2113264109534015766
+  duration_s: 31
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+    - flux
+  tools:
+    - fal
+  notes: MiraMusic names Opus 5.5, fal.ai and FLUX3Max. The prompt asks for a Premiere edit.
+  sources:
+    claude-opus-5-5:
+      from: post
+    flux:
+      from: post
+    fal:
+      from: post
+prompt:
+  shared: full
+  text: |-
+    和風曲の冒頭30秒のカッコいい和風テイストのMV作って。
+     素材は○○にあるから適当にFLUX3Maxで作っちゃって！ premiereで編集よろしく！
+    曲調に合わせて気持ちよくなれる高速カット。
+    いつも使ってるskillも参照でっ！
+process:
+  prompt_post: https://x.com/MiraMusic_AI/status/2113264109534015766
+  answers:
+    - a: 費用4ドルくらいです。
+      url: https://x.com/MiraMusic_AI/status/2113264454700036249
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "Periodic Table: How and when elements born song"
+artist:
+  name: Chetaslua
+  x: chetaslua
+video:
+  url: https://x.com/chetaslua/status/2112921734274044175
+  duration_s: 149
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  frameworks:
+    - javascript
+  notes: Opus 5.5 wrote the lyrics and animated the periodic table in JavaScript.
+  sources:
+    claude-opus-5-5:
+      from: post
+    javascript:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sunoの設定手順を歌にしたチュートリアルMV
+artist:
+  name: 伊藤貴將（いとぱん）
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2116130147132956738
+  duration_s: 55
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  agent: claude-code
+  notes: Codex handled setup. Suno MCP supplied the song and timing. The artist used Claude Code with Opus 5.5 for the video.
+  sources:
+    claude-opus-5-5:
+      from: post
+    claude-code:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  answers:
+    - a: Thanks Leo! 🙌 Honestly, nothing was tricky. I just let Codex handle the whole setup 😂 Once it was connected, the beat & lyric timing from the MCP made syncing the visuals easy 🎶
+      url: https://x.com/takamasa045/status/2116132442402902436
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

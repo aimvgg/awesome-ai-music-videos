@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hold Fire
+artist:
+  name: Jade Q Wang
+  x: qiqing
+video:
+  url: https://x.com/qiqing/status/2116907618241241450
+  duration_s: 239
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+    - seedance-2-5
+    - seedance-2-0
+    - veo
+    - nano-banana-pro
+  tools:
+    - whisper
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+    seedance-2-5:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+    seedance-2-0:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+    veo:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+    nano-banana-pro:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+    whisper:
+      from: reply
+      url: https://x.com/qiqing/status/2116914507020705876
+process:
+  answers:
+    - a: |-
+        Yes! And my creative process was actually a bit different this time. I gave Opus 5.5 access to 4 volumes of poetry written by me and asked them to compose a song (based on our discussion) using only lines that I personally wrote. And then we went back and did a rhyming pass.
+
+        Also, animated by Opus 5.5 with a large supporting cast of models (listed on the credits screen): Seedance 2.5 · Seedance 2.0 · Veo 3.1 · Nano Banana Pro · P-Image Upscale · FLUX Video Upscale · BS-RoFormer · Whisper · Parakeet · GPT-4o Transcribe · Grok STT · MediaPipe
+      url: https://x.com/qiqing/status/2116914507020705876
+evidence: artist-post
+i_am_the_artist: false
+status: listed

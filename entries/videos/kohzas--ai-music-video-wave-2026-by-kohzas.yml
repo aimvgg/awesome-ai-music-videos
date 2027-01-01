@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI MUSIC VIDEO WAVE 2026 by kohzas
+artist:
+  name: kohzas
+  x: kohzas
+video:
+  url: https://x.com/kohzas/status/2116821764407996762
+  duration_s: 180
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok
+  sources:
+    grok:
+      from: reply
+      url: https://x.com/kohzas/status/2116869848127164523
+process:
+  steps:
+    - part: motion
+      did: The artist used Gemini and Grok for the video.
+      source: https://x.com/kohzas/status/2116869848127164523
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: あと2日
+artist:
+  name: 伊藤貴將（いとぱん）
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2120088001464385866
+  duration_s: 63
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+rating: general
+made_with:
+  method: hybrid
+  models:
+    - grok
+  tools:
+    - suno
+  notes: The artist used Suno MCP and Grok Bot, combining character images with backgrounds drawn in code.
+  sources:
+    grok:
+      from: post
+    suno:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

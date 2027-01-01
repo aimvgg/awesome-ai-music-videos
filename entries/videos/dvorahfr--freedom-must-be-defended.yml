@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freedom must be defended
+artist:
+  name: Déborah
+  x: dvorahfr
+video:
+  url: https://x.com/dvorahfr/status/2117304454932558172
+  duration_s: 170
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  sources:
+    grok-imagine:
+      from: reply
+      url: https://x.com/dvorahfr/status/2117305158162141694
+    suno:
+      from: reply
+      url: https://x.com/dvorahfr/status/2117305158162141694
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  answers:
+    - a: |-
+        No editing software. Grok Bot did everything: script, images, animation, beat-synced edit, graph and titles. 
+
+        Images & animation: Grok Imagine
+
+        Music: Suno
+
+         Data: Maddison Project 2023, IMF WEO Oct 2026
+      url: https://x.com/dvorahfr/status/2117305158162141694
+evidence: artist-post
+i_am_the_artist: false
+status: listed

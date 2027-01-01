@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: An original space-opera overture
+artist:
+  name: imjustnewatai
+  x: imjustnewatai
+video:
+  url: https://x.com/imjustnewatai/status/2119991883997045049
+  duration_s: 122
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Fable 5.2 composed the overture and animated the opening sequence in code.
+  sources:
+    claude:
+      from: post
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

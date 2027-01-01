@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: COLD SIGNAL
+artist:
+  name: Cube
+  x: cube__lol
+video:
+  url: https://x.com/cube__lol/status/2115937069726081144
+  duration_s: 92
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: post
+audio:
+  tracks:
+    - role: music
+      artist: Cube
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rain. A woman in a dark coat. A city that never sits still
+artist:
+  name: Mira Sterling
+  x: Chaemate_
+video:
+  url: https://x.com/Chaemate_/status/2114610112950419690
+  duration_s: 38
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - freebeat
+  sources:
+    freebeat:
+      from: post
+process:
+  answers:
+    - a: |-
+        This song is about running through a city at night and refusing to be caught, so I wanted the picture to run too: rainy glass, brick alleys, a rooftop under stormy clouds.
+
+        The line that started the whole look: "Chrome towers bleed electric light."
+
+        Do you hear your songs as scenes too? 👀
+        #freebeat
+      url: https://x.com/Chaemate_/status/2114610116481647076
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

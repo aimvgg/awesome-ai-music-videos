@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WHAT DID I JUST SAY?
+artist:
+  name: A.J.
+  x: aj_dev_smith
+video:
+  url: https://x.com/aj_dev_smith/status/2119567651802689551
+  duration_s: 220
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  notes: The artist credits Opus 5.5 (Nyquist) for sound and video and @jamesonhodge for the Chimera synth.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - role: music
+      source: generated
+      models:
+        - claude-opus-5-5
+      code_engine: Chimera
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

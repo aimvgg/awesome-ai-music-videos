@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NASA launch footage cut to a Claude track
+artist:
+  name: zeal
+  x: zealcaiden
+video:
+  url: https://x.com/zealcaiden/status/2120585067764519187
+  duration_s: 32
+  aspect: 9:16
+kind:
+  - music-video
+  - footage-edit
+rating: general
+made_with:
+  method: edit
+  models:
+    - claude
+  notes: Claude agents built a video editor and used it to cut NASA footage to their own track. The artist mentions Fable.
+  sources:
+    claude:
+      from: post
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

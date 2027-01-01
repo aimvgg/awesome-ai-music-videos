@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lost in Colors
+artist:
+  name: Stoned🍄Ape
+  x: StonedApe
+video:
+  url: https://x.com/StonedApe/status/2115451138514554916
+  duration_s: 72
+  aspect: 1:1
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - midjourney-image
+    - grok
+  generators:
+    - midjourney
+  sources:
+    midjourney-image:
+      from: reply
+      url: https://x.com/StonedApe/status/2115467429010936109
+    grok:
+      from: reply
+      url: https://x.com/StonedApe/status/2115467429010936109
+    midjourney:
+      from: reply
+      url: https://x.com/StonedApe/status/2115467429010936109
+    suno:
+      from: reply
+      url: https://x.com/StonedApe/status/2115467429010936109
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+process:
+  answers:
+    - a: Suno for the music, midjourney for the images, and grok to animate. I just stitch them all together in a photo editor app all from my phone
+      url: https://x.com/StonedApe/status/2115467429010936109
+evidence: artist-post
+i_am_the_artist: false
+status: listed

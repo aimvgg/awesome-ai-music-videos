@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Trick or Dance! | なまなりのうた
+artist:
+  name: なまなり あい
+  x: AiNamanari33743
+video:
+  url: https://x.com/AiNamanari33743/status/2119420362656235894
+  duration_s: 70
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - tapnow
+  notes: The artist used TapNow CineMap for previsualization and labels the post as promotional.
+  sources:
+    tapnow:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: what if love isn’t a beginning…
+artist:
+  name: SPACELESS
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2118791566072406396
+  duration_s: 312
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: SPACELESS credits their own voice.
+  sources:
+    grok-imagine:
+      from: post
+audio:
+  tracks:
+    - role: vocals
+      artist: SPACELESS
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

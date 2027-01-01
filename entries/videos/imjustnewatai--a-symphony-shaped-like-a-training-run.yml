@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A symphony shaped like a training run
+artist:
+  name: imjustnewatai
+  x: imjustnewatai
+video:
+  url: https://x.com/imjustnewatai/status/2120383964686729410
+  duration_s: 129
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Fable 5.2 wrote a symphony whose orchestra learns the key, pulse, harmony and melody from noise.
+  sources:
+    claude:
+      from: post
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

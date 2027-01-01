@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: First video out of the slop cannon
+artist:
+  name: Jobi
+  x: jobi_armstrong
+video:
+  url: https://x.com/jobi_armstrong/status/2116040643126734974
+  duration_s: 202
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: post
+process:
+  steps:
+    - part: motion
+      did: The artist describes MiniMax H3 as the video engine behind Slop Cannon.
+      source: https://x.com/jobi_armstrong/status/2116175907761377460
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed
