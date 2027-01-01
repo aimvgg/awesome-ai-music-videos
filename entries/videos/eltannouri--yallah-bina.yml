@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Yallah Bina
+artist:
+  name: Eltan
+  x: Eltannouri
+  youtube: eltannouri
+video:
+  url: https://www.youtube.com/watch?v=-ntn0nP_8Ms
+  duration_s: 120
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Artist: Eltan
+    Music video: Eltan Nouri Studio
+    Visuals created with AI tools.
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dot Dot Dot
+artist:
+  name: WTRoom
+  x: wtry1102
+  youtube: wtry1102
+video:
+  url: https://www.youtube.com/watch?v=C1BvT7tE7so
+  duration_s: 133
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - kling
+  agent: claude-code
+  frameworks:
+    - python
+  notes: |-
+    Director: WTR
+    Animation: Kling 4.5 Preview
+    Character Design: Niji V8
+    Music: Suno
+    Dot Effects & Edit: Python / Claude Code
+    This work was made with generative AI for video, character design and music.
+  sources:
+    claude-code:
+      from: post
+    kling:
+      from: post
+    python:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

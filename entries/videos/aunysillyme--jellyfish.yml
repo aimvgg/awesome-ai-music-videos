@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jellyfish
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=RbNW5kdJ8C8
+  duration_s: 184
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Music made with Suno, mastered with a custom Python mastering engine
+    Video: built from AI clips
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

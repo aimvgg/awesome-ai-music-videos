@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Sound of Your Key
+artist:
+  name: Shikoba_86 | AI Prompter
+  x: shikoba_86
+  youtube: Shikoba_86
+video:
+  url: https://www.youtube.com/watch?v=Kiib3tfBKuI
+  duration_s: 86
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - nano-banana-pro
+    - seedream
+    - seedance-2-5
+  generators:
+    - magnific
+    - capcut-dreamina
+  notes: |-
+    Visual Creation: Magnific · Dreamina · Nano Banana Pro · Seedream 5.5
+    Video Generation: Dreamina Seedance 2.5 · Draft + 1080p
+    Music: Created with Suno AI
+  sources:
+    nano-banana-pro:
+      from: post
+    seedream:
+      from: post
+    seedance-2-5:
+      from: post
+    magnific:
+      from: post
+    capcut-dreamina:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

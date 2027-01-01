@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Clinks
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=yV-8arAXxxc
+  duration_s: 158
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - veo
+  notes: Music by Auny, created with Suno. Animated visuals created with Veo 3.1 Fast.
+  sources:
+    veo:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

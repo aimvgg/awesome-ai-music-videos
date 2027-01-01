@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 私たちはどこへ向かうのか
+artist:
+  name: stoat790
+  x: stoat790
+  youtube: stoat790
+video:
+  url: https://www.youtube.com/watch?v=LNBGl6O-w2c
+  duration_s: 252
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - nano-banana-pro
+    - veo
+  generators:
+    - higgsfield
+  notes: Created by stoat790 using Suno, Higgsfield (Nano Banana Pro, Veo 3.1 Lite), Microsoft Clipchamp, Canva
+  sources:
+    nano-banana-pro:
+      from: post
+    veo:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

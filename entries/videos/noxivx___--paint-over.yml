@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: PAINT OVER
+artist:
+  name: NØYZZ
+  x: NoXivx___
+  youtube: NØYZZOfficial
+video:
+  url: https://www.youtube.com/watch?v=mbXEtsKvuzs
+  duration_s: 262
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: 音楽と映像の制作に生成AIを使用しています。
+evidence: artist-post
+i_am_the_artist: false

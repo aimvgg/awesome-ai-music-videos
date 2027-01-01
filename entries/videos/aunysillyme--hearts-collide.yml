@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hearts Collide
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=rZm4HRf8A4Y
+  duration_s: 147
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Music made with Suno, mastered with a custom Python mastering engine
+    Video: built from AI-generated clips
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: GAME
+artist:
+  name: kinopiko
+  x: ai_kinop
+  youtube: ai_kinop
+video:
+  url: https://www.youtube.com/watch?v=yibQZz_mkWo
+  duration_s: 114
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - midjourney
+  notes: |-
+    Music / Visual：Suno, Midjourney, Genspark
+    Lyrics / Edit / Direction：kinoP, Premiere
+  sources:
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

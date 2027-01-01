@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Graveyard Echoes
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=zpGqIGvIQkE
+  duration_s: 205
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+    - veo
+  notes: Music by Auny, created with Suno. Animated visuals created with Grok Imagine and Google Veo.
+  sources:
+    grok-imagine:
+      from: post
+    veo:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

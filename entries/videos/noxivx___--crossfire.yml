@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: CROSSFIRE
+artist:
+  name: NØYZZ
+  x: NoXivx___
+  youtube: NØYZZOfficial
+video:
+  url: https://www.youtube.com/watch?v=XQz2ln5caL0
+  duration_s: 178
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - tapnow
+  notes: 音楽制作にはSuno、映像制作にはTapNowなどの生成AIを使用しています。
+  sources:
+    tapnow:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: City Lights Bloom (Evening Breeze)
+artist:
+  name: stoat790
+  x: stoat790
+  youtube: stoat790
+video:
+  url: https://www.youtube.com/watch?v=EYTdsZExw84
+  duration_s: 202
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - kling
+    - veo
+  generators:
+    - higgsfield
+  notes: Created by stoat790 using Suno, Whisk, HiggsField (Kling 3.0, Veo), Microsoft Clipchamp, Canva
+  sources:
+    kling:
+      from: post
+    veo:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

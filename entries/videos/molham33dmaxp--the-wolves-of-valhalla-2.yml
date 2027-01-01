@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THE WOLVES OF VALHALLA 2
+artist:
+  name: Wolf Team Molham
+  x: Molham33dmaxp
+  youtube: WolfTeamMolham
+video:
+  url: https://www.youtube.com/watch?v=bxBCKUYRfVE
+  duration_s: 378
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - freebeat
+    - higgsfield
+  notes: |-
+    Cinematic AI Music Video
+    Created using Freebeat AI, Higgsfield Happy Wan and Wondershare Filmora.
+  sources:
+    freebeat:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

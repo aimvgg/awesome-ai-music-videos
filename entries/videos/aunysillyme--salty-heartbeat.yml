@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Salty Heartbeat
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=IJ-tGgexUaQ
+  duration_s: 148
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - veo
+  notes: Music made with Suno and mastered with a custom Python mastering engine. Video created from AI-generated stills animated with Veo 3.1 Fast in Adobe Firefly.
+  sources:
+    veo:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

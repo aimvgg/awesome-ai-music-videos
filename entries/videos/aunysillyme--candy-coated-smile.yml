@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Candy-Coated Smile
+artist:
+  name: Auny 🧡
+  x: AunySillyMe
+  youtube: aunysillyme
+video:
+  url: https://www.youtube.com/watch?v=TVUs7jfeqZg
+  duration_s: 152
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "Disclosure: Created with AI-assisted music production and AI-assisted dark painterly visual animation, directed and edited by Auny."
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Nightshade
+artist:
+  name: Atom Tan Studio
+  x: atomtanstudio
+  youtube: atomtanstudio
+video:
+  url: https://www.youtube.com/watch?v=MaAoHGXIT1M
+  duration_s: 209
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedream
+    - minimax-hailuo-3
+  notes: |-
+    Artist: Min-Ji
+    Visuals & Direction: Sound / Vision x Atom Tan Studio
+    Music: ACE Music v1.1 Preview
+    Character & Storyboard Stills: Recraft Seedream 5.5
+    Video Synthesis: Local MiniMax H3 2-Pass (1080p native, Crisp INT8 VAE)
+  sources:
+    seedream:
+      from: post
+    minimax-hailuo-3:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

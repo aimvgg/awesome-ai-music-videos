@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Feel Myself (late-night glow)
+artist:
+  name: stoat790
+  x: stoat790
+  youtube: stoat790
+video:
+  url: https://www.youtube.com/watch?v=9vyWlfn1uYI
+  duration_s: 111
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - veo
+    - kling
+  generators:
+    - higgsfield
+  notes: Created by stoat790 using Suno, Higgsfield (Veo 3.1 Lite, Kling 3.0), Microsoft Clipchamp, Canva
+  sources:
+    veo:
+      from: post
+    kling:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 届かない青
+artist:
+  name: WTRoom
+  x: wtry1102
+  youtube: wtry1102
+video:
+  url: https://www.youtube.com/watch?v=VL8M3-rLDNg
+  duration_s: 137
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - nano-banana
+  generators:
+    - flova
+    - higgsfield
+  notes: |-
+    制作：Flova.ai（無料→Starter） / Higgsfield（無料10で1カット） / Grok素材も一部使用
+    Music：Suno
+    Character Design: WTR × Nanobanana
+    AI Generated: Flova.AI/Grok
+    Video Editing: Filmora
+  sources:
+    nano-banana:
+      from: post
+    flova:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hey Humans
+artist:
+  name: AI Screensmith
+  x: aiscreensmith
+  youtube: aiscreensmith
+video:
+  url: https://www.youtube.com/watch?v=qXMznTshOpg
+  duration_s: 122
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Created using Suno
+    Generated using VideoExpress.ai, a Generative AI filmmaking platform
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

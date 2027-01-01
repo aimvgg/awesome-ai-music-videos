@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FLICK FLICKER
+artist:
+  name: WTRoom
+  x: wtry1102
+  youtube: wtry1102
+video:
+  url: https://www.youtube.com/watch?v=SL4M0y4wLfY
+  duration_s: 208
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - gpt-image
+    - seedance-2-0
+  agent: codex
+  generators:
+    - tapnow
+  tools:
+    - capcut
+  notes: |-
+    Music / Lyrics / Direction / Edit：WTR
+    AI Music Generation：Suno
+    Character Design：GPT-Image
+    Image Board：GPT-Image / Grok Image
+    Prompt Design & Workflow Support：Codex
+    AI Video Generation：TapNow ・CapCut/ Seedance 2
+    Video Editing：Filmora
+  sources:
+    codex:
+      from: post
+    gpt-image:
+      from: post
+    seedance-2-0:
+      from: post
+    tapnow:
+      from: post
+    capcut:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

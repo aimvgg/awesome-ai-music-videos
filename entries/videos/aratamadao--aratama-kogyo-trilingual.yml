@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 璞工業 Trilingual
+artist:
+  name: aratama 璞
+  x: aratamadao
+  youtube: aratamadao
+video:
+  url: https://www.youtube.com/watch?v=G0fYJFxfkXs
+  duration_s: 71
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Video: Runway Gen-3
+    Sound: Suno
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

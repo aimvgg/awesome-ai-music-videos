@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hall of Dawn (intimate and haunting)
+artist:
+  name: stoat790
+  x: stoat790
+  youtube: stoat790
+video:
+  url: https://www.youtube.com/watch?v=lA7CUmY1kLg
+  duration_s: 221
+  aspect: 1:1
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - nano-banana-pro
+    - kling
+  generators:
+    - higgsfield
+  notes: Created by stoat790 using Suno, HiggsField (Nano Banana Pro, Kling 3.0, Kling 2.6), Microsoft Clipchamp, Canva
+  sources:
+    nano-banana-pro:
+      from: post
+    kling:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

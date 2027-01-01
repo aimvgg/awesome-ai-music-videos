@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bubbles in the Dusk (Original v55)
+artist:
+  name: stoat790
+  x: stoat790
+  youtube: stoat790
+video:
+  url: https://www.youtube.com/watch?v=xbfiNoIzvYs
+  duration_s: 194
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedance-2-0
+    - veo
+  generators:
+    - higgsfield
+  notes: Created by stoat790 using Suno, Higgsfield (Seedance 2.0, Veo 3.1 Lite), Microsoft Clipchamp, Canva
+  sources:
+    seedance-2-0:
+      from: post
+    veo:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

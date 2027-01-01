@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pleasentville
+artist:
+  name: Shikoba_86 | AI Prompter
+  x: shikoba_86
+  youtube: Shikoba_86
+video:
+  url: https://www.youtube.com/watch?v=21EYOLFlFME
+  duration_s: 127
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - seedance
+  notes: |-
+    Video : Seedance
+    Music: Suno
+  sources:
+    seedance:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

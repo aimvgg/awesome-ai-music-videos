@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SKYLINE
+artist:
+  name: WTRoom
+  x: wtry1102
+  youtube: wtry1102
+video:
+  url: https://www.youtube.com/watch?v=NefbQFKf-u8
+  duration_s: 207
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - kling
+    - claude
+  frameworks:
+    - python
+  generators:
+    - midjourney
+  tools:
+    - capcut
+    - topaz
+    - ffmpeg
+  agent: codex
+  notes: |-
+    Direction:WTR
+    Video:CapCut 動画スタジオ(Kling 4.5 Preview / HappyWan)
+    Music:Suno v6.1
+    Sound Effects:ElevenLabs
+    Character Design:Midjourney / MUSE Image
+    Upscale:Topaz(ElevenLabs)
+    VFX・Edit:Claude / OpenAI Codex、Python / OpenCV / FFmpeg
+    ※映像、楽曲、歌声の制作に生成AIを使用しています。
+  sources:
+    codex:
+      from: post
+    kling:
+      from: post
+    claude:
+      from: post
+    python:
+      from: post
+    midjourney:
+      from: post
+    capcut:
+      from: post
+    topaz:
+      from: post
+    ffmpeg:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

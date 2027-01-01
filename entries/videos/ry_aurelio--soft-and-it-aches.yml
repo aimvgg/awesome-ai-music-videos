@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Soft And It Aches
+artist:
+  name: Aurelio
+  x: ry_aurelio
+  youtube: ry_Aurelio
+video:
+  url: https://www.youtube.com/watch?v=hNyRHFFYYUA
+  duration_s: 204
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    Music generated with Suno
+    Lyrics / Visual Direction / MV Production：Aurelio
+    AI Music Video
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

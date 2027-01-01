@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Taurus
+artist:
+  name: FULLBARS8
+  x: fullbars8
+  youtube: fullbars8
+video:
+  url: https://www.youtube.com/watch?v=RD3aqWRToPo
+  duration_s: 214
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    企画・作詞・演出・キャラクターデザイン：FULLBARS8 制作チーム
+    作曲・編曲：FULLBARS8 制作チーム、AIツール
+    歌声：AIツール
+    映像の生成：AIツール
+    カットの選定・編集・仕上げも制作チームが一つずつ手作業で行っています。登場人物は架空の人物です。
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: Taurus

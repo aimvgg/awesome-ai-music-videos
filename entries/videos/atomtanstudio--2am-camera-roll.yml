@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 2AM Camera Roll
+artist:
+  name: Atom Tan Studio
+  x: atomtanstudio
+  youtube: atomtanstudio
+video:
+  url: https://www.youtube.com/watch?v=dx1vuDj0X_Q
+  duration_s: 184
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+    - seedream
+  tools:
+    - demucs
+  notes: |-
+    Produced by Atom Tan Studio · Built with Sound and Vision
+    • Music: ACE Music v1.1 Preview (132 BPM, 48 kHz lossless master)
+    • Character Sheet & 33-Shot Storyboard: Recraft (Seedream 5.5)
+    • Video & Native Lip-Sync: Local MiniMax H3 2-Pass (1920×1080 native) with Crisp INT8 VAE on RTX 5090 + Demucs vocal stem alignment
+  sources:
+    minimax-hailuo-3:
+      from: post
+    seedream:
+      from: post
+    demucs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
