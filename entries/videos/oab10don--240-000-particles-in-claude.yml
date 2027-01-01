@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 240,000 particles in Claude
+artist: {x: oab10don}
+video: {url: https://x.com/oab10don/status/2117408813527765495, duration_s: 30, aspect: 16:9}
+kind: [music-video]
+tags: [beat-sync, uncertain]
+rating: general
+made_with: {method: code-rendered, models: [claude-opus-5-5], notes: "Letters break into 240,000 particles. Claude synthesized the music in code and synchronized the animation to it.", sources: {claude-opus-5-5: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: code}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: graphics, did: "Broke text into 240,000 particles moving in three dimensions.", source: https://x.com/oab10don/status/2117408813527765495, model: claude-opus-5-5}
+    - {part: song, did: Synthesized music in code and synced it to the animation., source: https://x.com/oab10don/status/2117408813527765495, model: claude-opus-5-5}

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christmas With Myself
+artist: {x: kellyeld}
+video: {url: https://x.com/kellyeld/status/2120520253625295345, duration_s: 232, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Kelly Boesch made this video for a week of Christmas song releases.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sour Roulette
+artist: {x: popisinger}
+video: {url: https://x.com/popisinger/status/2138082723268821302, duration_s: 171, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  frameworks: [threejs]
+  notes: Claude Opus 5.6 built the characters, dance and camera moves in Three.js for PoPi’s song.
+  sources: {claude: {from: post}, threejs: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

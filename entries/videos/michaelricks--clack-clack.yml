@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Clack, Clack
+artist: {x: michaelricks}
+video: {url: https://x.com/michaelricks/status/2115294540206612889, duration_s: 125, aspect: 9:16}
+kind: [music-video]
+tags: [original-song, uncertain, vertical]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist set the Halloween video for an original song in Elizabeth City, North Carolina.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

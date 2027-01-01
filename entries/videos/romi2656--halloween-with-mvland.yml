@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Halloween with MVLAND
+artist: {x: Romi2656}
+video: {url: https://x.com/Romi2656/status/2115037528994533621, duration_s: 37, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [mvland]
+  notes: Romana made the Halloween music video in MVLAND.
+  sources: {mvland: {from: post}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

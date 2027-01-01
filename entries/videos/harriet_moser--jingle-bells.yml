@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jingle Bells
+artist: {x: harriet_moser}
+video: {url: https://x.com/harriet_moser/status/2132103928506458376, duration_s: 75, aspect: 16:9}
+kind: [music-video]
+tags: [cover-song]
+rating: general
+made_with: {method: generative, models: [midjourney-image, minimax-hailuo-3-max], generators: [midjourney, openart], tools: [chatgpt], notes: The artist separated a Midjourney reference into layers and gave them to OpenArt Director with a Suno recording., sources: {midjourney-image: {from: post}, minimax-hailuo-3-max: {from: post}, midjourney: {from: post}, openart: {from: post}, chatgpt: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+prompt: {shared: full, text: "Create a bold, cinematic music video"}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Made a reference image and separated it into layers with Nano Banana 3., source: https://x.com/harriet_moser/status/2132103928506458376, model: midjourney-image}
+    - {part: motion, did: Uploaded the layers with the Suno track and prompted Director., source: https://x.com/harriet_moser/status/2132103928506458376, tool: openart}

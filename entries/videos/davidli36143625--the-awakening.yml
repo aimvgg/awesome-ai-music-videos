@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Awakening
+artist: {x: DavidLi36143625}
+video: {url: https://x.com/DavidLi36143625/status/2137092834926927929, duration_s: 228, aspect: 1:1}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: generative, models: [grok-imagine], notes: The artist mapped the finished instrumental track with Gemini and used that timeline to plan the shots in Grok Imagine., sources: {grok-imagine: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: song, did: Generated the instrumental and mapped its progression in Gemini., source: https://x.com/DavidLi36143625/status/2137092834926927929, tool: suno}
+    - {part: motion, did: Generated the images and video from a shot plan timed to the track., source: https://x.com/DavidLi36143625/status/2137092834926927929, model: grok-imagine}

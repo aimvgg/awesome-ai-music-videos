@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Wake up, Commander
+artist: {x: PsyDuckisking}
+video: {url: https://x.com/PsyDuckisking/status/2132656822326898955, duration_s: 253, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: generative, models: [seedance-2-0, gpt-image, midjourney-image, claude], generators: [capcut-dreamina, midjourney], notes: The artist split the track into nine stems and used the isolated lead vocal to time 17 shots., sources: {seedance-2-0: {from: post}, gpt-image: {from: post}, midjourney-image: {from: post}, claude: {from: post}, capcut-dreamina: {from: post}, midjourney: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: vocals, did: Split the song into nine stems to isolate the lead vocal., source: https://x.com/PsyDuckisking/status/2132656822326898955, tool: suno}
+    - {part: motion, did: "Gave each shot a start frame, a face sheet, two outfit references and its section of the vocal.", source: https://x.com/PsyDuckisking/status/2132656822326898955, model: seedance-2-0}

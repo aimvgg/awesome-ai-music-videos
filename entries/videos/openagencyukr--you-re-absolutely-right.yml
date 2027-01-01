@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: You're Absolutely Right
+artist: {x: openagencyukr}
+video: {url: https://x.com/openagencyukr/status/2138712601462710273, duration_s: 243, aspect: 16:9}
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with: {method: code-rendered, models: [claude], tools: [blender], notes: Claude Opus 5.6 built the puppets in Blender code. A puppet apologizes while her shadow repeats every offense., sources: {claude: {from: post}, blender: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: graphics, did: Built each puppet in code with Claude Opus 5.6., source: https://x.com/openagencyukr/status/2138712601462710273, tool: blender}
+    - {part: edit, did: Directed and edited the puppet performance., source: https://x.com/openagencyukr/status/2138712601462710273, model: claude}

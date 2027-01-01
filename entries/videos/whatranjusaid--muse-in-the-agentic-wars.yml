@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Muse in the agentic wars
+artist: {x: whatRanjuSaid}
+video: {url: https://x.com/whatRanjuSaid/status/2114479535831793830, duration_s: 178, aspect: 16:9}
+kind: [music-video]
+tags: [sloptoberfest]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Ranju paired Muse with Slop Cannon for Sloptoberfest.
+  sources: {slop-cannon: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

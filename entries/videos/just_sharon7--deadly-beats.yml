@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Deadly Beats
+artist: {x: Just_sharon7}
+video: {url: https://x.com/Just_sharon7/status/2116184750201471069, duration_s: 60, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [openart]
+  notes: Sharon Riley made the Halloween video in OpenArt.
+  sources: {openart: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

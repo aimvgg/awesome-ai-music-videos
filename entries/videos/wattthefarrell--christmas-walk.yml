@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christmas Walk
+artist: {x: WattTheFarrell}
+video: {url: https://x.com/WattTheFarrell/status/2135249938724344050, duration_s: 262, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: hybrid, models: [minimax-hailuo-3-max], tools: [fal, blender], agent: codex, notes: The artist mixed Pexels footage with generated clips and edited with Codex and Blender over two days., sources: {minimax-hailuo-3-max: {from: post}, fal: {from: post}, blender: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: motion, did: "Generated shots with MiniMax H3 Max, LTX 2.5 Pro and Kling O3.", source: https://x.com/WattTheFarrell/status/2135249938724344050, tool: fal}
+    - {part: edit, did: Edited the footage with Codex and Blender., source: https://x.com/WattTheFarrell/status/2135249938724344050, tool: blender}

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: STARE OF THE ART
+artist: {x: SaddamHodlssein}
+video: {url: https://x.com/SaddamHodlssein/status/2125745892947112433, duration_s: 267, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist sang the chorus into Voice Memos, took the recording into Suno and wrote a paragraph for each verse.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

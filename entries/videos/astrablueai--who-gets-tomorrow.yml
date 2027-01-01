@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WHO GETS TOMORROW
+artist: {x: AstrablueAI}
+video: {url: https://x.com/AstrablueAI/status/2115468888200884580, duration_s: 307, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue follows a woman who loses her job while billionaires prepare their bunkers.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

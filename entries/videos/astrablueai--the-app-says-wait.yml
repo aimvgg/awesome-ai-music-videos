@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THE APP SAYS WAIT
+artist: {x: AstrablueAI}
+video: {url: https://x.com/AstrablueAI/status/2117639277375046050, duration_s: 198, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Astra Blue pairs a warning about emergency supplies with a song about a banking app.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

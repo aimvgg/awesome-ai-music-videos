@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Seedance music video with human lyrics
+artist: {x: dpigera}
+video: {url: https://x.com/dpigera/status/2131062945451028820, duration_s: 210, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with: {method: generative, models: [midjourney-v8-2, nano-banana-pro, seedance-2-5, claude], generators: [midjourney, magnific], notes: The artist wrote the lyrics and edited with Fable 5.2 and DaVinci Resolve. Seedance animated images from Midjourney and Nano Banana Pro., sources: {midjourney-v8-2: {from: post}, nano-banana-pro: {from: post}, seedance-2-5: {from: post}, claude: {from: post}, midjourney: {from: post}, magnific: {from: post}, suno: {from: post}, suno-v6: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Made stills with Midjourney and Nano Banana Pro., source: https://x.com/dpigera/status/2131062945451028820, model: midjourney-v8-2}
+    - {part: motion, did: Animated the images through Magnific., source: https://x.com/dpigera/status/2131062945451028820, model: seedance-2-5}

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Made for You
+artist: {x: h2oskidude}
+video: {url: https://x.com/h2oskidude/status/2136780188121694517, duration_s: 189, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: hybrid, models: [claude, nano-banana], generators: [capcut-dreamina], tools: [chatgpt, ffmpeg], agent: codex, notes: Scott Mason combined NASA imagery and licensed footage with generated animation and coded titles for a story set near Roswell., sources: {claude: {from: post}, nano-banana: {from: post}, capcut-dreamina: {from: post}, chatgpt: {from: post}, ffmpeg: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Made character stills for the Roswell story., source: https://x.com/h2oskidude/status/2136780188121694517, model: nano-banana}
+    - {part: render, did: Encoded the final cut after compositing in Fusion., source: https://x.com/h2oskidude/status/2136780188121694517, tool: ffmpeg}

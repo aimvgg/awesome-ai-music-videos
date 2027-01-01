@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FREE MONDAY
+artist: {x: javif4_}
+video: {url: https://x.com/javif4_/status/2114748370170318871, duration_s: 193, aspect: 16:9}
+kind: [music-video]
+tags: [sloptoberfest, ai-themed]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  notes: The song asks what happens to your identity when a machine takes over your job.
+  sources: {claude: {from: reply, url: https://x.com/javif4_/status/2114750333658296427}}
+process: {guide: [https://javiexmachina.com/freemonday?v=2]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

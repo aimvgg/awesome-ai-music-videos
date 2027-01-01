@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Veil in civilian clothes
+artist: {x: thenealpollack}
+video: {url: https://x.com/thenealpollack/status/2116272085081391512, duration_s: 190, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: The artist wrote and directed a shoegaze love song for The Veil in Slop Cannon.
+  sources: {slop-cannon: {from: post}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

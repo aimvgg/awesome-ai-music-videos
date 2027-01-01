@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Fruitcake Lives On
+artist: {x: charis_ai}
+video: {url: https://x.com/charis_ai/status/2133299153291886868, duration_s: 132, aspect: 16:9}
+kind: [music-video]
+tags: [retro]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [magnific]
+  tools: [topaz]
+  notes: The artist combined Magnific, Suno, Hedra, Topaz and Canva for a holiday swing number.
+  sources: {magnific: {from: post}, topaz: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

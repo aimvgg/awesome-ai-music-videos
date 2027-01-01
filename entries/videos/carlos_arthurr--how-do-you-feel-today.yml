@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: How do you feel today?
+artist: {x: Carlos_Arthurr}
+video: {url: https://x.com/Carlos_Arthurr/status/2125014193736921309, duration_s: 259, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with: {method: generative, models: [claude-opus-5-5, seedance-2-5], notes: "The brief asks Opus to compose a MIDI sketch, take it into Suno and choose a version for the video.", sources: {claude-opus-5-5: {from: post}, seedance-2-5: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+prompt: {shared: full, text: "Hey Opus 5.5\nLet's do an experiment, here's credits for seedance 2.5, use suno. Create a music video about how you feel today. \nCompose it first to your taste, create a midi convert to mp3, upload to suno. Choose the one you like, Create Video."}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

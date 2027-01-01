@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A music video cut by Hermes
+artist: {x: tczarnecki_AI}
+video: {url: https://x.com/tczarnecki_AI/status/2121024712591462861, duration_s: 180, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist made the song in Suno. A Hermes agent wrote the prompts, chose the clips and cut them together.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

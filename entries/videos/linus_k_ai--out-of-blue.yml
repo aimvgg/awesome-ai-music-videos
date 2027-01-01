@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Out of Blue
+artist: {x: Linus_K_AI}
+video: {url: https://x.com/Linus_K_AI/status/2131094580024291616, duration_s: 222, aspect: other}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: generative, models: [claude-opus-5-5], tools: [fal], notes: "The artist generated clay animation with Nano Banana 3 and HappyWan on fal, then cut the footage with Claude Opus 5.5 in Palmier.", sources: {claude-opus-5-5: {from: post}, fal: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: motion, did: Generated the clay animation with Nano Banana 3 and HappyWan., source: https://x.com/Linus_K_AI/status/2131094580024291616, tool: fal}
+    - {part: edit, did: Cut the shots in Palmier to a Suno song., source: https://x.com/Linus_K_AI/status/2131094580024291616, model: claude-opus-5-5}

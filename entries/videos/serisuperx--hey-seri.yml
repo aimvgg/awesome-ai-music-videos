@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HEY SERI
+artist: {x: SeriSuperX}
+video: {url: https://x.com/SeriSuperX/status/2114028450209997297, duration_s: 212, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

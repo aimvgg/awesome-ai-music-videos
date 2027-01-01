@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LOGIC AND THE MAGIC
+artist: {x: Kisalay_}
+video: {url: https://x.com/Kisalay_/status/2114756440200003874, duration_s: 271, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: The artist split the screen between head and heart. One side counts risks while the other counts beats.
+  sources: {grok-imagine: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

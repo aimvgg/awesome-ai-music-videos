@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: What I constantly yell about
+artist: {x: tetsuoai}
+video: {url: https://x.com/tetsuoai/status/2127983672032936416, duration_s: 175, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist used AgenC SI-01 to turn a standing complaint into a song and video in about 115 minutes.
+inferred: [title]
+prompt: {shared: full, text: "Using the AgenC SI-01 skills, make a music video with the song based on what I constantly yell at you about. Make the video flow to the music, make it really good. Just do everything that needs to be done."}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

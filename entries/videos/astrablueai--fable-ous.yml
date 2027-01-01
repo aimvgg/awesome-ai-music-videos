@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FABLE-OUS
+artist: {x: AstrablueAI}
+video: {url: https://x.com/AstrablueAI/status/2121635642836918385, duration_s: 238, aspect: 16:9}
+kind: [music-video]
+tags: [multi-agent]
+rating: general
+made_with:
+  method: generative
+  models: [claude-opus-5-5, claude]
+  notes: Fable 5.2 wrote the song in one pass and directed Opus 5.5 agents for the video.
+  sources: {claude-opus-5-5: {from: post}, claude: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

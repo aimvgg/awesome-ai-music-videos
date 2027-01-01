@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 故郷とはなんだ！
+artist: {x: takamasa045}
+video: {url: https://x.com/takamasa045/status/2129545964260302978, duration_s: 137, aspect: 16:9}
+kind: [music-video]
+tags: [beat-sync]
+rating: general
+made_with: {method: code-rendered, models: [unknown], frameworks: [p5js, p5-brush, canvas], notes: "The artist drew ink washes in code, set vertical lyrics in Canvas and timed the animation to 16 musical cues.", sources: {p5js: {from: post}, p5-brush: {from: post}, canvas: {from: post}, suno: {from: post}, suno-v5: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v5]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: graphics, did: "Drew the ink animation and 1,400 paper fibers with p5.js and p5.brush.", source: https://x.com/takamasa045/status/2129545964260302978, tool: p5js}
+    - {part: graphics, did: Set vertical lyrics with a wet ink fade in Canvas 2D., source: https://x.com/takamasa045/status/2129545964260302978, tool: canvas}

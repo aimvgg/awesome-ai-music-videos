@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Goblin Force
+artist: {x: MaverickDarby}
+video: {url: https://x.com/MaverickDarby/status/2112939729922761097, duration_s: 82, aspect: 16:9}
+kind: [music-video]
+tags: [original-song, sloptoberfest]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Maverick Alexander made the original song in Slop Cannon for Sloptoberfest.
+  sources: {slop-cannon: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

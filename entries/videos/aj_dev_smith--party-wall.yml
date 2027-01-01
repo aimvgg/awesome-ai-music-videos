@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Party Wall
+artist: {x: aj_dev_smith}
+video: {url: https://x.com/aj_dev_smith/status/2135414844711186672, duration_s: 254, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  tools: [blender]
+  notes: Claude Opus 5.6 made the song and built the short film overnight using 2,400 lines of code and Blender.
+  sources: {claude: {from: post}, blender: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

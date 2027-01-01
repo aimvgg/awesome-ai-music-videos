@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Halloween heat on a steady beat
+artist: {x: Mammoth02Z}
+video: {url: https://x.com/Mammoth02Z/status/2116217235777994883, duration_s: 127, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [tapnow]
+  notes: Three dancers perform under a full moon. The artist planned the last shot with Cine Map in TapNow.
+  sources: {tapnow: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

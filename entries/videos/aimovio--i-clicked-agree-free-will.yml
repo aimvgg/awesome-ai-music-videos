@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Clicked Agree (Free Will)
+artist: {x: aimovio}
+video: {url: https://x.com/aimovio/status/2136782265653076024, duration_s: 325, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  frameworks: [threejs]
+  tools: [ffmpeg]
+  repos: [mexicat/pdoom-video]
+  agent: claude-code
+  notes: The artist adapted the pdoom-video renderer with TypeScript, Three.js, GLSL shaders and FFmpeg.
+  sources: {claude: {from: post}, ffmpeg: {from: post}, mexicat/pdoom-video: {from: post}, threejs: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cobalt
+artist: {x: aibabbler}
+video: {url: https://x.com/aibabbler/status/2118331245499130015, duration_s: 30, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Jo Aiba describes the video as a study in colour and movement.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

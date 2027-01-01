@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: GET IN! (The GTA 6 Song)
+artist: {x: _brightmirror}
+video: {url: https://x.com/_brightmirror/status/2120914507963019431, duration_s: 389, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  notes: Bright Mirror used Fable 5.2 for the song video.
+  sources: {claude: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

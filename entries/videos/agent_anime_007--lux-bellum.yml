@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: LUX BELLUM
+artist: {x: Agent_Anime_007}
+video: {url: https://x.com/Agent_Anime_007/status/2133273353838297492, duration_s: 232, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [capcut-dreamina]
+  notes: The artist paired a Suno song with a dark fantasy performance made in Dreamina.
+  sources: {capcut-dreamina: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

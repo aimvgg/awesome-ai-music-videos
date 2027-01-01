@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Just Imagine
+artist: {x: vi01_97355282}
+video: {url: https://x.com/vi01_97355282/status/2131866887734902857, duration_s: 30, aspect: other}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: generative, models: [midjourney-image, kling-4-0], generators: [midjourney], notes: The artist paired Midjourney V9 stills and Kling V4 motion with a Suno V5 track., sources: {midjourney-image: {from: post}, kling-4-0: {from: post}, midjourney: {from: post}, suno: {from: post}, suno-v5: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v5]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Generated the image in Midjourney V9., source: https://x.com/vi01_97355282/status/2131866887734902857, model: midjourney-image}
+    - {part: motion, did: Made the video for the Suno V5 track in Kling V4., source: https://x.com/vi01_97355282/status/2131866887734902857, model: kling-4-0}

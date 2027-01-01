@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Reply Guy
+artist: {x: Gooboberti}
+video: {url: https://x.com/Gooboberti/status/2117162350256288027, duration_s: 176, aspect: 9:16}
+kind: [music-video]
+tags: [original-song, vertical]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Gooboberti credits Suno and Meta AI on this original song and video.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

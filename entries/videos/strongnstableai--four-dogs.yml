@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Four Dogs
+artist: {x: strongnstableai}
+video: {url: https://x.com/strongnstableai/status/2119587697451036824, duration_s: 203, aspect: 16:9}
+kind: [music-video]
+tags: [remix]
+rating: general
+made_with: {method: generative, models: [minimax-hailuo-3], notes: "The artist digitized a cassette of an Amiga sequence from 34 years earlier, remixed it in Suno and made the video in MiniMax.", sources: {minimax-hailuo-3: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: song, did: Remixed an Amiga Soundtracker sequence digitized from cassette., source: https://x.com/strongnstableai/status/2119587697451036824, tool: suno}
+    - {part: motion, did: Made the full video in MiniMax H3., source: https://x.com/strongnstableai/status/2119587697451036824, model: minimax-hailuo-3}

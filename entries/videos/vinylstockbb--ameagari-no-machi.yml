@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 雨上がりの街
+artist: {x: vinylstockbb}
+video: {url: https://x.com/vinylstockbb/status/2117238326646485310, duration_s: 44, aspect: 16:9}
+kind: [music-video]
+tags: [retro]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: A passing ocean liner gave the artist a riff. They hummed it into Suno and layered more humming over the big band arrangement.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

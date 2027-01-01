@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SUBLIMATE
+artist: {x: DJ_SHO974}
+video: {url: https://x.com/DJ_SHO974/status/2114709532387463456, duration_s: 336, aspect: 16:9}
+kind: [music-video]
+tags: [beat-sync, retro, pixel-art]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Kaida and Pip climb a tower in a 16-bit role-playing game. Battles land on the beat and spells hit on the drop.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

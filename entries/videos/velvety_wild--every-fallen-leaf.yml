@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Every Fallen Leaf
+artist: {x: velvety_wild}
+video: {url: https://x.com/velvety_wild/status/2120551285090873854, duration_s: 275, aspect: other}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with: {method: generative, models: [grok-imagine], notes: Gabrielle wrote the lyrics and made the visuals in Grok Imagine. Mike Redfearn made the music in Suno., sources: {grok-imagine: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, artist: "@RedfearnMike", title: Every Fallen Leaf}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: song, did: Mike Redfearn made the music for Gabrielle’s lyrics., source: https://x.com/velvety_wild/status/2120551285090873854, tool: suno}
+    - {part: motion, did: Gabrielle generated the visuals for the full song., source: https://x.com/velvety_wild/status/2120551285090873854, model: grok-imagine}

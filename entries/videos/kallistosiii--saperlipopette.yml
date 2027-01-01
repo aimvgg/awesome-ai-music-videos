@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Saperlipopette
+artist: {x: kallistosiii}
+video: {url: https://x.com/kallistosiii/status/2112990887181693066, duration_s: 253, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  notes: Kallistos III made a trip-hop video in Slop Cannon.
+  sources: {slop-cannon: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

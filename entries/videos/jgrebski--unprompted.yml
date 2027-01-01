@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Unprompted
+artist: {x: jgrebski}
+video: {url: https://x.com/jgrebski/status/2132903290199232620, duration_s: 236, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  tools: [comfyui]
+  notes: The artist worked locally in ComfyUI, chose from 90 takes and wrote code for the effects and titles.
+  sources: {claude: {from: post}, comfyui: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

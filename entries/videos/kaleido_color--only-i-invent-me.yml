@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Only I Invent Me
+artist: {x: kaleido_color}
+video: {url: https://x.com/kaleido_color/status/2135105017824604589, duration_s: 191, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with: {method: generative, models: [unknown], generators: [freebeat], tools: [capcut], notes: "The artist wrote the lyrics, made the track in Eleven Music, generated the video with HappyWan in Freebeat and edited in CapCut.", sources: {freebeat: {from: post}, capcut: {from: post}, elevenlabs: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: elevenlabs}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: song, did: Set the artist’s lyrics to music in Eleven Music., source: https://x.com/kaleido_color/status/2135105017824604589, tool: elevenlabs}
+    - {part: motion, did: Made the video in HappyWan and edited it in CapCut., source: https://x.com/kaleido_color/status/2135105017824604589, tool: freebeat}

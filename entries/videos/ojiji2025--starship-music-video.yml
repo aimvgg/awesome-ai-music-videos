@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Starship music video
+artist: {x: ojiji2025}
+video: {url: https://x.com/ojiji2025/status/2115933842058223932, duration_s: 59, aspect: 1:1}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The artist asked a team of bots to make a Starship video and write the prompt for the Suno song.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

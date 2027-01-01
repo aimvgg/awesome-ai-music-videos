@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: reset my limits
+artist: {x: YanqingCheng}
+video: {url: https://x.com/YanqingCheng/status/2125940312686166147, duration_s: 168, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: code-rendered, models: [claude, grok], frameworks: [threejs], notes: Grok Bot mapped the beats and Claude built the video in Three.js. The artist revised the lyrics over several rounds., sources: {claude: {from: post}, grok: {from: post}, threejs: {from: post}, suno: {from: post}, suno-v6: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: beat-map, did: Mapped the beats in the Suno song with Grok Bot., source: https://x.com/YanqingCheng/status/2125940312686166147, model: grok}
+    - {part: graphics, did: Built the animation in Three.js in the same Claude thread as the character design., source: https://x.com/YanqingCheng/status/2125940312686166147, model: claude}

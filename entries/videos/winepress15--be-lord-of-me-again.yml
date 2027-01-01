@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Be Lord Of Me Again
+artist: {x: Winepress15}
+video: {url: https://x.com/Winepress15/status/2128787618167247311, duration_s: 249, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: generative, models: [grok, nano-banana-2-1, seedance-2-5], generators: [openart], notes: "The artist wrote the story, worked on lyrics with Grok and edited the shots made in OpenArt.", sources: {grok: {from: post}, nano-banana-2-1: {from: post}, seedance-2-5: {from: post}, openart: {from: post}, suno: {from: post}, suno-v6: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Generated the images in OpenArt., source: https://x.com/Winepress15/status/2128787618167247311, model: nano-banana-2-1}
+    - {part: motion, did: Animated the shots before the artist edited the final cut., source: https://x.com/Winepress15/status/2128787618167247311, model: seedance-2-5}

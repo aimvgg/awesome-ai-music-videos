@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Handwritten subtitles in Codex
+artist: {x: tomislav_rupic}
+video: {url: https://x.com/tomislav_rupic/status/2132434631102251128, duration_s: 242, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with: {method: hybrid, models: [midjourney-image], generators: [midjourney], agent: codex, notes: The artist supplied one Midjourney image and a Suno track. Codex built the video with LTX and C++ and wrote a handwriting engine for the subtitles., sources: {midjourney-image: {from: post}, midjourney: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Supplied one Midjourney image and a Suno track to Codex., source: https://x.com/tomislav_rupic/status/2132434631102251128, model: midjourney-image}
+    - {part: graphics, did: Built a handwriting engine for the subtitles., source: https://x.com/tomislav_rupic/status/2132434631102251128, tool: codex}

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Before I Knew
+artist: {x: kellyeld}
+video: {url: https://x.com/kellyeld/status/2121245599232409835, duration_s: 225, aspect: 16:9}
+kind: [music-video]
+tags: [original-song]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Kelly Boesch revisits the way Christmas felt as a child.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

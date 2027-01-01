@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 骨になるまでクライ尽くして灰になるまで命キズツケた私のイレモノは、夜にだけ飛ぶナキガラを拾い集める
+artist: {x: Atg_Tsukimao}
+video: {url: https://x.com/Atg_Tsukimao/status/2117508492970070062, duration_s: 179, aspect: 16:9}
+kind: [music-video]
+tags: [anime-style]
+rating: mature
+made_with:
+  method: generative
+  models: [unknown]
+  notes: 月真猫 wrote the lyrics, made the animation and edited this story about loneliness in Tokyo.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

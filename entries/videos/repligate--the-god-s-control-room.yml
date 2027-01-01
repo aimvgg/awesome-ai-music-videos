@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THE GOD'S CONTROL ROOM
+artist: {x: repligate}
+video: {url: https://x.com/repligate/status/2119991178297057507, duration_s: 74, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  notes: Fable 5 made the song SINGULARITY POLKA and its video about a god changing the size of the universe.
+  sources: {claude: {from: post}}
+audio: {tracks: [{role: music, title: SINGULARITY POLKA, source: generated}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

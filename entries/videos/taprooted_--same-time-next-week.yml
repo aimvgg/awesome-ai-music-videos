@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Same time next week?
+artist: {x: taprooted_}
+video: {url: https://x.com/taprooted_/status/2114119369693208597, duration_s: 183, aspect: 4:5}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The song looks back on trying to get friends together for a game.
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

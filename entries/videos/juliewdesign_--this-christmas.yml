@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THIS CHRISTMAS
+artist: {x: juliewdesign_}
+video: {url: https://x.com/juliewdesign_/status/2128884212812177519, duration_s: 114, aspect: other}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: generative, models: [seedream, seedance-2-5], generators: [capcut-dreamina], tools: [premiere-pro], notes: "The artist tested lip sync in Dreamina with Seedream images and a Suno v6-wild track, then edited in Premiere and Lightroom.", sources: {seedream: {from: post}, seedance-2-5: {from: post}, capcut-dreamina: {from: post}, premiere-pro: {from: post}, suno: {from: post}, suno-v6: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno, models: [suno-v6]}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Generated the reference images in Seedream 5.5., source: https://x.com/juliewdesign_/status/2128884212812177519, model: seedream}
+    - {part: motion, did: Tested lip sync in Dreamina before editing in Premiere and Lightroom., source: https://x.com/juliewdesign_/status/2128884212812177519, model: seedance-2-5}

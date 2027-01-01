@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MiniMax H3 Max music video
+artist: {x: Linus_K_AI}
+video: {url: https://x.com/Linus_K_AI/status/2127508006447493484, duration_s: 150, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [minimax-hailuo-3-max, claude-opus-5-5]
+  tools: [fal]
+  notes: The artist made every visual through the fal MCP connection and used a Suno track.
+  sources: {minimax-hailuo-3-max: {from: post}, claude-opus-5-5: {from: post}, fal: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

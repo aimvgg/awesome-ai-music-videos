@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Happy Birthday to Me
+artist: {x: soegimitroBOOM}
+video: {url: https://x.com/soegimitroBOOM/status/2115653972992426278, duration_s: 188, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [capcut-dreamina]
+  notes: The artist made Bella Luna’s birthday video in four hours with Seedance 2.5 in Dreamina.
+  sources: {seedance-2-5: {from: post}, capcut-dreamina: {from: post}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

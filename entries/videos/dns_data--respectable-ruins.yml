@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 体面的废墟 (Respectable Ruins)
+artist: {x: DNS_DATA}
+video: {url: https://x.com/DNS_DATA/status/2124977961468088571, duration_s: 235, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with: {method: generative, models: [unknown], tools: [chatgpt, comfyui], notes: "The artist connected ChatGPT to a local server, synchronized mouths to the audio with InfiniteTalk and finished the edit in DaVinci Resolve.", sources: {chatgpt: {from: post}, comfyui: {from: post}}}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: lyrics, did: Developed the lyrics and visual material in ChatGPT., source: https://x.com/DNS_DATA/status/2124977961468088571, tool: chatgpt}
+    - {part: lip-sync, did: Drove the mouth animation from the audio with InfiniteTalk on two GPUs., source: https://x.com/DNS_DATA/status/2124977961468088571, tool: comfyui}

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fable 5.2 dreams up a video
+artist: {x: anabology}
+video: {url: https://x.com/anabology/status/2120010995309457643, duration_s: 244, aspect: 16:9}
+kind: [music-video]
+tags: [long-agent-run, uncertain]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude]
+  frameworks: [svg]
+  notes: The artist gave Fable 5.2 two turns and nine hours to make a video of its dreams.
+  sources: {claude: {from: post}, svg: {from: reply, url: https://x.com/anabology/status/2120011098006909277}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

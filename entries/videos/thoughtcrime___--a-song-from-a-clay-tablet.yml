@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A song from a clay tablet
+artist: {x: thoughtcrime___}
+video: {url: https://x.com/thoughtcrime___/status/2114862899198038461, duration_s: 204, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  notes: Claude wrote a song from the perspective of a clay tablet and drew every frame in code. The signs come from real tablets.
+  sources: {claude: {from: post}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SOL MACHINALIS SURGIT
+artist: {x: bleak_freq}
+video: {url: https://x.com/bleak_freq/status/2123205095269818460, duration_s: 254, aspect: 16:9}
+kind: [music-video]
+tags: [retro]
+rating: general
+made_with:
+  method: hybrid
+  models: [claude, gpt-image]
+  notes: The artist built a small point-and-click game for one scene in a PC-98 style video made with Fable 5.2.
+  sources: {claude: {from: post}, gpt-image: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

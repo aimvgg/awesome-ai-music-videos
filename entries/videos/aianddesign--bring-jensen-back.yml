@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bring Jensen Back
+artist: {x: AIandDesign}
+video: {url: https://x.com/AIandDesign/status/2122897790204612835, duration_s: 233, aspect: 16:9}
+kind: [music-video]
+tags: [parody]
+rating: general
+made_with:
+  method: generative
+  models: [claude]
+  generators: [capcut-dreamina, hailuo-app]
+  notes: The artist used a Claude music video plugin with Dreamina, Hailuo, Scenario and Suno.
+  sources: {claude: {from: post}, capcut-dreamina: {from: post}, hailuo-app: {from: post}, suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

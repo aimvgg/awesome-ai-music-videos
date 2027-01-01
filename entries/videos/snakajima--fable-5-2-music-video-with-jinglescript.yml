@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fable 5.2 music video with JingleScript
+artist: {x: snakajima}
+video: {url: https://x.com/snakajima/status/2120498188486693305, duration_s: 331, aspect: 16:9}
+kind: [music-video]
+tags: [uncertain]
+rating: general
+made_with:
+  method: code-rendered
+  models: [claude]
+  repos: [receptron/jinglescript]
+  notes: Satoshi Nakajima paired Fable 5.2 with JingleScript.
+  sources: {claude: {from: post}, receptron/jinglescript: {from: post}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

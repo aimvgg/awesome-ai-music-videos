@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Road Goes On
+artist: {x: junyait}
+video: {url: https://x.com/junyait/status/2117598919849062660, duration_s: 101, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: The song by C asks why life in Japan can feel so hard amid material abundance.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

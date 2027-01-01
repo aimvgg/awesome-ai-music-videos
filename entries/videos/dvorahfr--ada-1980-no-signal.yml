@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ADA 1980 (No Signal)
+artist: {x: dvorahfr}
+video: {url: https://x.com/dvorahfr/status/2135094452586946782, duration_s: 172, aspect: 16:9}
+kind: [music-video]
+tags: [lip-sync]
+rating: general
+made_with:
+  method: hybrid
+  models: [unknown]
+  notes: The artist spent 12 days combining 211 stills, 65 clips, custom lip sync and lyrics animated in code.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

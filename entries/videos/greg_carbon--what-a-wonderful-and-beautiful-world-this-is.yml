@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: What a wonderful and beautiful world this is
+artist: {x: greg_carbon}
+video: {url: https://x.com/greg_carbon/status/2135612653653344346, duration_s: 180, aspect: 16:9}
+kind: [music-video]
+tags: [one-prompt, uncertain]
+rating: general
+made_with:
+  method: generative
+  models: [grok]
+  notes: Grok Bot wrote the lyrics, composed the music and assembled the video from a single brief.
+  sources: {grok: {from: post}}
+inferred: [title]
+prompt: {shared: partial, text: 'Produce a 3 minute music video , including the visuals (from real world images and videos) include the lyrics and music. The theme should be based on "What a wonderful and beautiful world this is" be original, do not copy or plagiarize. Be Creative and Imaginative.'}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

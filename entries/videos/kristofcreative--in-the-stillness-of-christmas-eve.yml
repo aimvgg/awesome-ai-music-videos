@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: In the Stillness of Christmas Eve
+artist: {x: kristofcreative}
+video: {url: https://x.com/kristofcreative/status/2136250999232937997, duration_s: 220, aspect: 16:9}
+kind: [music-video]
+tags: []
+rating: general
+made_with: {method: generative, models: [unknown], tools: [chatgpt], generators: [magnific], notes: "The artist made start frames with ChatGPT and Nano Banana 3, then animated them with Omni Human 1.5 in Magnific.", sources: {magnific: {from: post}, chatgpt: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  steps:
+    - {part: stills, did: Prepared start frames with ChatGPT and Nano Banana 3., source: https://x.com/kristofcreative/status/2136250999232937997, tool: chatgpt}
+    - {part: motion, did: Ran Omni Human 1.5 on the start frames., source: https://x.com/kristofcreative/status/2136250999232937997, tool: magnific}

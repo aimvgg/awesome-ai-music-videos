@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Stay for a Second
+artist: {x: MoodLock_JP}
+video: {url: https://x.com/MoodLock_JP/status/2112772023957245960, duration_s: 206, aspect: 9:16}
+kind: [music-video]
+tags: [vertical]
+rating: general
+made_with:
+  method: generative
+  models: [unknown]
+  notes: MoodLock posted the full video for Shaymie’s song.
+  sources: {suno: {from: post}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+evidence: artist-post
+i_am_the_artist: false
+status: listed

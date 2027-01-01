@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A sparrow sings a chanson
+artist: {x: moframeAI}
+video: {url: https://x.com/moframeAI/status/2114789739429843374, duration_s: 47, aspect: 9:16}
+kind: [music-video]
+tags: [uncertain, vertical]
+rating: general
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  generators: [tapnow]
+  notes: The artist used Seedance 2.5 in TapNow to cast a sparrow as a French chanson singer.
+  sources: {seedance-2-5: {from: post}, tapnow: {from: post}}
+inferred: [title]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

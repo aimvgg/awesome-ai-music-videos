@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FALL UP
+artist: {x: ivanka_humeniuk}
+video: {url: https://x.com/ivanka_humeniuk/status/2133935688315711941, duration_s: 58, aspect: 16:9}
+kind: [music-video]
+tags: [beat-sync, original-song]
+rating: general
+made_with: {method: generative, models: [unknown], tools: [blender], notes: The artist paired GPT-6.3 Astra with Blender for a 3D video built around the drops in a club track., sources: {blender: {from: post}, suno: {from: post}}}
+audio: {tracks: [{role: music, source: generated, generator: suno}]}
+prompt: {shared: full, text: "Create an original club track with vocals in Suno. Come up with your own concept for a 3D music video and bring it to life in Blender. Use a futuristic aesthetic, glossy materials, and high-contrast lighting. Synchronize the animation and lighting with the rhythm of the music. Add spectacular transformations on the drops. Duration: ___ seconds. Render in 4K."}
+evidence: artist-post
+i_am_the_artist: false
+status: listed
