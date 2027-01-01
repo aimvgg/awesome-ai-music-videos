@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WHAT YEAR DO YOU LIVE IN?
+artist:
+  name: javiexmachina
+  x: javif4_
+  youtube: javi_ex_machina
+video:
+  url: https://www.youtube.com/watch?v=s-wgnDu83G4
+  duration_s: 123
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude
+  generators:
+    - midjourney
+  notes: |-
+    The video is a collage of pictures and clips, put together with code. Claude wrote the code.
+    Pictures: Midjourney
+    Song: Suno
+    Code: Claude
+  sources:
+    claude:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

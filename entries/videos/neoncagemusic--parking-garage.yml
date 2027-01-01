@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Parking Garage
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=T_6cnh5-6B4
+  duration_s: 229
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  tools:
+    - capcut
+  notes: |-
+    Music: NEONCAGE
+    Video: NEONCAGE (anime visuals made with AI tools, edited in CapCut)
+  sources:
+    capcut:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

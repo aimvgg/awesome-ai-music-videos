@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 夜の鏡、朝の窓
+artist:
+  name: 桜坂うた
+  x: uta_sakurazaka
+  youtube: Sakurazaka_Uta
+video:
+  url: https://www.youtube.com/watch?v=1qTEZliov6I
+  duration_s: 217
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models: [unknown]
+  agent: codex
+  frameworks:
+    - remotion
+  tools:
+    - chatgpt
+  notes: |-
+    Music：Created with Suno AI
+    Music Video：Created with ChatGPT (OpenAI)
+    Animation & Video Production：Codex × Remotion
+  sources:
+    codex:
+      from: post
+    remotion:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      title: 夜の鏡、朝の窓

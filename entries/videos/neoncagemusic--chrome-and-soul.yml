@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Chrome and Soul
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=EUx8gE1hzMw
+  duration_s: 210
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: "🎬 Visuals: AI-generated and edited by NEONCAGE"
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: Chrome and Soul

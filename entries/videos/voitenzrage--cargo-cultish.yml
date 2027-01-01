@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cargo Cultish
+artist:
+  name: VoitenZrage
+  x: VoitenZrage
+  youtube: VoitenZrage
+video:
+  url: https://www.youtube.com/watch?v=dsxMeV-p1zs
+  duration_s: 152
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+  generators:
+    - midjourney
+  notes: |-
+    Composition: Claude via Claude Code, Strudel (2025)
+    Lyrics: Claude Opus 5.5
+    Vocals and production: Suno
+    Images: Midjourney v9
+    Video: Claude Opus 5.5
+    For the video, Claude built a glitch engine around the finished track that drags a set of Midjourney v9 underground lairs through each other, swelling and breaking with the music, and every so often tears one apart and rebuilds it into something else.
+  sources:
+    claude-opus-5-5:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

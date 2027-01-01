@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Shuto Drift 2
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=FYzLxOkL3P0
+  duration_s: 165
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Music and visuals by NEONCAGE, made with AI tools.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: Shuto Drift 2

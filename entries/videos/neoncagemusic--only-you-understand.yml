@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Only You Understand
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=fqxcJ1wqaLw
+  duration_s: 211
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    🎵 Music: NEONCAGE (made with Suno)
+    🎬 Visuals: AI-generated and edited by NEONCAGE
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      title: Only You Understand

@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FIRE UNDER SNOW
+artist:
+  name: VoitenZrage
+  x: VoitenZrage
+  youtube: VoitenZrage
+video:
+  url: https://www.youtube.com/watch?v=LS_jV86o_jc
+  duration_s: 175
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+    - grok-imagine
+  notes: |-
+    Music: Suno
+    Lyrics: Claude Opus 5.5
+    Stills & fluid elements: Grok Imagine
+    Fluid simulation, animation, compositing & mastering: Claude Opus 5.5
+  sources:
+    claude-opus-5-5:
+      from: post
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

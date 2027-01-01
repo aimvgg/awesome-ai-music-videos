@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WHOLE AGAIN
+artist:
+  name: VoitenZrage
+  x: VoitenZrage
+  youtube: VoitenZrage
+video:
+  url: https://www.youtube.com/watch?v=mdNSs7nauNk
+  duration_s: 121
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  notes: |-
+    Voiten and Claude Opus 5.5 were talking about how this model felt different from the ones that came before it, when Claude answered with a few lines that read like a lyric.
+    Claude wrote a 3D engine that runs in a web browser and built every one of its forty-odd worlds out of pure math
+  sources:
+    claude-opus-5-5:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

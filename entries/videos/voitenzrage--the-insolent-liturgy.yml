@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Insolent Liturgy
+artist:
+  name: VoitenZrage
+  x: VoitenZrage
+  youtube: VoitenZrage
+video:
+  url: https://www.youtube.com/watch?v=fzQnku5VPO4
+  duration_s: 159
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+    - grok
+  generators:
+    - midjourney
+  notes: |-
+    Song, lyrics and the original 5/8 loop: Claude Fable 5.2 (Anthropic)
+    Vocals and production: Suno AI, directed by VoitenZrage
+    3D world, transitions and audio-reactive post: Claude Opus 5.5 (Anthropic), custom WebGPU renderer
+    Textures: Midjourney, Grok, and VoitenZrage's phone photography
+  sources:
+    claude-opus-5-5:
+      from: post
+    grok:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Waking Up the Time
+artist:
+  name: FULLBARS8
+  x: fullbars8
+  youtube: fullbars8
+video:
+  url: https://www.youtube.com/watch?v=G7RNkRDfFbo
+  duration_s: 200
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    企画・作詞・演出・キャラクターデザイン：FULLBARS8 制作チーム
+    作曲・編曲：FULLBARS8 制作チーム、AIツール
+    歌声：AIツール
+    映像の生成：AIツール
+    歌：SEOYUN（FULLBARS8）
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: Waking Up the Time

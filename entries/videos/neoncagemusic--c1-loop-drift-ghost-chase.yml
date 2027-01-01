@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "C1 Loop Drift: Ghost Chase"
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=unqbLbRSzQc
+  duration_s: 185
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Music and visuals by NEONCAGE, made with AI tools.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: C1 Loop Drift

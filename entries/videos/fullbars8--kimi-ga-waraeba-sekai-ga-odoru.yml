@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 君が笑えば、世界が踊る
+artist:
+  name: FULLBARS8
+  x: fullbars8
+  youtube: fullbars8
+video:
+  url: https://www.youtube.com/watch?v=9k9U00xI9-0
+  duration_s: 248
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    歌：SORI（FULLBARS8）
+    ※本作品は、FULLBARS8 制作チームが企画・作詞・演出・キャラクターデザインを行い、作曲・歌声・映像の生成にAIツールを用いて制作しています。
+    カットの選定・編集・仕上げも制作チームが一つずつ手作業で行っています。登場人物は架空の人物です。
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: 君が笑えば、世界が踊る

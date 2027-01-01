@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Still Mine
+artist:
+  name: NEONCAGE
+  x: NEONCAGEmusic
+  youtube: NEONCAGE1
+video:
+  url: https://www.youtube.com/watch?v=m2-bMR11zGM
+  duration_s: 226
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - kling
+  generators:
+    - kaiber
+  notes: |-
+    Music & video: NEONCAGE
+    Visuals created with AI tools (Meta AI, Kaiber / Kling) and edited by NEONCAGE.
+  sources:
+    kling:
+      from: post
+    kaiber:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
