@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WHITE LIE
+artist:
+  name: anabology
+  x: anabology
+  youtube: anabology
+video:
+  url: https://www.youtube.com/watch?v=U2S76-rkyao
+  duration_s: 357
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models: [unknown]
+  tools:
+    - blender
+  notes: "made w/ opus 5.6: every frame is blender code, no image or video models. song made w/ suno."
+  sources:
+    blender:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

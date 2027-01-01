@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WAIT TILL YOU SEE IT
+artist:
+  name: Astra Blue
+  x: AstrablueAI
+  youtube: Astrablueai
+video:
+  url: https://www.youtube.com/watch?v=YZGLA_F_UGw
+  duration_s: 310
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Made by AI. Zero human edits. Just prompting.
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      title: Wait Till You See It

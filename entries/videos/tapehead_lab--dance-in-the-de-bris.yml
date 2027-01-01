@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dance in the de bris
+artist:
+  name: tapehead
+  x: tapehead_Lab
+  youtube: TAPEHEAD_1212
+video:
+  url: https://www.youtube.com/watch?v=ObtKRdYjViw
+  duration_s: 199
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - midjourney
+  notes: Midjourney｜suno
+  sources:
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ANY DAY NOW - The robots are coming
+artist:
+  name: javiexmachina
+  x: javif4_
+  youtube: javi_ex_machina
+video:
+  url: https://www.youtube.com/watch?v=-wS4lHfqsbc
+  duration_s: 282
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - kling
+    - wan
+    - claude
+  generators:
+    - midjourney
+  notes: |-
+    Suno → Midjourney → 116 clips (Kling + Wan)
+    Claude coded every word and graphic on the beat.
+  sources:
+    kling:
+      from: post
+    wan:
+      from: post
+    claude:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

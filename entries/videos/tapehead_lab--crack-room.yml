@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Crack room
+artist:
+  name: tapehead
+  x: tapehead_Lab
+  youtube: TAPEHEAD_1212
+video:
+  url: https://www.youtube.com/watch?v=c2dkS4g5JWk
+  duration_s: 186
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - nano-banana
+    - kling
+  generators:
+    - midjourney
+  notes: Midjourney｜Veo3｜Nano Banana｜suno｜Kling｜Runway Aleph
+  sources:
+    nano-banana:
+      from: post
+    kling:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

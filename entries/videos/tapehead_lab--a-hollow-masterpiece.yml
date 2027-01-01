@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ゴミみたいなマスターピース
+artist:
+  name: tapehead
+  x: tapehead_Lab
+  youtube: TAPEHEAD_1212
+video:
+  url: https://www.youtube.com/watch?v=uFvqL6bJprE
+  duration_s: 141
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+evidence: artist-post
+i_am_the_artist: false

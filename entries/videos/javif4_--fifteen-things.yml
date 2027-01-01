@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fifteen Things
+artist:
+  name: javiexmachina
+  x: javif4_
+  youtube: javi_ex_machina
+video:
+  url: https://www.youtube.com/watch?v=edM4UhJ8re4
+  duration_s: 130
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - claude
+  notes: Claude wrote 3,200 lines of code for this video. 400 photos. 12 clips.
+  sources:
+    claude:
+      from: post
+evidence: artist-post
+i_am_the_artist: false

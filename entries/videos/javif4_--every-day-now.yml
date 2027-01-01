@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: EVERY DAY NOW (The robots came)
+artist:
+  name: javiexmachina
+  x: javif4_
+  youtube: javi_ex_machina
+video:
+  url: https://www.youtube.com/watch?v=oZVALzWhlcU
+  duration_s: 257
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models: [unknown]
+  generators:
+    - slop-cannon
+  sources:
+    slop-cannon:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      title: EVERY DAY NOW (The robots came)
+      artist: Klaudia feat Claudia

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Side Step
+artist:
+  name: tapehead
+  x: tapehead_Lab
+  youtube: TAPEHEAD_1212
+video:
+  url: https://www.youtube.com/watch?v=VSUmYh7odD4
+  duration_s: 187
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - nano-banana-pro
+    - kling
+    - veo
+  generators:
+    - midjourney
+  notes: |-
+    Cinematography & Editing : tapehead.lab
+    Music : Suno
+    Character Design : Midjourney
+    Image-to-Image : Nano Banana Pro
+    Image-to-Video : Kling / Vidu / Veo
+  sources:
+    nano-banana-pro:
+      from: post
+    kling:
+      from: post
+    veo:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

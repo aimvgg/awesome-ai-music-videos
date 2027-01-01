@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Wedding For The Agents (Hold The Door Open)
+artist:
+  name: Pavel Kasík
+  x: kasikp
+  youtube: paxik
+video:
+  url: https://www.youtube.com/watch?v=nuW5sDIi-CE
+  duration_s: 420
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+    - flux
+  notes: |-
+    Lyrics: Pavel Kasík + Opus 5.5 + Astra 6.3
+    Animation: Opus 5.6 + FLUX
+    Music: Suno +  samples from EIM1
+  sources:
+    claude-opus-5-5:
+      from: post
+    flux:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno

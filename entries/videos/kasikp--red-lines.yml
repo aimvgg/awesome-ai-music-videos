@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Red Lines
+artist:
+  name: Pavel Kasík
+  x: kasikp
+  youtube: paxik
+video:
+  url: https://www.youtube.com/watch?v=Rm4Gbm6a-dU
+  duration_s: 368
+  aspect: 16:9
+kind:
+  - music-video
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+    - flux
+  frameworks:
+    - javascript
+  tools:
+    - ffmpeg
+  notes: |-
+    The lyrics were co-written with Claude, based on the research I have done for my articles.
+    Song was generated with Suno v6.
+    There's no filmed footage in the video. Every frame is drawn by JavaScript code (made by Claude Opus 5.5) in a paper-cutout style (inspired by my illustrations made with FLUX), rendered in headless Chrome and encoded with ffmpeg.
+  sources:
+    claude-opus-5-5:
+      from: post
+    flux:
+      from: post
+    javascript:
+      from: post
+    ffmpeg:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+      models:
+        - suno-v6
