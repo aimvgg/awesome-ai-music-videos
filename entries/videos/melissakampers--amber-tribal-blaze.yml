@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Amber, aka Tribal Blaze
+artist:
+  x: MelissaKampers
+video:
+  url: https://x.com/MelissaKampers/status/2112989970793128385
+  duration_s: 248
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - gpt-6
+    - gpt-6-astra
+    - gpt-6-1-sol
+    - gpt-image-2-5
+    - grok-imagine
+  agent: codex
+  tools:
+    - chatgpt
+  sources:
+    gpt-6:
+      from: post
+    gpt-6-astra:
+      from: post
+    gpt-6-1-sol:
+      from: post
+    gpt-image-2-5:
+      from: post
+    grok-imagine:
+      from: post
+    chatgpt:
+      from: post
+    codex:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  steps:
+    - part: song
+      did: Melissa wrote the lyrics and generated the song with Suno.
+      source: https://x.com/MelissaKampers/status/2112989970793128385
+    - part: stills
+      did: She brought her material for Amber into Codex and made the images with GPT Image 2.5.
+      source: https://x.com/MelissaKampers/status/2112989970793128385
+    - part: motion
+      did: She used Grok Imagine to generate the clips.
+      source: https://x.com/MelissaKampers/status/2112989970793128385
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

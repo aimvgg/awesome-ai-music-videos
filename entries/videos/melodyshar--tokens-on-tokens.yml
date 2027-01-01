@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tokens on tokens
+artist:
+  x: melodyshar
+video:
+  url: https://x.com/melodyshar/status/2118344556622283068
+  duration_s: 127
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  steps:
+    - part: lyrics
+      did: Melody wrote lyrics with @bot and generated the song in Suno.
+      source: https://x.com/melodyshar/status/2118344556622283068
+    - part: motion
+      did: She used separate bots for image direction and animation, then revised the scenes.
+      source: https://x.com/melodyshar/status/2118405559586296009
+  answers:
+    - a: Track is fast, the visuals were most challenging especially figuring out the color and the storytelling. I had a lot of extra scenes that I really liked and had to cut out.
+      url: https://x.com/melodyshar/status/2118412237446775288
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

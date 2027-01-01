@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: load it! aim it! slop! cannon!
+artist:
+  x: rabcyr_alt
+video:
+  url: https://x.com/rabcyr_alt/status/2116737993130353047
+  duration_s: 16
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/rabcyr_alt/status/2116751434331165017
+    suno:
+      from: reply
+      url: https://x.com/rabcyr_alt/status/2116752220062646287
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  answers:
+    - a: |-
+        it did exactly what i wanted, no rerolls!
+
+        claude was hesitant based on our experience with the first video. but i said exactly what i wanted and got it. i made the song 120 bpm for easy fitting, told it i wanted hard cuts every 2 seconds.
+
+        i gave claude 15 images of like 35 i took today, it picked 8 and ordered them.
+      url: https://x.com/rabcyr_alt/status/2116751434331165017
+    - a: "suno gave me two tracks. the other one was better, but this one fit everything into 16 seconds. the other i’d have to mix stems to keep it short.\ \n\ni then opened it in ableton live, put an echo on the last “cannon”, and faded the ending beat."
+      url: https://x.com/rabcyr_alt/status/2116752220062646287
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

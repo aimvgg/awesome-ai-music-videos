@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ジョーカーとハーレイクインのコスプレMV
+artist:
+  x: ai6vyy
+video:
+  url: https://x.com/ai6vyy/status/2118166849120833741
+  duration_s: 45
+  aspect: 16:9
+kind:
+  - music-video
+  - lyric-video
+rating: general
+made_with:
+  method: edit
+  models:
+    - unknown
+  notes: The artist supplied video and lyrics to Pollo AI’s Pollomotion, which timed the graphics and captions to the song.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

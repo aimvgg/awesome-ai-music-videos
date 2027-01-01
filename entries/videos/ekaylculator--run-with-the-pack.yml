@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: RUN WITH THE PACK
+artist:
+  x: EKaylculator
+video:
+  url: https://x.com/EKaylculator/status/2113781089856819459
+  duration_s: 162
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist made a cinematic hip-hop anthem about Alpha and the Brotherhood for the No Wolf Alone competition.
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

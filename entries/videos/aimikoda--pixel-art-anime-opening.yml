@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pixel-art anime opening
+artist:
+  x: aimikoda
+video:
+  url: https://x.com/aimikoda/status/2121362621274177726
+  duration_s: 40
+  aspect: 16:9
+kind:
+  - music-video
+  - hype-edit
+rating: general
+made_with:
+  method: hybrid
+  models:
+    - claude
+    - minimax-hailuo-3
+  notes: Kōda asked Claude Fable 5.2 Medium to cut the MiniMax H3 clips to the beat and animate pixel-art versions of the characters.
+  sources:
+    claude:
+      from: post
+    minimax-hailuo-3:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+      models:
+        - suno-v6
+      prompt: J-pop idol rock, polished modern anime production with crisp, vibrant edges; 175 BPM, sprinting bounce with sudden rhythmic breaks; cute, expressive female duet vocals in Japanese, rapid-fire lines, playful harmonies, call-and-response, and melodic runs; sparkling synths, punchy live drums, fast melodic electric guitars, and bouncy bass drive infectious hooks into a dramatic key change and powerful euphoric final chorus
+prompt:
+  shared: full
+  text: |-
+    Using these clips and the song, create a highly polished, professional anime opening / music video (MV) edit, perfectly synchronized with the music's beats and rhythm.
+    Incorporate dynamic kinetic typography, creative transitions, stylish visual effects, speed ramps, match cuts and impactful beat-synced editing.
+    Design pixel-art versions of the characters and animate them dancing to the music. Get creative with different visual styles, motion graphics and playful sequences while maintaining a cohesive anime opening aesthetic.
+    Carefully review all the footage and select only the best moments. Trim and rearrange the clips to match the song's energy, pacing and emotional progression. Avoid any frames with incorrect anatomy, awkward poses, visual glitches or animation errors.
+    Make the final result feel like a professionally directed, high-budget anime opening with exceptional timing, seamless transitions, strong visual storytelling and meticulous attention to detail.
+process:
+  prompt_post: https://x.com/aimikoda/status/2121362621274177726
+  prompts:
+    - stage: Montage 1
+      tool: MiniMax H3
+      text: "Music-video montage. Exactly 30 shots with rapid hard cuts. The same character poses directly for the camera throughout. Keep identity, outfit, and location consistent. Each cut reveals a distinct pose already in place, immediately readable.  Shot 1: Frontal close-up, chin lowered, intense eye contact. Shot 2: Waist-up, one hand on the hip, shoulders angled. Shot 3: Low-angle medium shot, arms crossed, chin raised. Shot 4: Tight close-up, head tilted, mischievous smile. Shot 5: Full-body shot, wide stance, weight shifted sideways. Shot 6: Over-the-shoulder close-up, looking back into the lens. Shot 7: High-angle medium shot, one hand behind the head. Shot 8: Canted close-up, fingers framing one eye. Shot 9: Low-angle wide shot, leaning toward the lens. Shot 10: Centered close-up, one eye closed in a wink. Shot 11: Medium shot, both hands on the hips, elbows out. Shot 12: Side-angle close-up, eyes turned toward camera. Shot 13: Full-body shot, legs crossed, arms relaxed. Shot 14: Tight close-up, fingertip resting against the lips. Shot 15: Low-angle medium shot, one finger pointing at the lens. Shot 16: Waist-up, forearms crossed above the head. Shot 17: High-angle close-up, chin lifted, lips slightly parted. Shot 18: Wide shot, crouched low, one elbow resting on a knee. Shot 19: Medium close-up, palms framing the jaw. Shot 20: Canted medium shot, torso leaning sideways, confident grin. Shot 21: Frontal close-up, one hand covering half the face. Shot 22: Full-body shot, body turned sideways, face toward camera. Shot 23: Low-angle close-up, thumb beneath the chin. Shot 24: Waist-up, one arm extended sideways, opposite shoulder raised. Shot 25: Tight close-up, nose scrunched, teasing expression. Shot 26: High-angle wide shot, compact squat, looking straight up. Shot 27: Medium shot, one palm presented toward the lens. Shot 28: Over-the-shoulder shot, fingers making a V beside the cheek. Shot 29: Low-angle full-body shot, feet planted, hands clasped behind the back. Shot 30: Centered close-up, steady eye contact, confident final smirk.  Bold, playful music-video energy. Alternate close-ups, medium shots, and wide shots for a staccato visual rhythm."
+    - stage: Montage 2
+      tool: MiniMax H3
+      text: "Music-video montage. Exactly 30 shots with rapid hard cuts. The same character poses directly for the camera. Keep identity, outfit, location, lighting, and visual style consistent. The craziness comes entirely from outrageous poses and facial expressions. Each cut reveals a new pose already in place.  Shot 1: Close-up, eyes wide, jaw dropped in exaggerated disbelief. Shot 2: Medium shot, tongue out, both hands throwing horns. Shot 3: Full-body shot, legs spread, arms stretched into a giant X. Shot 4: Close-up, cheek squashed into one palm, crooked smile. Shot 5: Medium shot, shoulders shrugged up to the ears, innocent stare. Shot 6: Close-up, fingers pulling the corners of a huge grin. Shot 7: Full-body shot, deep squat, elbows flared, fierce little scowl. Shot 8: Close-up, puffed cheeks, crossed eyes. Shot 9: Medium shot, torso bent sideways, arms pointing opposite ways. Shot 10: Close-up, one eye squeezed shut, tongue poking sideways. Shot 11: Medium shot, both hands gripping the hair, mock panic. Shot 12: Full-body shot, one knee raised, claw-shaped hands, teeth bared. Shot 13: Close-up, eyebrows lifted high, lips pursed into a tiny pout. Shot 14: Medium shot, elbows raised, wrists hanging limp like a puppet. Shot 15: Full-body shot, bent forward, face peeking between the knees. Shot 16: Close-up, nose scrunched, exaggerated playful snarl. Shot 17: Medium shot, leaning backward, chin jutting out, smug grin. Shot 18: Close-up, palms pressed to the cheeks, silent scream. Shot 19: Full-body shot, crouched sideways, one arm reaching out, suspicious squint. Shot 20: Close-up, aggressively puckered lips, furrowed eyebrows. Shot 21: Medium shot, index fingers pressed to the temples, intense stare. Shot 22: Full-body shot, knees bent, chest pushed forward, tiny clenched fists. Shot 23: Close-up, one eyebrow raised, mouth twisted dramatically sideways. Shot 24: Full-body shot, seated with limbs sprawled, exaggerated sulky pout. Shot 25: Close-up, fingers spread across the face, eyes peeking through. Shot 26: Medium shot, arms tangled around the head, utterly blank expression. Shot 27: Full-body shot, knees turned inward, hands on hips, defiant chin lift. Shot 28: Close-up, head tipped back, mouth wide in silent laughter. Shot 29: Full-body shot, leaning forward, arms swept behind like wings, determined stare. Shot 30: Close-up, both hands making antlers, crossed eyes, enormous toothy grin.  Playful, shameless, absurd performance. Clear silhouettes and instantly readable expressions."
+  traces:
+    - kind: MiniMax H3 prompts
+      url: https://x.com/aimikoda/status/2121363099810746479
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: All Okay or None Of It is
+artist:
+  x: Gooboberti
+video:
+  url: https://x.com/Gooboberti/status/2118212430077768169
+  duration_s: 162
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist credits Meta AI for the video and Suno for the song, and cut the footage by hand.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lights out on the beat
+artist:
+  x: dexter_koh
+video:
+  url: https://x.com/dexter_koh/status/2116227673638781033
+  duration_s: 64
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  notes: Five MiniMax H3 generations put one character and a black cat in a white room. The artist timed the lights to the track.
+  sources:
+    minimax-hailuo-3:
+      from: post
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

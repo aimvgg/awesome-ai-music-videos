@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Study With Claudia
+artist:
+  x: technoobgo
+video:
+  url: https://x.com/technoobgo/status/2121291183389647230
+  duration_s: 15
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - seedance
+  tools:
+    - suno
+  notes: Rudy Wang credits MiniMax, Suno and Seedance. Claudia is an open character by @anabology.
+  sources:
+    seedance:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Building a superintelligence
+artist:
+  x: Razko
+video:
+  url: https://x.com/Razko/status/2119669527730409746
+  duration_s: 277
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  tools:
+    - suno
+  frameworks:
+    - threejs
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    threejs:
+      from: post
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

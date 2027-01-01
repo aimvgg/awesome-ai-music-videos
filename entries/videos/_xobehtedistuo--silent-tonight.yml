@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Silent Tonight
+artist:
+  x: _xobehtedistuO
+video:
+  url: https://x.com/_xobehtedistuO/status/2120366797350113506
+  duration_s: 217
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - suno
+  notes: The artist describes the full video as an emo Christmas ballad and tags Suno.
+  sources:
+    suno:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

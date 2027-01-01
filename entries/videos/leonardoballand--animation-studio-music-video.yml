@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Animation Studio music video
+artist:
+  x: leonardoballand
+video:
+  url: https://x.com/leonardoballand/status/2118754752116699468
+  duration_s: 185
+  aspect: 1:1
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - gpt-6-1-sol
+  notes: Leonardo Balland used Animation Studio with Sol 6.1 High Fast, Suno v6 Pro and TurboScribe subtitles.
+  sources:
+    gpt-6-1-sol:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+      models:
+        - suno-v6
+process:
+  guide:
+    - https://github.com/lbframe/animation-studio
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

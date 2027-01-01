@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FIVE QUEENS
+artist:
+  x: NiAHeartPJ
+video:
+  url: https://x.com/NiAHeartPJ/status/2113012084833489032
+  duration_s: 178
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: NiA, PANI, TiA, カノン and Aoi share the dance video. The artist cites 1990s girl power and R&B.
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

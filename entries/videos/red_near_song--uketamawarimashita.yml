@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 承りました。
+artist:
+  x: Red_Near_SONG
+video:
+  url: https://x.com/Red_Near_SONG/status/2112837824030605673
+  duration_s: 146
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+process:
+  steps:
+    - part: lyrics
+      did: The artist used a lyric generator by 852話 for part of this rap about unreasonable customer complaints.
+      source: https://x.com/Red_Near_SONG/status/2112838100141633864
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

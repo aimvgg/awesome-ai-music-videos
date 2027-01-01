@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Static Touch
+artist:
+  x: TheRealSenzu
+video:
+  url: https://x.com/TheRealSenzu/status/2119226161440149633
+  duration_s: 332
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Senzu made every frame in AIPLAY Studio on a home PC for the old Halo squad.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

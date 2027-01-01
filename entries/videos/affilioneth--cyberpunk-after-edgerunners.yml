@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cyberpunk after Edgerunners
+artist:
+  x: affilionETH
+video:
+  url: https://x.com/affilionETH/status/2113326479845228628
+  duration_s: 140
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - higgsfield
+  notes: The artist built a video in Higgsfield around a song they had already made in Suno.
+  sources:
+    higgsfield:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

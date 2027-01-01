@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I WAS NEVER YOURS TO BREAK
+artist:
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2114435074225820031
+  duration_s: 374
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok
+  notes: The artist sings in this music video based on ODYSSEY, a film they made with Grok and Grok Bot.
+  sources:
+    grok:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

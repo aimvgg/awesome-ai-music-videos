@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Glow
+artist:
+  x: san_ti_yo1987
+video:
+  url: https://x.com/san_ti_yo1987/status/2116769153159688437
+  duration_s: 179
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist pairs an original rap about finding your own light with a city at night.
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 失序的权利 OFF SCRIPT
+artist:
+  x: ChronovueFilms
+video:
+  url: https://x.com/ChronovueFilms/status/2118892513784373397
+  duration_s: 230
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - seedance
+  tools:
+    - suno
+  sources:
+    seedance:
+      from: post
+    suno:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

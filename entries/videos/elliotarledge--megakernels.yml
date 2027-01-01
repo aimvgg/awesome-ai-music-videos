@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Megakernels
+artist:
+  x: elliotarledge
+video:
+  url: https://x.com/elliotarledge/status/2119968762069934415
+  duration_s: 173
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: Elliot Arledge asked Fable 5.2 on high to make a music video about megakernels.
+  sources:
+    claude:
+      from: post
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

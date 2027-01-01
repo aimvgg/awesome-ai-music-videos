@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MACHINE ACCENT
+artist:
+  x: javif4_
+video:
+  url: https://x.com/javif4_/status/2118469086359195976
+  duration_s: 218
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude
+  generators:
+    - slop-cannon
+  sources:
+    claude:
+      from: reply
+      url: https://x.com/javif4_/status/2118488956866281771
+    slop-cannon:
+      from: post
+process:
+  steps:
+    - part: lyrics
+      did: Javier wrote the lyrics with Claude, working in phrases he uses in conversation.
+      source: https://x.com/javif4_/status/2118488956866281771
+  guide:
+    - https://javiexmachina.com/making-of/machine-accent/
+evidence: artist-post
+i_am_the_artist: false
+status: listed

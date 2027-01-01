@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Piano samples and a Blender animation
+artist:
+  x: kevin_t_ngo
+video:
+  url: https://x.com/kevin_t_ngo/status/2120198663062622581
+  duration_s: 77
+  aspect: 1:1
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  tools:
+    - blender
+  frameworks:
+    - python
+  notes: Kevin Ngo used Claude Fable 5.2 for the music video. Python handled animation and Blender rendered the frames.
+  sources:
+    claude:
+      from: post
+    blender:
+      from: post
+    python:
+      from: post
+process:
+  answers:
+    - a: |-
+        yes! i typically make the soundtrack first. so i had claude compose the music using cc0 piano samples.
+
+        once i liked the music, i asked claude to build an animation around it
+      url: https://x.com/kevin_t_ngo/status/2120202184386392119
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

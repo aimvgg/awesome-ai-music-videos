@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: This jazz bar has no human guests
+artist:
+  x: kiraeditionsx
+video:
+  url: https://x.com/kiraeditionsx/status/2113253511907660022
+  duration_s: 15
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: KIRA EDITIONS set this Halloween video in a vampire lounge where the singer appears at midnight.
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 勝手な逃避行
+artist:
+  x: ai_imayui
+video:
+  url: https://x.com/ai_imayui/status/2119007703054119216
+  duration_s: 271
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist credits Suno V3 for the music and tags Vidu AI Q4 Preview.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

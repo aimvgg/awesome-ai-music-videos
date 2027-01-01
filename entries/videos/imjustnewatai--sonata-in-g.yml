@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SONATA IN g
+artist:
+  x: imjustnewatai
+video:
+  url: https://x.com/imjustnewatai/status/2120609268319830027
+  duration_s: 126
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  notes: The artist asked Fable 5.2 for a sonata played by gravity. Falling balls play the notes.
+  sources:
+    claude:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

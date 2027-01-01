@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: what if tomorrow never comes…
+artist:
+  x: velvety_wild
+video:
+  url: https://x.com/velvety_wild/status/2118013341214085322
+  duration_s: 228
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Gabrielle wrote the lyrics, made the music with Suno and used Grok Imagine for the visuals.
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Halloween with SoundBoost
+artist:
+  x: flapslack
+video:
+  url: https://x.com/flapslack/status/2114733804187201898
+  duration_s: 243
+  aspect: 16:9
+kind:
+  - music-video
+rating: mature
+made_with:
+  method: generative
+  models:
+    - unknown
+process:
+  steps:
+    - part: stills
+      did: The artist gave the agent character sheets.
+      source: https://x.com/flapslack/status/2114804396546752844
+    - part: motion
+      did: The artist generated every clip with SoundBoost.
+      source: https://x.com/flapslack/status/2114776723115897200
+    - part: edit
+      did: The artist edited the clips by hand.
+      source: https://x.com/flapslack/status/2114793142478115142
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

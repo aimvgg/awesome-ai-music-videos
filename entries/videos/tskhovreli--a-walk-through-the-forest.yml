@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A walk through the forest
+artist:
+  x: tskhovreli
+video:
+  url: https://x.com/tskhovreli/status/2120608302589428101
+  duration_s: 35
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A walk in the woods ends in a fall. Then the band takes over.
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

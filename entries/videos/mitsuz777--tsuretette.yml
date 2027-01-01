@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: つれてって
+artist:
+  x: mitsuz777
+video:
+  url: https://x.com/mitsuz777/status/2115083497459302458
+  duration_s: 179
+  aspect: 9:16
+kind:
+  - music-video
+rating: mature
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The artist made this video for International Cat Day.
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

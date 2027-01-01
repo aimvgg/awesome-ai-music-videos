@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI × ANIME will save the sekai 世界
+artist:
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2121391076946956471
+  duration_s: 182
+  aspect: 16:9
+kind:
+  - music-video
+  - footage-edit
+rating: general
+made_with:
+  method: edit
+  models:
+    - grok
+  tools:
+    - capcut
+  sources:
+    grok:
+      from: reply
+      url: https://x.com/DBug0o/status/2121391813843984611
+    capcut:
+      from: reply
+      url: https://x.com/DBug0o/status/2121604011149144526
+    suno:
+      from: reply
+      url: https://x.com/DBug0o/status/2121391813843984611
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  steps:
+    - part: song
+      did: The artist sang, wrote the lyrics and worked with Grok and Suno on the instrumental.
+      source: https://x.com/DBug0o/status/2121391813843984611
+    - part: edit
+      did: The artist picked scenes from three videos by @tetsuoai, gave them to @bot for assembly and edited the cut in CapCut.
+      source: https://x.com/DBug0o/status/2121604011149144526
+    - part: edit
+      did: The artist sent the finished cut back to @bot to sync the lyrics.
+      source: https://x.com/DBug0o/status/2121604011149144526
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fable 5.2 makes an ’80s music video
+artist:
+  x: kevin_t_ngo
+video:
+  url: https://x.com/kevin_t_ngo/status/2120948511038648596
+  duration_s: 138
+  aspect: 1:1
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  tools:
+    - blender
+  frameworks:
+    - python
+  notes: Claude Fable 5.2 animated the video in Python and rendered it in Blender.
+  sources:
+    claude:
+      from: post
+    blender:
+      from: post
+    python:
+      from: post
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

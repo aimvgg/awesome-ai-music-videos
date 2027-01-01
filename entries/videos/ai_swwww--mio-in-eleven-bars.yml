@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MIO in eleven bars
+artist:
+  x: AI_swwww
+video:
+  url: https://x.com/AI_swwww/status/2115549251791147223
+  duration_s: 22
+  aspect: other
+kind:
+  - music-video
+  - hype-edit
+rating: general
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+    - gpt-image
+  agent: codex
+  tools:
+    - ffmpeg
+  frameworks:
+    - python
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/AI_swwww/status/2115598541284647186
+    gpt-image:
+      from: reply
+      url: https://x.com/AI_swwww/status/2115629705630212521
+    ffmpeg:
+      from: reply
+      url: https://x.com/AI_swwww/status/2115598541284647186
+    python:
+      from: reply
+      url: https://x.com/AI_swwww/status/2115598541284647186
+    codex:
+      from: reply
+      url: https://x.com/AI_swwww/status/2115629705630212521
+audio:
+  tracks:
+    - role: music
+      generator: code
+      source: generated
+prompt:
+  shared: full
+  text: |-
+    Create a 22-second 4:3 cute character edit (AMV) of MIO, using only the supplied still images and music, with Python and ffmpeg frame by frame. Match the video length to the music exactly.
+
+    EDITING:
+    Analyze the music's beats, bars and sections (intro, verse, build, chorus, outro). Cut, crop, reframe and revisit the images to the beat. Give every cell a slow camera move (push-in, pan) and a small bounce on every beat.
+
+    DYNAMIC GRID:
+    Use a manga-style panel grid that changes every bar: one full-frame close-up, two cells sliding in, a row of four views appearing one per beat, 2x2 and 3x2 grids where the highlighted cell changes on each beat, narrow vertical strips with echo trails, and two diagonal cells that squeeze together before the chorus. Rounded white panel borders.
+
+    CUTE EFFECTS:
+    Pastel gradient backgrounds with soft floating bokeh in every cell, twinkling sparkles that flash on the beat, a halftone-dot pattern spreading across cells during the build, a pink speed-line impact flash and a burst of hearts on the first beat of the chorus, then hearts drifting up at the sides.
+
+    CREATIVE DIRECTION:
+    Make it feel like a sweet, bright anime idol opening. Show MIO's charm: her smile, wink, shy upward glance and happy jump. Build up with the music, explode into the chorus with one full-frame hero moment, and end on her wink fading to white. Keep her face, hair, ribbon and uniform exactly as in the images.
+
+    AUDIO:
+    Use the supplied music, uninterrupted. No text, letters, numbers or watermark.
+process:
+  steps:
+    - part: stills
+      did: The artist gave Codex a character sheet and used GPT Image to draw MIO in four poses.
+      source: https://x.com/AI_swwww/status/2115629705630212521
+    - part: song
+      did: Claude wrote the music in code.
+      source: https://x.com/AI_swwww/status/2115598386082762758
+    - part: edit
+      did: Opus 5.5 drew each frame with Python and FFmpeg. The panel layout changes every bar.
+      source: https://x.com/AI_swwww/status/2115598541284647186
+  prompt_post: https://x.com/AI_swwww/status/2115549306203828595
+  prompts:
+    - stage: Character sheet and four poses
+      tool: GPT Image
+      text: |-
+        Draw MIO from image 1 (her character sheet) as a single new illustration in EXACTLY the same art style: clean Japanese TV-anime cel shading, flat base colors, crisp hard-edged shadows, sharp highlights in hair and eyes, clean line art, bright clear colors, the same face construction and eye style. Keep her exact design: medium-length softly wavy chestnut-brown hair with see-through bangs and a small pale-blue ribbon on the left side, amber eyes, white short-sleeve sailor blouse with a navy sailor collar trimmed with two white stripes, red neckerchief, knee-length navy pleated skirt. Only MIO appears. Plain soft pastel-pink background with nothing else, so she can be cut out easily. Wholesome and cute. No text, no logo.
+
+        ■両手でハート
+        a bust-up shot from the waist up, facing the viewer, making a heart shape with both hands in front of her chest, a big happy closed-eye smile with rosy blushing cheeks, head tilted slightly. Square 1:1 image.
+        ■ウインク＋ピース
+        a bust-up shot, facing the viewer, a playful wink with her right eye closed, a cheerful open smile, holding a peace sign next to her face with one hand, her hair bouncing. Square 1:1 image.
+        ■クレープで上目づかい
+        a bust-up shot, she holds a strawberry-and-cream crepe with both hands near her chin, looking up at the viewer shyly with a soft blush and a small closed-mouth smile, eyes sparkling. Square 1:1 image.
+        ■ジャンプ
+        a full-body shot of her jumping happily in the air with both arms raised, knees bent behind her, a big open smile, hair, ribbon and neckerchief flying up; her skirt stays at knee length. Square 1:1 image.
+  traces:
+    - kind: Still image prompts
+      url: https://x.com/AI_swwww/status/2115549284808704002
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

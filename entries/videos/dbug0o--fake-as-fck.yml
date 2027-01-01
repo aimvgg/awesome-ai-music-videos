@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FAKE AS F*CK
+artist:
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2116486731428167796
+  duration_s: 158
+  aspect: 16:9
+kind:
+  - music-video
+rating: mature
+made_with:
+  method: code-rendered
+  models:
+    - grok
+  sources:
+    grok:
+      from: reply
+      url: https://x.com/DBug0o/status/2116487809468932136
+    suno:
+      from: reply
+      url: https://x.com/DBug0o/status/2116487809468932136
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  answers:
+    - a: |-
+        🎤 Lyrics & vocals: Dominique Boucher (@DBug0o)
+        🎹 Instrumental: Grok + Suno & Me
+        🎬 Video: 💯 Coded by @bot
+
+        © All rights reserved
+      url: https://x.com/DBug0o/status/2116487809468932136
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The key that fits no door
+artist:
+  x: kloss_xyz
+video:
+  url: https://x.com/kloss_xyz/status/2120065790003032150
+  duration_s: 153
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude
+  tools:
+    - blender
+  sources:
+    claude:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+      models:
+        - suno-v6
+process:
+  steps:
+    - part: song
+      did: Claude Fable 5.2 wrote the song and generated it with Suno v6.
+      source: https://x.com/kloss_xyz/status/2120065790003032150
+    - part: beat-map
+      did: Claude mapped the downbeats and transcribed the vocals before working in Blender.
+      source: https://x.com/kloss_xyz/status/2120065790003032150
+    - part: render
+      did: The last frame dissolves into the first to loop the animation.
+      source: https://x.com/kloss_xyz/status/2120065790003032150
+inferred:
+  - title
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

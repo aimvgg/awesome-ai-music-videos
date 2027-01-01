@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: B.R.C.Y
+artist:
+  x: TOGESHIKITOGENE
+video:
+  url: https://x.com/TOGESHIKITOGENE/status/2117569857202106844
+  duration_s: 173
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: 棘色棘音 credits shun ÷1 for the music, 夢路朧 for the AI video and neiro play for production.
+  sources: {}
+audio:
+  tracks:
+    - role: music
+      generator: human
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Run It Back feat.有紗
+artist:
+  x: junyait
+video:
+  url: https://x.com/junyait/status/2117583082912112737
+  duration_s: 190
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: After the dark elf king takes the kingdom, Princess Arisa trains and gathers allies to take it back.
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

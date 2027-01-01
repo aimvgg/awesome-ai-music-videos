@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pop art portrait in Grok Imagine
+artist:
+  x: Johnny6tonne
+video:
+  url: https://x.com/Johnny6tonne/status/2114629714891644941
+  duration_s: 18
+  aspect: other
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  tools:
+    - suno
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

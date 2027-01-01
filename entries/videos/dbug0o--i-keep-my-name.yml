@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Keep My Name
+artist:
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2115861880594170323
+  duration_s: 132
+  aspect: 16:9
+kind:
+  - music-video
+rating: mature
+made_with:
+  method: code-rendered
+  models:
+    - grok
+  sources:
+    grok:
+      from: reply
+      url: https://x.com/DBug0o/status/2115862084009254949
+    suno:
+      from: reply
+      url: https://x.com/DBug0o/status/2115862084009254949
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  answers:
+    - a: |-
+        🎤 Lyrics & vocals: Dominique Boucher (@DBug0o)
+        🎹 Instrumental: Grok + Suno & Me
+        🎬 Video: 100/100 Coded by @bot
+
+        © All rights reserved
+      url: https://x.com/DBug0o/status/2115862084009254949
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ants crawling on Anthropic's S-1
+artist:
+  x: kevin_t_ngo
+video:
+  url: https://x.com/kevin_t_ngo/status/2114815615156486362
+  duration_s: 120
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-5-5
+  notes: Kevin Ngo used Claude Opus 5.5 to write the music and every frame in code.
+  sources:
+    claude-opus-5-5:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: code
+      source: generated
+evidence: artist-post
+i_am_the_artist: false
+status: listed

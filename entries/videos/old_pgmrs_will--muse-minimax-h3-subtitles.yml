@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Muse and MiniMax H3 subtitle video
+artist:
+  x: old_pgmrs_will
+video:
+  url: https://x.com/old_pgmrs_will/status/2121041813733806223
+  duration_s: 262
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - minimax-hailuo-3
+  notes: The artist used Muse with the music-video-subtitle-generator skill for MiniMax H3. The full video runs 4 minutes and 22 seconds.
+  sources:
+    minimax-hailuo-3:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+      models:
+        - suno-v6
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

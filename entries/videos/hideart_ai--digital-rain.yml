@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: デジタルレイン
+artist:
+  x: hideArt_ai
+video:
+  url: https://x.com/hideArt_ai/status/2118893523420549134
+  duration_s: 96
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - unknown
+  agent: codex
+  tools:
+    - pixverse
+  sources:
+    pixverse:
+      from: post
+    codex:
+      from: post
+process:
+  steps:
+    - part: beat-map
+      did: The artist used Codex to analyze the song and plan the scenes.
+      source: https://x.com/hideArt_ai/status/2118893523420549134
+evidence: artist-post
+i_am_the_artist: false
+status: listed

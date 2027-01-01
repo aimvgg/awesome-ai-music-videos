@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Three Little Rooms
+artist:
+  x: aijipusi75693
+video:
+  url: https://x.com/aijipusi75693/status/2116524738759835921
+  duration_s: 169
+  aspect: 9:16
+kind:
+  - music-video
+rating: general
+made_with:
+  method: hybrid
+  models:
+    - unknown
+  tools:
+    - blender
+    - tapnow
+  notes: The artist used Blender for drone shots and tagged TapNow. Three musicians in separate rooms meet through their music.
+  sources:
+    blender:
+      from: post
+    tapnow:
+      from: post
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Seedance 2.5 contest video
+artist:
+  x: AIandDesign
+video:
+  url: https://x.com/AIandDesign/status/2117146883605057625
+  duration_s: 142
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude
+    - seedance-2-5
+  tools:
+    - capcut-dreamina
+  notes: The artist used a custom Claude workflow and credits Hedra and Dreamina for the Seedance 2.5 renders.
+  sources:
+    claude:
+      from: post
+    seedance-2-5:
+      from: post
+    capcut-dreamina:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+inferred:
+  - title
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed

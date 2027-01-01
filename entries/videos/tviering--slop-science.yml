@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slop-science
+artist:
+  x: TViering
+video:
+  url: https://x.com/TViering/status/2116854873316868545
+  duration_s: 233
+  aspect: 16:9
+kind:
+  - music-video
+rating: general
+made_with:
+  method: generative
+  models:
+    - claude
+  sources:
+    claude:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+      source: generated
+process:
+  answers:
+    - a: This was quite a few iterations (>10) with Claude and Suno closely supervised by me.
+      url: https://x.com/TViering/status/2116903596146950228
+inferred:
+  - made_with.method
+tags:
+  - uncertain
+evidence: artist-post
+i_am_the_artist: false
+status: listed
