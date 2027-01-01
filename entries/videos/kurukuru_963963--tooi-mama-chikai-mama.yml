@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 遠いまま近いまま
+artist:
+  name: くるみゅーじっく
+  x: kurukuru_963963
+  youtube: くるみ_Kurumusic
+video:
+  url: https://www.youtube.com/watch?v=ZjhoRLAfah8
+  duration_s: 262
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Kurumi imagined living alone while in a long-distance relationship and made the song in Suno.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

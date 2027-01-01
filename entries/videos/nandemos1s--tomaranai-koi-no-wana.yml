@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: とまらない恋のわな
+artist:
+  name: AXIS
+  x: nandemos1s
+  youtube: AXIS-AImusic
+video:
+  url: https://www.youtube.com/watch?v=U6gVRES7nRE
+  duration_s: 203
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: AXIS expanded a short into a full animated video about getting ready for a date with five minutes left and mismatched socks.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+tags:
+  - anime-style

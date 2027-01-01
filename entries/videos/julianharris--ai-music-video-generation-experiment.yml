@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI music video generation experiment
+artist:
+  name: Julian Harris
+  x: julianharris
+  youtube: JulianHarris
+video:
+  url: https://www.youtube.com/watch?v=0aZPzhjbwto
+  duration_s: 175
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - ace-step-1-5
+  notes: Julian Harris paired ACE-Step 1.5 with LTX 2.5 and called the experiment a failure. The textures worked for Harris, but the motion broke down between scenes.
+  sources:
+    ace-step:
+      from: post
+    ace-step-1-5:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: ace-step

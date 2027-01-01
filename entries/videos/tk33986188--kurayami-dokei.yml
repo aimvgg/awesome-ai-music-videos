@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 暗闇時計
+artist:
+  name: KANEKI-TK
+  x: TK33986188
+  youtube: カネキ-TK
+video:
+  url: https://www.youtube.com/watch?v=urVhgwSginE
+  duration_s: 228
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A clock keeps ticking in the dark as the singer tries to hold on through the night. Kaneki edited the video for this AI song by hand.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

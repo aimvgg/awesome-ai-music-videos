@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Insect-o-Tronix
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=TKt5mL9hxpM
+  duration_s: 60
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - kaiber
+  notes: Ben Nash paired music from Mubert with a minute of Kaiber animation.
+  sources:
+    kaiber:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

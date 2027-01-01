@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: First Light
+artist:
+  name: Snow White
+  x: Snow_White_2611
+  youtube: Snow-White-s2611
+video:
+  url: https://www.youtube.com/watch?v=gm6l0PHdP0c
+  duration_s: 199
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Snow White opens the year with a rock song led by a female vocal. The artist describes using AI for original songs and music videos.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

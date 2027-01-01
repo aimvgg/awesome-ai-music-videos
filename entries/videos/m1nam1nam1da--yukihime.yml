@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 雪姫
+artist:
+  name: Minami Namida
+  x: m1nam1nam1da
+  youtube: minaminamida
+video:
+  url: https://www.youtube.com/watch?v=JOtModxKTlg
+  duration_s: 200
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Minami Namida set this installment of the princess series in a snowy landscape and used Suno for the arrangement.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

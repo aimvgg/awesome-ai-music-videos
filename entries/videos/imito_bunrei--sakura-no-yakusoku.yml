@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: さくらの約束
+artist:
+  name: MIKO Records
+  x: imito_bunrei
+  youtube: MIKORecords
+video:
+  url: https://www.youtube.com/watch?v=9ocyQxtl4eg
+  duration_s: 288
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - chatgpt
+  notes: MIKO planned the images for MiraFleur's spring song and used Suno for the music and vocals. The lyrics credit MIKO and ChatGPT.
+  sources:
+    suno:
+      from: post
+    chatgpt:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

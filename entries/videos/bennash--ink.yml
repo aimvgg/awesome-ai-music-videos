@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ink
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=ZVGtGQK17hw
+  duration_s: 166
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The opening titles of James Bond films inspired Ben Nash to build this abstract sequence with Runway Gen-3 and music from Udio.
+  sources:
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

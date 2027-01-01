@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Abyssal Nova
+artist:
+  name: Midnight April
+  x: M_April_J
+  youtube: Midnight-April
+video:
+  url: https://www.youtube.com/watch?v=yjoYRXExvZ8
+  duration_s: 214
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Midnight April imagines a descent six thousand meters underwater as the last traces of blue disappear.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

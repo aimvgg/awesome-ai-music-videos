@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HIGH JUMP! (Acoustic Ver.)
+artist:
+  name: Ayamori Sumiori
+  x: AyamoriSumiori
+  youtube: AyamoriSumiori
+video:
+  url: https://www.youtube.com/watch?v=nsIke6BQriA
+  duration_s: 263
+kind:
+  - music-video
+  - lyric-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: This lyric video features the acoustic bonus track from Ayamori Sumiori's first album. Suno generated the voice and music.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

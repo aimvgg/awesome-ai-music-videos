@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: FAN 彼此彼此
+artist:
+  name: 界赫JHE
+  x: JHE_zone
+  youtube: JHE_zone
+video:
+  url: https://www.youtube.com/watch?v=5SxjFDuor9k
+  duration_s: 436
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - gpt-image
+    - seedance
+  generators:
+    - midjourney
+  notes: A student's worst day goes viral before the campus show. JHE credits Seedance, GPT Image, Midjourney and Suno for this seven-minute C-pop short.
+  sources:
+    suno:
+      from: post
+    gpt-image:
+      from: post
+    midjourney:
+      from: post
+    seedance:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

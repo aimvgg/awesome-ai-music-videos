@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Pray to the Reaper
+artist:
+  name: PePe-Noël
+  x: pepenoelai
+  youtube: PePe-Noël
+video:
+  url: https://www.youtube.com/watch?v=Xp7V4UQbeRY
+  duration_s: 234
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: PePe-Noël turns a loss of faith into an alternative rock song.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ズルくない？あり得ない！
+artist:
+  name: Yumikitty
+  x: yumikittypiano
+  youtube: Yumikitty-Piano
+video:
+  url: https://www.youtube.com/watch?v=uSdCg7NZx58
+  duration_s: 213
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Yumikitty credits Suno for the arrangement and GON for the video about a younger man's unexpected kindness.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

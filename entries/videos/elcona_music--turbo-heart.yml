@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Turbo Heart
+artist:
+  name: ELCONA
+  x: ELCONA_music
+  youtube: ELCONA_music
+video:
+  url: https://www.youtube.com/watch?v=xF2lEb_Yuro
+  duration_s: 227
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A spark on white paper draws a line, then a comic panel. Color spills into the nighttime city in ELCONA's new cut.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

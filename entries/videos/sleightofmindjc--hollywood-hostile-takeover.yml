@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Hollywood Hostile Takeover (This Is Not a Pitch)
+artist:
+  name: Sleight of Mind with JC
+  x: SleightOfMindJC
+  youtube: SleightofMindwithJC
+video:
+  url: https://www.youtube.com/watch?v=LTmxLBoATVU
+  duration_s: 292
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Paine takes a takeover bid to Hollywood in a music video with AI vocals, music and visuals.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

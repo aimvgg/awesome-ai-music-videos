@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 宵桜
+artist:
+  name: フォレノワールmusic
+  x: Foret_noire1111
+  youtube: フォレノワールmusic
+video:
+  url: https://www.youtube.com/watch?v=jbpqF9EXNFE
+  duration_s: 227
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Foret Noire used Suno 6.1 for a future pop song about moonlit flowers and electronic stars reflected in water.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

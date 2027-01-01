@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Last Crown
+artist:
+  name: Refrain Girl - AIris
+  x: AIris_arts12
+  youtube: AIris-Music
+video:
+  url: https://www.youtube.com/watch?v=_uBRol09w6c
+  duration_s: 242
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Refrain Girl took inspiration from Guilty Crown for this animated video and credits licensed AI tools for production support.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+tags:
+  - anime-style

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Blacklight
+artist:
+  name: Greenwaves
+  x: thesegreenwaves
+  youtube: thesegreenwaves
+video:
+  url: https://www.youtube.com/watch?v=Bn67HCktnuM
+  duration_s: 139
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Greenwaves used Grok Imagine for the lasers, haze and ultraviolet light over the crowd. The hard techno track came from Suno.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

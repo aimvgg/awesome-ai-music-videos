@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 狐火
+artist:
+  name: KAONTEI
+  x: 404_bloom
+  youtube: KAONTEI
+video:
+  url: https://www.youtube.com/watch?v=wt-xY7-zYxs
+  duration_s: 265
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A blue flame flickers at a shrine just after midnight. KAONTEI pairs shamisen with rock in this animated video.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+tags:
+  - anime-style

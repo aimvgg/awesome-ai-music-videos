@@ -1,0 +1,43 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rise From the Ashes
+artist:
+  name: WorldEverett
+  x: WorldEverett
+  youtube: WorldEverett
+video:
+  url: https://www.youtube.com/watch?v=_Iv1iv69Od8
+  duration_s: 33
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - midjourney-image
+    - kling
+  generators:
+    - pika-labs
+    - midjourney
+  tools:
+    - capcut
+  notes: WorldEverett used Pikaframes for the opening transitions, then switched to Kling for the rest of the interiors. Udio 1.5 supplied the music.
+  sources:
+    midjourney-image:
+      from: post
+    kling:
+      from: post
+    pika-labs:
+      from: post
+    midjourney:
+      from: post
+    capcut:
+      from: post
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

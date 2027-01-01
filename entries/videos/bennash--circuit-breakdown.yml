@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Circuit Breakdown
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=X0Qjsr7BegI
+  duration_s: 131
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Ben Nash split the Udio track into stems with Moises, mixed them in Logic Pro and made the video in Runway.
+  sources:
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

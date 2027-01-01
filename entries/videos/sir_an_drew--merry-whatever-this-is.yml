@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Merry Whatever This Is
+artist:
+  name: sir_an_drew
+  x: sir_an_drew
+  youtube: sir_an_drew
+video:
+  url: https://www.youtube.com/watch?v=mHW4_Kt3VgY
+  duration_s: 68
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude
+    - seedream
+    - seedance-2-5
+    - kling
+  generators:
+    - higgsfield
+  tools:
+    - openrouter
+  notes: Claudia tries to explain a holiday she has only read about. The artist used Seedream through OpenRouter for stills and Seedance and Kling on Higgsfield for video.
+  sources:
+    suno:
+      from: post
+    claude:
+      from: post
+    seedream:
+      from: post
+    openrouter:
+      from: post
+    higgsfield:
+      from: post
+    seedance-2-5:
+      from: post
+    kling:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

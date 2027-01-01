@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sundoor
+artist:
+  name: Greenwaves
+  x: thesegreenwaves
+  youtube: thesegreenwaves
+video:
+  url: https://www.youtube.com/watch?v=3PZASIcp_S0
+  duration_s: 168
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: A lone door stands in a salt desert under a black sun. Greenwaves made this daylight companion to Moondoor with Grok Imagine and a 70 BPM track from Suno.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

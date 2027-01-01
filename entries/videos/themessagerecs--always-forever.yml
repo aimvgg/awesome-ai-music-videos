@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Always, Forever
+artist:
+  name: The Message Records
+  x: TheMessageRecs
+  youtube: TheMessageRecs
+video:
+  url: https://www.youtube.com/watch?v=ZFqbWYbwDQA
+  duration_s: 242
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: An awkward moment more than thirty years ago inspired this dedication to the artist’s wife. The artist wrote the lyrics and used AI for the music, vocals and visuals.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

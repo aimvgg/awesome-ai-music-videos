@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: やさしさはコートの中に
+artist:
+  name: Yumikitty
+  x: yumikittypiano
+  youtube: Yumikitty-Piano
+video:
+  url: https://www.youtube.com/watch?v=KVUNQ4UmFn4
+  duration_s: 225
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A delivery driver raising her son alone meets someone in a harbor town just before Christmas.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

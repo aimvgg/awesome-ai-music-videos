@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: RE:START
+artist:
+  name: Ayamori Sumiori
+  x: AyamoriSumiori
+  youtube: AyamoriSumiori
+video:
+  url: https://www.youtube.com/watch?v=av8EDGzBVj0
+  duration_s: 244
+kind:
+  - music-video
+  - lyric-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The team behind virtual singer Ayamori Sumiori planned the lyrics and visuals and used Suno for the voice and music.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

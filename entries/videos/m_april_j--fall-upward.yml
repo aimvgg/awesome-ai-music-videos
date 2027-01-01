@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fall Upward
+artist:
+  name: Midnight April
+  x: M_April_J
+  youtube: Midnight-April
+video:
+  url: https://www.youtube.com/watch?v=XyFDHh4B69s
+  duration_s: 224
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Moonlight reaches the bottom of the water in this song from Midnight April's series with an AI singer.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

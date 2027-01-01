@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: luciel
+artist:
+  name: フォレノワールmusic
+  x: Foret_noire1111
+  youtube: フォレノワールmusic
+video:
+  url: https://www.youtube.com/watch?v=o37EtRNDCBg
+  duration_s: 238
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - suno-v6
+  notes: Foret Noire cites Vocaloid as the inspiration for this rock track made with Suno 6.
+  sources:
+    suno:
+      from: post
+    suno-v6:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

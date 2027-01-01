@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: くそったれ
+artist:
+  name: MIKO Records
+  x: imito_bunrei
+  youtube: MIKORecords
+video:
+  url: https://www.youtube.com/watch?v=vLBW6_lsAuo
+  duration_s: 212
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - chatgpt
+  notes: MIKO and ChatGPT wrote the words for Yuunagi's second song, a breakup told by the person left behind. Suno generated the melody and voice.
+  sources:
+    suno:
+      from: post
+    chatgpt:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

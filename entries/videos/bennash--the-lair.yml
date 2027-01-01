@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Lair
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=jG_39FYo0Ag
+  duration_s: 190
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - kaiber
+    - midjourney
+  tools:
+    - photoshop
+  notes: Ben Nash paired three minutes of panning artwork with techno from Mubert. This cut uses Kaiber, Midjourney and Photoshop.
+  sources:
+    kaiber:
+      from: post
+    midjourney:
+      from: post
+    photoshop:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

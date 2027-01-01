@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 情炎
+artist:
+  name: KANEKI-TK
+  x: TK33986188
+  youtube: カネキ-TK
+video:
+  url: https://www.youtube.com/watch?v=eWw5zBXrQqU
+  duration_s: 320
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Kaneki sets a song about jealousy against shamisen, taiko, electric guitar and drums.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

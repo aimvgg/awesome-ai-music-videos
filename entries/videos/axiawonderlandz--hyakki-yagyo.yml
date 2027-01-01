@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 百鬼夜行の夢 (2026 Ver.)
+artist:
+  name: AXIA wonderland【妖怪】アクワン
+  x: axiawonderlandz
+  youtube: akuwanMV
+video:
+  url: https://www.youtube.com/watch?v=e7W7lb91XvE
+  duration_s: 230
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Bells, taiko and biwa call the spirits to a secret feast in this retelling of the night parade of a hundred demons.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 蹴り上げろ
+artist:
+  name: ELCONA
+  x: ELCONA_music
+  youtube: ELCONA_music
+video:
+  url: https://www.youtube.com/watch?v=4p59H_HjOFA
+  duration_s: 175
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Each drum hit sends a ring of light through the city. Doors, gears and signs turn into footholds on the climb between buildings.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

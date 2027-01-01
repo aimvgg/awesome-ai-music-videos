@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Green Room
+artist:
+  name: Greenwaves
+  x: thesegreenwaves
+  youtube: thesegreenwaves
+video:
+  url: https://www.youtube.com/watch?v=lXbkudso6Q4
+  duration_s: 151
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Green light falls like rain on a mirrored floor. Greenwaves paired the Grok Imagine visuals with a slow bass track made in Suno.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

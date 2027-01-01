@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Humans in the Loop
+artist:
+  name: Peter Hill
+  x: peterjhill
+  youtube: TheCivilizationCurve
+video:
+  url: https://www.youtube.com/watch?v=j_5cdwIFM4U
+  duration_s: 274
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Peter Hill imagines leaving Earth to escape a cycle of disasters. Grok Imagine supplied the stills and clips, and Suno made the song.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

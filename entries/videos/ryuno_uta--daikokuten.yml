@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 振れ振れ小槌！福よ来い！
+artist:
+  name: 龍うた
+  x: Ryuno_Uta
+  youtube: ryu-no-uta
+video:
+  url: https://www.youtube.com/watch?v=eP4vsezyVYM
+  duration_s: 195
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - higgsfield
+  notes: Daikokuten swings his mallet over rice fields and a town showered with gold coins. The artist credits Higgsfield for the video.
+  sources:
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

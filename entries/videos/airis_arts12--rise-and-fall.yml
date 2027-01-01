@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Rise and Fall
+artist:
+  name: Refrain Girl - AIris
+  x: AIris_arts12
+  youtube: AIris-Music
+video:
+  url: https://www.youtube.com/watch?v=uvSqwqoftMU
+  duration_s: 216
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: AIris takes center stage for the last video in a trilogy. The group planned to carry the choreography into its second live show.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+tags:
+  - anime-style

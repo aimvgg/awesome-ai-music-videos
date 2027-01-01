@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Nothing Less
+artist:
+  name: Aquarius Droid
+  x: AeonWRLD
+  youtube: AquariusDroid
+video:
+  url: https://www.youtube.com/watch?v=5ygsFppRTy0
+  duration_s: 271
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+  generators:
+    - higgsfield
+  notes: An invitation to a festival in the future reaches Claudia in the 1920s. Aquarius Droid credits Suno for the music and Higgsfield and Claude Opus 5.5 for the video.
+  sources:
+    suno:
+      from: post
+    claude-opus-5-5:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

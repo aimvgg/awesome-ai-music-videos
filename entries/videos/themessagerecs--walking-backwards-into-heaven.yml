@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Walking Backwards Into Heaven
+artist:
+  name: The Message Records
+  x: TheMessageRecs
+  youtube: TheMessageRecs
+video:
+  url: https://www.youtube.com/watch?v=-qKvZhxFaFE
+  duration_s: 486
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: One man watches seven shadows vanish from a prison wall. The Message Records paired original lyrics with AI vocals and visuals.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

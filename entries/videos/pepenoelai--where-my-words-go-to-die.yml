@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Where My Words Go to Die
+artist:
+  name: PePe-Noël
+  x: pepenoelai
+  youtube: PePe-Noël
+video:
+  url: https://www.youtube.com/watch?v=uQZS1lvtLWU
+  duration_s: 227
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: PePe-Noël sings about the gap between a moment someone witnessed and the life they think they know.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

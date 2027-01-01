@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sonic Highlights
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=ZCx5l8tpAH8
+  duration_s: 120
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - neural-frames
+  notes: Ben Nash used Neural Frames to make the animation react to the heavy metal track.
+  sources:
+    neural-frames:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

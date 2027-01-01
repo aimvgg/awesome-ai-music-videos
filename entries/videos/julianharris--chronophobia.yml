@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Chronophobia
+artist:
+  name: Julian Harris
+  x: julianharris
+  youtube: JulianHarris
+video:
+  url: https://www.youtube.com/watch?v=R4GJ6h0vFSM
+  duration_s: 210
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - ace-step-1-5
+  tools:
+    - ace-step
+    - grok-app
+  notes: Julian Harris wrote a song about the fear of aging. Suno supplied the vocals, and the local video workflow included LTX, InfinityTalk and ACE-Step.
+  sources:
+    ace-step-1-5:
+      from: post
+    ace-step:
+      from: post
+    suno:
+      from: post
+    grok-app:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: vocals
+      generator: suno

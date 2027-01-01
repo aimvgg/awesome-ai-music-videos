@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: That's Not Religion. That's Politics.
+artist:
+  name: Sleight of Mind with JC
+  x: SleightOfMindJC
+  youtube: SleightofMindwithJC
+video:
+  url: https://www.youtube.com/watch?v=hoX6Z9ryjwY
+  duration_s: 249
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Claudia brings a gospel sound to a song about the line between religion and politics. The artist credits AI for the vocals, music and video.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

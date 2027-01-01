@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 妖酔郷 (Yōsui-kyo)
+artist:
+  name: AXIA wonderland【妖怪】アクワン
+  x: axiawonderlandz
+  youtube: akuwanMV
+video:
+  url: https://www.youtube.com/watch?v=LIZNpzcO4aw
+  duration_s: 305
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A red shrine gate opens onto a feast with spirits. The question at dawn is whether to go home.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

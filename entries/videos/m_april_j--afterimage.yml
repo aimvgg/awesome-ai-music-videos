@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Afterimage
+artist:
+  name: Midnight April
+  x: M_April_J
+  youtube: Midnight-April
+video:
+  url: https://www.youtube.com/watch?v=ttcwCNDLhb0
+  duration_s: 243
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Midnight April sets a farewell on a station platform. The artist uses AI for both the illustrations and the music.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

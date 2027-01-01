@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Not Yet
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=Bs4tlpOuLr0
+  duration_s: 329
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - neural-frames
+  notes: Ben Nash animated this track from the /Dev/Null album devplyr in Neural Frames.
+  sources:
+    neural-frames:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

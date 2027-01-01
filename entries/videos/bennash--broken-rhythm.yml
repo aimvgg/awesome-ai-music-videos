@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Broken Rhythm
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=h1iAKbHHHDU
+  duration_s: 187
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - neural-frames
+  notes: Ben Nash revisited the animation for /Dev/Null in 2024, refining the prompts and timing for a widescreen cut with Juggernaut XL.
+  sources:
+    neural-frames:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 妖怪温泉 (Yokai Hot Springs)
+artist:
+  name: AXIA wonderland【妖怪】アクワン
+  x: axiawonderlandz
+  youtube: akuwanMV
+video:
+  url: https://www.youtube.com/watch?v=by9qRhMszUo
+  duration_s: 345
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Axia Wonderland sets a slow rhythm on traditional Japanese instruments as spirits gather in a steaming bath.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Buddy Was a Good Horse
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=-1UBVxcOKOo
+  duration_s: 193
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - midjourney
+    - kaiber
+  tools:
+    - photoshop
+    - capcut
+  notes: Ben Nash combined a green-screen horse clip with Midjourney artwork, then used CapCut and Kaiber for the western. Suno made the song.
+  sources:
+    midjourney:
+      from: post
+    photoshop:
+      from: post
+    capcut:
+      from: post
+    kaiber:
+      from: post
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

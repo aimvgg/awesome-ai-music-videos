@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sunny Side Signal
+artist:
+  name: AXIS
+  x: nandemos1s
+  youtube: AXIS-AImusic
+video:
+  url: https://www.youtube.com/watch?v=o2DJv3zg-qU
+  duration_s: 178
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: AXIS pairs a synth pop instrumental with a trip toward a castle above the clouds.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: We Go Into the Black
+artist:
+  name: Peter Hill
+  x: peterjhill
+  youtube: TheCivilizationCurve
+video:
+  url: https://www.youtube.com/watch?v=q_W-SvDZkUY
+  duration_s: 242
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - gpt-image
+    - grok-imagine
+    - seedance-2-5
+  generators:
+    - higgsfield
+  notes: Peter Hill jumps between three Black Fridays as a shopping trip becomes a journey into space. The video combines GPT Image stills with Grok Imagine and Seedance footage.
+  sources:
+    suno:
+      from: post
+    gpt-image:
+      from: post
+    grok-imagine:
+      from: post
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

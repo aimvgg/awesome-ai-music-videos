@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: P(bloom)
+artist:
+  name: Aquarius Droid
+  x: AeonWRLD
+  youtube: AquariusDroid
+video:
+  url: https://www.youtube.com/watch?v=zsWPsEDOUjQ
+  duration_s: 329
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - kling
+    - seedance
+    - veo
+    - nano-banana
+    - grok-imagine
+    - claude
+  generators:
+    - midjourney
+    - higgsfield
+  notes: Aquarius Droid took Claudia to a desert with two moons. The artist credits Grok Imagine for the sandworm shot and Suno for the score.
+  sources:
+    suno:
+      from: post
+    midjourney:
+      from: post
+    higgsfield:
+      from: post
+    kling:
+      from: post
+    seedance:
+      from: post
+    veo:
+      from: post
+    nano-banana:
+      from: post
+    grok-imagine:
+      from: post
+    claude:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

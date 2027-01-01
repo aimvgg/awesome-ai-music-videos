@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Mechanical Resonance
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=-0lqJPjC-00
+  duration_s: 230
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: For this track from Bronze, Ben Nash mixed the Udio stems in Logic Pro and used Runway for the visuals.
+  sources:
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

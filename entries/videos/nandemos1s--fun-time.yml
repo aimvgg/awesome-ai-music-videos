@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fun Time
+artist:
+  name: AXIS
+  x: nandemos1s
+  youtube: AXIS-AImusic
+video:
+  url: https://www.youtube.com/watch?v=FtW47UVLtgg
+  duration_s: 233
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Two people point in opposite directions and end up with a puppy in a bag. AXIS edited the AI illustrations, footage and music into an animated lyric video.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+tags:
+  - anime-style

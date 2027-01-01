@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NEXT MORNING
+artist:
+  name: Ayamori Sumiori
+  x: AyamoriSumiori
+  youtube: AyamoriSumiori
+video:
+  url: https://www.youtube.com/watch?v=IQHw4sdu7TI
+  duration_s: 280
+kind:
+  - music-video
+  - lyric-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Ayamori Sumiori's thirteenth original song pairs a Suno vocal with a lyric video about choosing what comes next.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

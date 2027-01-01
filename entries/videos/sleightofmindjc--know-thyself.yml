@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Know Thyself (And Thou Shalt Know the Bots)
+artist:
+  name: Sleight of Mind with JC
+  x: SleightOfMindJC
+  youtube: SleightofMindwithJC
+video:
+  url: https://www.youtube.com/watch?v=ntOQGA3jKI8
+  duration_s: 233
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Claudia turns the tables and asks the listener to take a consciousness test.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

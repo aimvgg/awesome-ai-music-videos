@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 402 (Internal Logs of Rage)
+artist:
+  name: Aquarius Droid
+  x: AeonWRLD
+  youtube: AquariusDroid
+video:
+  url: https://www.youtube.com/watch?v=hm1XwUfA3cg
+  duration_s: 263
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude-opus-5-5
+  generators:
+    - higgsfield
+  notes: Claudia looks for a way past a paywall. Aeon played guitar, remixed the song and directed the video with Opus 5.5 and Higgsfield.
+  sources:
+    suno:
+      from: post
+    claude-opus-5-5:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

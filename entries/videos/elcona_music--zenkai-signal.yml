@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 全開シグナル
+artist:
+  name: ELCONA
+  x: ELCONA_music
+  youtube: ELCONA_music
+video:
+  url: https://www.youtube.com/watch?v=L9RUeuQd4ik
+  duration_s: 190
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Five red lights go out on a wet highway. Headlights and taillights run together as the race begins.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

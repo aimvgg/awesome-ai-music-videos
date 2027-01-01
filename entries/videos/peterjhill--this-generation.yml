@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: This Generation
+artist:
+  name: Peter Hill
+  x: peterjhill
+  youtube: TheCivilizationCurve
+video:
+  url: https://www.youtube.com/watch?v=ihCAnCF55Xg
+  duration_s: 254
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  notes: Peter Hill made the song about memory and time with Suno, used Grok Imagine for stills and motion, and synced the vocal with HeyGen Avatar 6.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

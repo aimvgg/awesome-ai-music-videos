@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bring The Sunlight Back
+artist:
+  name: くるみゅーじっく
+  x: kurukuru_963963
+  youtube: くるみ_Kurumusic
+video:
+  url: https://www.youtube.com/watch?v=kea2wIYngU0
+  duration_s: 191
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Kurumi built the Suno track around a heavy low end and invited nekop to sing and appear in the video.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

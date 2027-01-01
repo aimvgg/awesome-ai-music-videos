@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Facing Dilemma
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=VD2rhcrGx_c
+  duration_s: 131
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - midjourney
+  notes: Ben Nash took Midjourney images into Runway Gen-3 and paired the result with a Udio track from DJ Jay Min's Krypto.
+  sources:
+    midjourney:
+      from: post
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

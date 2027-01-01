@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: UFO、連れてかれました
+artist:
+  name: くるみゅーじっく
+  x: kurukuru_963963
+  youtube: くるみ_Kurumusic
+video:
+  url: https://www.youtube.com/watch?v=0IJl9LaeGUI
+  duration_s: 203
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A series of short clips about an alien abduction grew into a song and a video about what happened to Nana next.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

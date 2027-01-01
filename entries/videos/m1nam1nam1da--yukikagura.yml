@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 雪神楽
+artist:
+  name: Minami Namida
+  x: m1nam1nam1da
+  youtube: minaminamida
+video:
+  url: https://www.youtube.com/watch?v=cQ3TVGY0J58
+  duration_s: 218
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Minami Namida wrote an uptempo winter song before the snow arrived and credits Suno for the arrangement.
+  sources:
+    suno:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: In the Beginning God Created Jungle
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=dbcYJYfPdoA
+  duration_s: 234
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - neural-frames
+  notes: Ben Nash made a follow-up to Breaking Binary with Udio and made the visuals respond to the music in Neural Frames.
+  sources:
+    neural-frames:
+      from: post
+    udio:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: udio

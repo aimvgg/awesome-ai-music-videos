@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 愛おしい青春
+artist:
+  name: Koi no Koe
+  x: KoinoKoe_
+  youtube: KoinoKoe
+video:
+  url: https://www.youtube.com/watch?v=3b-KPxzYThc
+  duration_s: 272
+kind:
+  - music-video
+made_with:
+  method: hybrid
+  models:
+    - unknown
+  notes: Koi no Koe asks what happens to the photos that went wrong. The artist used AI for parts of the video and made the song without it.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

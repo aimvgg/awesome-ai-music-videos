@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: きみのせい
+artist:
+  name: Koi no Koe
+  x: KoinoKoe_
+  youtube: KoinoKoe
+video:
+  url: https://www.youtube.com/watch?v=-KT2D4JbV0I
+  duration_s: 184
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Koi no Koe opens with a recording check and dedicates the song to a close friend who gets the words wrong.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

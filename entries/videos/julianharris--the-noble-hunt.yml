@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Noble Hunt
+artist:
+  name: Julian Harris
+  x: julianharris
+  youtube: JulianHarris
+video:
+  url: https://www.youtube.com/watch?v=YjPk5T57A_E
+  duration_s: 242
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - claude
+  tools:
+    - ace-step
+    - whisper
+    - demucs
+  notes: Julian Harris credits Suno for the vocals and Claude for help with the lyrics. The video workflow used LTX, InfiniteTalk and ACE-Step.
+  sources:
+    ace-step:
+      from: post
+    suno:
+      from: post
+    claude:
+      from: post
+    whisper:
+      from: post
+    demucs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Abstract Prompt Beats
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=4licGavtHtE
+  duration_s: 120
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Ben Nash shared the visual prompt for this two-minute piece, from red and black circles to luminous spheres and ink drawings.
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+process:
+  prompts:
+    - stage: Visuals
+      text: geometric pattern red and black circles, in the style of futuristic contraptions, destroyed gadgets sculptures, assemblage of maps, luminous spheres, futuristic spacecraft design, abstract ink art

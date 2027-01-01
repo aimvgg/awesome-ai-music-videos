@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Every Black Hole Is a Door
+artist:
+  name: sir_an_drew
+  x: sir_an_drew
+  youtube: sir_an_drew
+video:
+  url: https://www.youtube.com/watch?v=DpU0h2214wc
+  duration_s: 230
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+    - kling
+    - wan
+  generators:
+    - higgsfield
+  notes: Rho stars in a video built from Grok Imagine stills. The artist used Kling and Wan for animation and lip sync and Claude Code for the edit.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+    kling:
+      from: post
+    wan:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno

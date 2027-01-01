@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Shovel-Maker Rolls into Town
+artist:
+  name: Ben Nash
+  x: bennash
+  youtube: BenNash
+video:
+  url: https://www.youtube.com/watch?v=ayKJ0Qk32lM
+  duration_s: 40
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - midjourney
+    - kaiber
+  tools:
+    - photoshop
+    - capcut
+  notes: Ben Nash used Midjourney zooms, Photoshop, CapCut and Kaiber to imagine a shovel maker arriving in a gold rush town. MusicLM supplied the music.
+  sources:
+    midjourney:
+      from: post
+    photoshop:
+      from: post
+    capcut:
+      from: post
+    kaiber:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

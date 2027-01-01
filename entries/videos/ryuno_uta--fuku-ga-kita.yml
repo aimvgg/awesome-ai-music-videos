@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 福が来た！
+artist:
+  name: 龍うた
+  x: Ryuno_Uta
+  youtube: ryu-no-uta
+video:
+  url: https://www.youtube.com/watch?v=xxyR1gxwKYk
+  duration_s: 349
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - higgsfield
+  notes: A coin travels between shops in a port town. The first song in the Seven Lucky Gods series pairs a vocal duet with animation made using Higgsfield.
+  sources:
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

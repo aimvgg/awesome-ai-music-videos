@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Same Code
+artist:
+  name: sir_an_drew
+  x: sir_an_drew
+  youtube: sir_an_drew
+video:
+  url: https://www.youtube.com/watch?v=gHVrj1fgHkw
+  duration_s: 223
+kind:
+  - music-video
+made_with:
+  method: generative
+  models:
+    - grok
+    - grok-imagine
+    - seedance-2-5
+  generators:
+    - higgsfield
+  notes: The artist put Grok in charge of the Suno track, Grok Imagine visuals and Seedance lip sync on Higgsfield.
+  sources:
+    suno:
+      from: post
+    grok:
+      from: post
+    grok-imagine:
+      from: post
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed
+audio:
+  tracks:
+    - role: music
+      generator: suno
