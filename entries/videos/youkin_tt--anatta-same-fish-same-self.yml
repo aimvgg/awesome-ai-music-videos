@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Anatta (Same Fish? Same Self?)
+artist:
+  name: YOUKIN-tt
+  x: YOUKIN_tt
+video:
+  url: https://x.com/YOUKIN_tt/status/2117626927355998612
+  duration_s: 160
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: AI-generated visuals, curated and arranged by YOUKIN
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

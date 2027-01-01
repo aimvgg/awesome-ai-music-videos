@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Shadow Flame
+artist:
+  name: Hiro
+  x: HafuHiroIRL
+video:
+  url: https://x.com/HafuHiroIRL/status/2114673445296316443
+  duration_s: 275
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  notes: AI Music Video by HafuHiro
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

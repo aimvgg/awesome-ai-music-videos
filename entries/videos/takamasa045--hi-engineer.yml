@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 非エンジニア
+artist:
+  name: 伊藤貴將（いとぱん）｜AI創作ラボ 仲間募集中🤝
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2115391655713157494
+  duration_s: 67
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: 背景はGrok ImagineとGrok Videoで一気通貫⚡️
+  sources:
+    grok-imagine:
+      from: post
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

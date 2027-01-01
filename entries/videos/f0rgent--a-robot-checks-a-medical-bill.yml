@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: A robot checks a medical bill
+artist:
+  name: f⭕️rgent
+  x: f0rgent
+video:
+  url: https://x.com/f0rgent/status/2119408532457963949
+  duration_s: 83
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [grok, claude]
+  notes: Claude wrote the song about the one error it missed on a medical bill. Grok made every frame. Suno did the vocals.
+  sources:
+    grok:
+      from: post
+    claude:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: vocals
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

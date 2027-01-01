@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "The AI Games 2: The Ban Hammer"
+artist:
+  name: Palle de Groot-Poulsen
+  x: PanangMr
+video:
+  url: https://x.com/PanangMr/status/2118514515184865425
+  duration_s: 78
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [claude]
+  notes: An AI-made music video (Suno, Omni 1.1, Claude).
+  sources:
+    claude:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: TRICK OR BASS
+artist:
+  name: WTR
+  x: wtry1102
+video:
+  url: https://x.com/wtry1102/status/2116882993453347111
+  duration_s: 66
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [az8]
+  notes: 映像生成はAZ8のOxygenを使用。
+  sources:
+    az8:
+      from: post
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

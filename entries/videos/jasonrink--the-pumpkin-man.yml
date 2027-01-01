@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Pumpkin Man
+artist:
+  name: Jason Rink
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2115803212783423739
+  duration_s: 155
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  sources:
+    slop-cannon:
+      from: post
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

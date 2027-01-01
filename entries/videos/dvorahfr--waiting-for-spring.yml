@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Waiting for Spring
+artist:
+  name: Déborah
+  x: dvorahfr
+video:
+  url: https://x.com/dvorahfr/status/2116676488929886239
+  duration_s: 100
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  notes: My @grok @bot took care of everything. I provided the theme, three images, and the music.
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

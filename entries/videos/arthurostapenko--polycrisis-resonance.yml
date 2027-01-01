@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Polycrisis Resonance
+artist:
+  name: Arthur Ostapenko
+  x: arthurostapenko
+video:
+  url: https://x.com/arthurostapenko/status/2137625745073807639
+  duration_s: 172
+  aspect: 1:1
+made_with:
+  method: code-rendered
+  models: [unknown]
+  frameworks: [python]
+  notes: fully procedural, 8 700 lines of code, 1.18 MB in 133 files
+  sources:
+    python:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

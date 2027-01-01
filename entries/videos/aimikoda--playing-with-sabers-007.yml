@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Playing with sabers [007]
+artist:
+  name: Kōda
+  x: aimikoda
+video:
+  url: https://x.com/aimikoda/status/2114301541028888687
+  duration_s: 60
+  aspect: 1:1
+made_with:
+  method: hybrid
+  models: [claude-opus-5-5, seedance-2-5]
+  sources:
+    claude-opus-5-5:
+      from: post
+    seedance-2-5:
+      from: reply
+      url: https://x.com/aimikoda/status/2115547978224087501
+kind: [music-video]
+rating: general
+prompt:
+  shared: full
+  text: Create a high-energy 1:1 poster-grid music video, exactly matching the supplied music's duration. Divide the frame into a 3x3 grid of equal square cells with thin grey lines, preserving the original footage as one continuous, clearly recognizable image across all nine cells. The center cell and its four edge neighbours (top, right, bottom, left) form a plus-shaped core that plays in perfect sync, each with its own distinct visual treatment. The four corner cells creatively extend their adjacent core cell through independent effects and temporal variations, never exact copies. Blend aggressive style infections spreading between neighboring cells with rhythmic cascades of motion echoes, time offsets, frame repetitions and impact freezes. Trigger dense, layered visual effects, flashes, graphic symbols and chain reactions precisely to the music. Let the original footage and soundtrack guide all creative decisions, keeping the editing constantly evolving, unpredictable and visually spectacular. Preserve the original characters, action and scene continuity throughout. Effects enhance the footage rather than replace it. Preserve the original video's audio, including dialogue, sound effects and ambient sounds, mixing it naturally with the supplied music. Do not mute, replace or remove the original audio. No typography, text, letters or numbers.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

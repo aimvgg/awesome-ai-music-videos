@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Interrupted Kisses
+artist:
+  name: Skankenstein
+  x: Skankenstein2
+video:
+  url: https://x.com/Skankenstein2/status/2114856707793051991
+  duration_s: 204
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

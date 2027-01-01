@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sting
+artist:
+  name: NoXivx
+  x: NoXivx___
+video:
+  url: https://x.com/NoXivx___/status/2116864593817682088
+  duration_s: 191
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

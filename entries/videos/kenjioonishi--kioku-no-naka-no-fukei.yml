@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 記憶の中の風景
+artist:
+  name: kenjioonishi
+  x: kenjioonishi
+video:
+  url: https://x.com/kenjioonishi/status/2117144032292053256
+  duration_s: 179
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: 楽曲はSuno、映像は生成AIで制作しました。
+  sources:
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

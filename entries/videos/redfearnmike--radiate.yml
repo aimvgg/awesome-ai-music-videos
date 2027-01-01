@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Radiate
+artist:
+  name: Michael Redfearn
+  x: RedfearnMike
+video:
+  url: https://x.com/RedfearnMike/status/2119033819852337567
+  duration_s: 389
+  aspect: other
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

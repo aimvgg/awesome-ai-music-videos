@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Music video on why you should eat healthy so you can live forever
+artist:
+  name: Elliot Arledge
+  x: elliotarledge
+video:
+  url: https://x.com/elliotarledge/status/2120048277450363219
+  duration_s: 177
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: made by fable 5.2
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+prompt:
+  shared: partial
+  text: make a music video on why you should eat healthy so you can live forever
+evidence: artist-post
+i_am_the_artist: false
+status: listed

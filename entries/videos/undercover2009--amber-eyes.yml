@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Amber Eyes
+artist:
+  name: 🪄 Fran✨MagicA🖤
+  x: Undercover2009
+video:
+  url: https://x.com/Undercover2009/status/2114818290849616038
+  duration_s: 302
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [claude]
+  tools: [magnific, suno]
+  sources:
+    claude:
+      from: post
+    magnific:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

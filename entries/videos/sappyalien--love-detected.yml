@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Love Detected
+artist:
+  name: Alesia
+  x: sappyalien
+video:
+  url: https://x.com/sappyalien/status/2114857110336942332
+  duration_s: 203
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [claude-opus-5-5, grok-imagine, midjourney-image]
+  generators: [midjourney]
+  notes: "lip sync: OmniHuman 1.5 by ByteDance"
+  sources:
+    claude-opus-5-5:
+      from: post
+    grok-imagine:
+      from: post
+    midjourney-image:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

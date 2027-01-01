@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Cut It Into Steel
+artist:
+  name: cradrrat
+  x: cradrrat
+video:
+  url: https://x.com/cradrrat/status/2117848752304349658
+  duration_s: 60
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [claude]
+  generators: [higgsfield]
+  sources:
+    claude:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

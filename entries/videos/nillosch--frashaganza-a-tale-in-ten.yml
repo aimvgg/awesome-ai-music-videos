@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Frashaganza - A Tale in Ten
+artist:
+  name: NILLOSCH Ni
+  x: nillosch
+video:
+  url: https://x.com/nillosch/status/2113336190871248968
+  duration_s: 209
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

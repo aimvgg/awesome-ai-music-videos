@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Five Hundred Years
+artist:
+  name: Alex Patrascu
+  x: maxescu
+video:
+  url: https://x.com/maxescu/status/2112619720684007815
+  duration_s: 174
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [claude-opus-5-5, seedance-2-5, nano-banana-pro]
+  generators: [higgsfield]
+  tools: [demucs, wav2vec2, librosa, ffmpeg, yt-dlp]
+  frameworks: [python]
+  agent: claude-code
+  notes: "Python scripts I wrote for this run: prompt builder, assembler, voice map, word-lag sync, per-word residual check, and the B-roll mouth scan."
+  sources:
+    claude-opus-5-5:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    seedance-2-5:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    nano-banana-pro:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    higgsfield:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    demucs:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    wav2vec2:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    librosa:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    ffmpeg:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    yt-dlp:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    claude-code:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    python:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    elevenlabs:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+    eleven-music-2-5:
+      from: reply
+      url: https://x.com/maxescu/status/2112619723485552805
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: elevenlabs
+      models: [eleven-music-2-5]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

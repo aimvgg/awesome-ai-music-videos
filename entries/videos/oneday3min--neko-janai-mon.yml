@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 猫じゃないもん
+artist:
+  name: Oneday
+  x: oneday3min
+video:
+  url: https://x.com/oneday3min/status/2114337982069215533
+  duration_s: 122
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: 曲も映像もAIで作りました
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

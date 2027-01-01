@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Leave It In
+artist:
+  name: Winstonmayo
+  x: TheWinstonmayo
+video:
+  url: https://x.com/TheWinstonmayo/status/2114916041771847883
+  duration_s: 188
+  aspect: 9:16
+made_with:
+  method: edit
+  models: [claude]
+  tools: [capcut, chatgpt, suno]
+  notes: It made a storyboard first. Every panel was a real rendered frame, with timecodes, transitions and beats.
+  sources:
+    claude:
+      from: post
+    capcut:
+      from: post
+    chatgpt:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+prompt:
+  shared: partial
+  text: act like a creative director
+evidence: artist-post
+i_am_the_artist: false
+status: listed

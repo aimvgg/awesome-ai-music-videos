@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Slop Dog
+artist:
+  name: Serapharium
+  x: illuminarion
+video:
+  url: https://x.com/illuminarion/status/2114196713330409633
+  duration_s: 225
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Also first time I've used Grok Bot to make a video.
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

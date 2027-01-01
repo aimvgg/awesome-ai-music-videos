@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Feed Me (Slop Anthem)
+artist:
+  name: Worms Corner
+  x: wormscorner1221
+video:
+  url: https://x.com/wormscorner1221/status/2113801201489969220
+  duration_s: 135
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: This entire music video was made by Grok @bot . Every shot, the edit, the effects, the master, the prompt to Suno.
+  sources:
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ねっとりコソコソ仕込んだスープ
+artist:
+  name: けんじー
+  x: ABCkenji
+video:
+  url: https://x.com/ABCkenji/status/2116162519450722615
+  duration_s: 65
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  sources:
+    minimax-hailuo-3:
+      from: reply
+      url: https://x.com/ABCkenji/status/2116293750679060678
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

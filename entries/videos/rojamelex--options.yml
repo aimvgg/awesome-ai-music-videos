@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Options
+artist:
+  name: Rojan Alex
+  x: rojamelex
+video:
+  url: https://x.com/rojamelex/status/2115886117144715550
+  duration_s: 185
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Storyboarded every shot, built it clip by clip, starring yours truly.
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

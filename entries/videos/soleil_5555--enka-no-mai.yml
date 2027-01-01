@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 焔華の舞
+artist:
+  name: SOLEIL/ソレイル
+  x: SOLEIL_5555
+video:
+  url: https://x.com/SOLEIL_5555/status/2115279341928300848
+  duration_s: 163
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [kling-4-0]
+  generators: [kling-app]
+  sources:
+    kling-4-0:
+      from: reply
+      url: https://x.com/SOLEIL_5555/status/2115316488764891168
+    kling-app:
+      from: reply
+      url: https://x.com/SOLEIL_5555/status/2115316488764891168
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

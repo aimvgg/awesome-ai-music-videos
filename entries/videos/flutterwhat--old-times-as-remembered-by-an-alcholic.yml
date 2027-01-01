@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Old Times - as remembered by an alcholic
+artist:
+  name: Flutterwhat
+  x: flutterwhat
+video:
+  url: https://x.com/flutterwhat/status/2113516579568664775
+  duration_s: 186
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [minimax-hailuo-3, muse-wonder]
+  generators: [slop-cannon]
+  sources:
+    minimax-hailuo-3:
+      from: post
+    muse-wonder:
+      from: post
+    slop-cannon:
+      from: post
+    suno:
+      from: post
+    suno-v6:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+      models: [suno-v6]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

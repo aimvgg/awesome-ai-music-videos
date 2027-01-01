@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: It's so over...
+artist:
+  name: Ashraff Hathibelagal
+  x: Hathibel
+video:
+  url: https://x.com/Hathibel/status/2118475192259264882
+  duration_s: 158
+  aspect: other
+made_with:
+  method: generative
+  models: [grok-imagine]
+  notes: Made using Grok Imagine, Suno, and LTX 2.5.
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

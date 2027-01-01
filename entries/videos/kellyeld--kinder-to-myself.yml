@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Kinder To Myself
+artist:
+  name: Kelly Boesch🏳️🌈
+  x: kellyeld
+video:
+  url: https://x.com/kellyeld/status/2118711906626416922
+  duration_s: 260
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [midjourney-image, veo]
+  generators: [midjourney]
+  sources:
+    midjourney-image:
+      from: post
+    veo:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

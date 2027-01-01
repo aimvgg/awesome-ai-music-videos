@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: StarGazer
+artist:
+  name: Xero Grab The World
+  x: XGTW_official
+video:
+  url: https://x.com/XGTW_official/status/2115605128397144411
+  duration_s: 139
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: |-
+    作詞・作曲：Thursday
+    AI MVクリエイター：Akkiy
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: So Good
+artist:
+  name: Marzaday
+  x: OriginalMarza
+video:
+  url: https://x.com/OriginalMarza/status/2120564405591306475
+  duration_s: 239
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [seedance-2-5]
+  sources:
+    seedance-2-5:
+      from: reply
+      url: https://x.com/OriginalMarza/status/2120613740924067866
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

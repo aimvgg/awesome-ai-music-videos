@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Mountains (et bisous)
+artist:
+  name: Gabrielle Wild
+  x: velvety_wild
+video:
+  url: https://x.com/velvety_wild/status/2113666499504230708
+  duration_s: 214
+  aspect: other
+made_with:
+  method: generative
+  models: [grok-imagine, wan]
+  generators: [midjourney]
+  sources:
+    grok-imagine:
+      from: post
+    wan:
+      from: post
+    midjourney:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

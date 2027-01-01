@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Frequencies Locked In
+artist:
+  name: G Watts
+  x: replylikeagod
+video:
+  url: https://x.com/replylikeagod/status/2114685640097050910
+  duration_s: 254
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: reply
+      url: https://x.com/replylikeagod/status/2114763959781970276
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

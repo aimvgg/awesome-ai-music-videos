@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: GRANDMASTER
+artist:
+  name: Zeto
+  x: ZetoGroovin
+video:
+  url: https://x.com/ZetoGroovin/status/2117561706700312917
+  duration_s: 147
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [nano-banana-pro, grok-imagine, kling]
+  generators: [midjourney, higgsfield]
+  notes: |-
+    Images: Midjourney V7 / NanobananaPro
+    Videos: Hailuo2.3 / Grok Imagine v0.9 / Kling2.6 / Higgsfield Mixed Media
+    Lipsync: DomoAI
+  sources:
+    nano-banana-pro:
+      from: post
+    grok-imagine:
+      from: post
+    kling:
+      from: post
+    midjourney:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

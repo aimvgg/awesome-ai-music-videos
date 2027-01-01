@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Universe Leaked
+artist:
+  name: MINIMA
+  x: minima_ai
+video:
+  url: https://x.com/minima_ai/status/2112468365042479236
+  duration_s: 172
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [minimax-hailuo-3]
+  generators: [topview]
+  sources:
+    minimax-hailuo-3:
+      from: post
+    topview:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SINGULARITY REBORN
+artist:
+  name: 𝓛𝓪𝓭𝔂𝓓𝓑𝓾𝓰0o ♕
+  x: DBug0o
+video:
+  url: https://x.com/DBug0o/status/2115376874780086671
+  duration_s: 264
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [slop-cannon]
+  sources:
+    slop-cannon:
+      from: post
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Front Porch Gospel
+artist:
+  name: Mike Gannotti 🔳
+  x: MichaelGannotti
+video:
+  url: https://x.com/MichaelGannotti/status/2112880538516124002
+  duration_s: 232
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  notes: Made the second music video with the Grok Bot Video Studio I built
+  sources:
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

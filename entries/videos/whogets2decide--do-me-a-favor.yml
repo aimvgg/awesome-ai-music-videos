@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Do Me a Favor
+artist:
+  name: Who Gets to Decide?
+  x: WhoGets2Decide
+video:
+  url: https://x.com/WhoGets2Decide/status/2115172544646893975
+  duration_s: 139
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [grok-imagine]
+  sources:
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

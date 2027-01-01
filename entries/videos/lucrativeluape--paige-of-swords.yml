@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Paige of Swords
+artist:
+  name: Lucrative Lu
+  x: LucrativeLuApe
+video:
+  url: https://x.com/LucrativeLuApe/status/2112781999920603436
+  duration_s: 82
+  aspect: 9:16
+made_with:
+  method: generative
+  models: [unknown]
+  notes: I made this with google Gemini out of maybe 15 separate clips
+  sources:
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

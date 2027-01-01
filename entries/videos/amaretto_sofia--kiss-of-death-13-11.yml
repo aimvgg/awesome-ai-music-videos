@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: KISS OF DEATH | 13:11
+artist:
+  name: Sofia Heinrichs
+  x: Amaretto_Sofia
+video:
+  url: https://x.com/Amaretto_Sofia/status/2117414645099352087
+  duration_s: 120
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  generators: [higgsfield]
+  sources:
+    higgsfield:
+      from: post
+kind: [music-video]
+rating: general
+evidence: artist-post
+i_am_the_artist: false
+status: listed

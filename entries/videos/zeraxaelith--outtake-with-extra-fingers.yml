@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Outtake With Extra Fingers
+artist:
+  name: Zeraxaelith
+  x: Zeraxaelith
+video:
+  url: https://x.com/Zeraxaelith/status/2120043470543098215
+  duration_s: 236
+  aspect: 16:9
+made_with:
+  method: generative
+  models: [unknown]
+  notes: music video made with Grok @Bot and Suno.
+  sources:
+    suno:
+      from: post
+kind: [music-video]
+rating: general
+inferred: [made_with.method]
+tags: [uncertain]
+audio:
+  tracks:
+    - role: music
+      source: generated
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed
