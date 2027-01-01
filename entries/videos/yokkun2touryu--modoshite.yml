@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: モドシテ…
+artist: { name: Mi-ko Produce by よっくん, x: yokkun2touryu, youtube: mi-ko.yokkun }
+video: { url: https://www.youtube.com/watch?v=a1Xcd5gz4nc, duration_s: 282 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Mi-ko’s team turned a motorcycle training course into a gothic rock story about a cursed Honda NC750. The artist credits AI for the anime visuals.
+evidence: artist-post
+i_am_the_artist: false

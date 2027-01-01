@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 砂糖漬けノ舌
+artist: { name: むむ柿, x: mumukaki3, youtube: mumukaki3 }
+video: { url: https://www.youtube.com/watch?v=zQFzZJU2YKs, duration_s: 230 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Uu sings about sweet words and bitter thoughts in a video that borrows from Taisho and Showa design. The artist tags the song with Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

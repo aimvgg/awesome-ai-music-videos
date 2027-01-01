@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "ERROR 404: FEAR NOT FOUND"
+artist: { name: HellaBayArea, x: HellaBayArea, youtube: HellaBayArea }
+video: { url: https://www.youtube.com/watch?v=vZQDomOJTE8, duration_s: 227 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Akari’s music video moves from the Bay Area to Tokyo. HellaBayArea tags the release with Suno and AI music video.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

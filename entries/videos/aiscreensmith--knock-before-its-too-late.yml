@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Knock Before It’s Too Late
+artist: { name: AI Screensmith, x: aiscreensmith, youtube: aiscreensmith }
+video: { url: https://www.youtube.com/watch?v=OuaUtS01J8k, duration_s: 244, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ pixverse, openart ]
+  tools: [ elevenlabs ]
+  notes: AI Screensmith paired Suno vocals with dialogue from ElevenLabs. The artist animated scenes with Seedance Lite and PixVerse in Dzine, used OpenArt and Hailuo, and cut the story in Clipchamp.
+  sources: { pixverse: { from: post }, openart: { from: post }, elevenlabs: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno, title: When the Heart Came Along } ] }

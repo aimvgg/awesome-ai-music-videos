@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: INNER CHILD
+artist: { name: Julie Wieland, x: juliewdesign_, youtube: JulieWDesign }
+video: { url: https://www.youtube.com/watch?v=u8J2vKy8x_0, duration_s: 110 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ midjourney ]
+  notes: Julie Wieland animated Midjourney v6 images in Luma Dream Machine and cut them to Maze of Thoughts, made in Suno. The edit used Splice and Lightroom.
+  sources: { midjourney: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

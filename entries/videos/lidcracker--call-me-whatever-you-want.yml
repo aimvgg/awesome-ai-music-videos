@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Call Me Whatever You Want
+artist: { name: LidCracker, x: LidCracker, youtube: lidcracker7271 }
+video: { url: https://www.youtube.com/watch?v=43KFHRRvfmg, duration_s: 236 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ grok ]
+  notes: LidCracker wrote the lyrics and gave Grok Bot the music and eleven images. The artist asked for a timed script before the final edit and reports a 27-minute run.
+  sources: { grok: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+prompt: { shared: partial, text: Analyze the music file and create a timed script that emphasizes the highs and lows and beats. Use the script and the .jpg files in this folder and create a .mp4 video. }

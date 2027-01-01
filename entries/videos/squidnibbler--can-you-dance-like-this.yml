@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Can You Dance Like This?
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=_wjkxdpfyCI, duration_s: 171 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro ]
+  generators: [ kling-app ]
+  notes: Oddwine Simwok animated Nano Banana Pro images in Kling 3 for this funk track and ran LTX 2.5 in WAN2GP for most of the lip sync.
+  sources: { nano-banana-pro: { from: post }, kling-app: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

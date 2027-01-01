@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Z TO A
+artist: { name: SERI, x: SeriSuperX, youtube: SeriSuperX }
+video: { url: https://www.youtube.com/watch?v=9Si57BOika0, duration_s: 236 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: SERI imagines a generation taking over the screens in a city run like a television show. The artist describes the channel’s AI music videos as a mix of realism and fantasy.
+evidence: artist-post
+i_am_the_artist: false

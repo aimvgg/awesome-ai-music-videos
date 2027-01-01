@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: それだけでいいんだよ
+artist: { name: recipe channel, x: recipepunkch, youtube: recipe.punk.channel }
+video: { url: https://www.youtube.com/watch?v=Hni1St85nQ4, duration_s: 282 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: The band recipe follows a couple through four seasons of ordinary days in this love ballad. The artist tags the video as AI music.
+evidence: artist-post
+i_am_the_artist: false

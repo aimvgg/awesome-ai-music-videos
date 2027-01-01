@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: STAY
+artist: { name: naghi, x: naghi_wav, youtube: naghimusic }
+video: { url: https://www.youtube.com/watch?v=kO6cci1Mq58, duration_s: 278 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Naghi pairs alternative rock with a story about disappearing from someone’s life. The artist lists the release under AI music.
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Singularity
+artist: { name: Sara Aurorix, x: SaraAurorix, youtube: SaraAurorix }
+video: { url: https://www.youtube.com/watch?v=Trxg0pKJmvY, duration_s: 195 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-2-1 ]
+  notes: A black hole drops Sara and Claudia behind a glass wall in the final film of their series. Jay Ashraf directed the video with Nano Banana 2.1, MAGI-2 and OmniHuman 2.0 for the performances and visuals.
+  sources: { nano-banana-2-1: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

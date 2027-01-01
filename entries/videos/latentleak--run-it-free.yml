@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Run It Free
+artist: { name: latent leak, x: latentleak, youtube: latentleak }
+video: { url: https://www.youtube.com/watch?v=UNBdyUtLzpk, duration_s: 201 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ minimax-hailuo-3 ]
+  generators: [ midjourney ]
+  notes: Latent Leak casts Claudia in a song about the right to run AI models. The artist lists Grok Bot, Midjourney, Suno and MiniMax H3 in the production credits.
+  sources: { minimax-hailuo-3: { from: post }, midjourney: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

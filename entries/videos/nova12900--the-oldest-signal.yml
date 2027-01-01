@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Oldest Signal
+artist: { name: NovaOnline, x: Nova12900, youtube: Nova12900 }
+video: { url: https://www.youtube.com/watch?v=xSYSm-6izmQ, duration_s: 319 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Nova’s team turned ghost stories about empty rooms into a haunting that travels through speakers and screens. Human editors assembled the generated images and footage for the AI vocals.
+evidence: artist-post
+i_am_the_artist: false

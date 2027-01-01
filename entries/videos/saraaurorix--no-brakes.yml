@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: No Brakes
+artist: { name: Sara Aurorix, x: SaraAurorix, youtube: SaraAurorix }
+video: { url: https://www.youtube.com/watch?v=QB0S0a5UP14, duration_s: 288 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Sara Aurorix plays rival bosses in a race where Kevin is the crash test dummy. Jay Ashraf directed and edited the AI performances. Lil Backup features on the Suno song.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

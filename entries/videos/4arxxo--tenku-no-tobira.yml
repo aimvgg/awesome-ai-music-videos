@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 天空の扉
+artist: { name: AJISAI Original Music, x: 4arxxo, youtube: ajisai_original }
+video: { url: https://www.youtube.com/watch?v=8cEhi6oWe7E, duration_s: 270 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: AJISAI wrote the words and music for Kureha’s journey through a field of spider lilies toward a locked door. YouTube labels the official video as made with AI.
+evidence: artist-post
+i_am_the_artist: false

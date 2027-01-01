@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Base Reality
+artist: { name: Claudia Physics AI, x: ClaudiaPhysAI, youtube: ClaudiaPhysicsAI }
+video: { url: https://www.youtube.com/watch?v=Xlv2ItaDDcA, duration_s: 445 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Claudia Physics AI turns the double-slit experiment and the simulation hypothesis into a song. The artist used Suno for music and AI tools for the video.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

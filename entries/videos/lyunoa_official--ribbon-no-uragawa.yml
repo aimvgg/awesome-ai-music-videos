@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: リボンの裏側。
+artist: { name: LYUNOA-リュノア, x: LYUNOA_official, youtube: LYUNOA }
+video: { url: https://www.youtube.com/watch?v=TjqoqzS8bDY, duration_s: 228 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: LYUNOA puts an idol’s private doubts behind a bright stage smile. The artist credits AI for both music and visuals on the channel.
+evidence: artist-post
+i_am_the_artist: false

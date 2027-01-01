@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Eerie Silence
+artist: { name: Claudia Physics AI, x: ClaudiaPhysAI, youtube: ClaudiaPhysicsAI }
+video: { url: https://www.youtube.com/watch?v=6pmXK3BHah8, duration_s: 447 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Claudia Physics AI opens with Fermi’s question over lunch at Los Alamos. The artist paired a Suno track about the search for other civilizations with AI visuals.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

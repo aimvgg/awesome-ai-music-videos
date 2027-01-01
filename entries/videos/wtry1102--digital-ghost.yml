@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Digital Ghost
+artist: { name: WTRoom, x: wtry1102, youtube: wtry1102 }
+video: { url: https://www.youtube.com/watch?v=wVHGPoZYAmo, duration_s: 234, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana ]
+  tools: [ chatgpt ]
+  notes: WTR wrote lyrics with Gemini and ChatGPT and designed Ruri Yozaka using Nano Banana and Stable Diffusion. Grok animated the character for a Suno song about seeking approval online.
+  sources: { nano-banana: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

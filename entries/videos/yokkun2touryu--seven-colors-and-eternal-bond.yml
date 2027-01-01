@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 7 Colors & Eternal Bond
+artist: { name: Mi-ko Produce by よっくん, x: yokkun2touryu, youtube: mi-ko.yokkun }
+video: { url: https://www.youtube.com/watch?v=YL2Wtt_2CdE, duration_s: 276 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Mi-ko’s team follows seven students from an awkward first day to lasting friendship. The artist credits AI for the custom animation and tags Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

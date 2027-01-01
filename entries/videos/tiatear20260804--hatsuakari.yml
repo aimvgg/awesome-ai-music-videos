@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 初明かり
+artist: { name: Tia-tear, x: Tiatear20260804, youtube: Tia-tear-804 }
+video: { url: https://www.youtube.com/watch?v=BnN1h-ewqv0, duration_s: 272 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Tee-tan and Yuu climb snow-covered steps by the sea before sunrise. The first light brings in a blue guitar and drums for Tia-tear’s New Year duet. YouTube marks the video as made with AI.
+evidence: artist-post
+i_am_the_artist: false

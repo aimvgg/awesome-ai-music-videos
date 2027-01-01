@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Beginning
+artist: { name: Luarie Takamiya, x: LuarieTakamiya, youtube: 高宮ルアリエ-LUA }
+video: { url: https://www.youtube.com/watch?v=wOKVKmADuW4, duration_s: 298 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Luarie Takamiya cuts between a band performance and a fight against noise in this animated RAB!T video. The artist credits Muse Video 2 for the visuals and tags Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

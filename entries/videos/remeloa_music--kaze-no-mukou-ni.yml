@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 風の向こうに
+artist: { name: リメロア【AIオリジナル音楽】, x: ReMeloa_music, youtube: ReMeloa-q9e }
+video: { url: https://www.youtube.com/watch?v=V8dkenxw14M, duration_s: 332 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Re:Melody revisited this Suno song with a new video. The artist credits Muse for the illustrations and footage of an ordinary day filling with color.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

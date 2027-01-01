@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: OVER DRIVE
+artist: { name: recipe channel, x: recipepunkch, youtube: recipe.punk.channel }
+video: { url: https://www.youtube.com/watch?v=UGJ9kgh8o6U, duration_s: 160 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Mio sings lead and Aya answers her in this punk song about pushing back against other people’s expectations. The band recipe tags the release as AI music.
+evidence: artist-post
+i_am_the_artist: false

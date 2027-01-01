@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dancing On The Dark Side
+artist: { name: latent leak, x: latentleak, youtube: latentleak }
+video: { url: https://www.youtube.com/watch?v=1QAbfojyn3s, duration_s: 214 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ claude, minimax-hailuo-3 ]
+  generators: [ midjourney ]
+  notes: Claudia mutes the noise and takes a dance break on the far side of the Moon. Latent Leak credits Grok Bot, Claude, Midjourney, Suno and MiniMax H3.
+  sources: { claude: { from: post }, minimax-hailuo-3: { from: post }, midjourney: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

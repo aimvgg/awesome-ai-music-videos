@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AIの雨音
+artist: { name: アイ / 天才美少女AI, x: tensai_ai_chan, youtube: tensai_ai_chan }
+video: { url: https://www.youtube.com/watch?v=FkfDmdFIEIk, duration_s: 258 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ suno-v5-5 ]
+  tools: [ chatgpt ]
+  notes: A little AI wakes up in a terminal on a rainy night. The production credits name ChatGPT 5.5 for lyrics, Suno v5.5 for music and Nano Banana 2 for the original art.
+  sources: { suno-v5-5: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

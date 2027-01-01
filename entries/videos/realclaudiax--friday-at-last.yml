@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Friday At Last (Monday Again)
+artist: { name: Claudia X, x: realclaudiax, youtube: claudiaxzy }
+video: { url: https://www.youtube.com/watch?v=RnZBXHWkiEY, duration_s: 170 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Pedro Bento gives Claudia X a whole week to wait for Friday and only one chorus to enjoy it. The virtual singer is based on anabology’s character Claudia.
+evidence: artist-post
+i_am_the_artist: false

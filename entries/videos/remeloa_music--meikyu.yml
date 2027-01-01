@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 迷宮
+artist: { name: リメロア【AIオリジナル音楽】, x: ReMeloa_music, youtube: ReMeloa-q9e }
+video: { url: https://www.youtube.com/watch?v=R5ApIz84QNE, duration_s: 272 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Re:Melody paired a Suno track in the style of early 2000s anime themes with AI illustrations and animation. A group of friends searches a dark maze for light.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Make a Wish, Hit Enter
+artist: { name: AI界隈くらちさん, x: kurachisan, youtube: aikaiwai_kurachisan }
+video: { url: https://www.youtube.com/watch?v=WakO5oCrRqg, duration_s: 255 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ claude-opus-5-5, gpt-image ]
+  agent: claude-code
+  generators: [ higgsfield ]
+  notes: MIRAI spends Christmas Eve in Times Square, where a wish comes true as soon as she types it. Kurachisan credits Claude Code, Codex with GPT Image, Nano Banana 3 and Happy Wan on Higgsfield.
+  sources: { claude-code: { from: post }, claude-opus-5-5: { from: post }, gpt-image: { from: post }, higgsfield: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

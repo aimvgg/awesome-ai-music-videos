@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I SAID YES TO EVERYTHING IN 2026
+artist: { name: SLOPCORE, x: taprooted_, youtube: slopcorestudio }
+video: { url: https://www.youtube.com/watch?v=O8fDLLopf5Y, duration_s: 197 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  agent: claude-code
+  notes: SLOPCORE maps twelve months onto twelve blocks of one San Francisco street. Each time the woman says yes, she hands over another possession. The artist credits Claude Code and made the song in Suno.
+  sources: { claude-code: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno, title: "YES, AND DON'T ASK AGAIN" } ] }

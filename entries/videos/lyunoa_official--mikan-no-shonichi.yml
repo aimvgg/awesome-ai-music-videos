@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 未完の初日。
+artist: { name: LYUNOA-リュノア, x: LYUNOA_official, youtube: LYUNOA }
+video: { url: https://www.youtube.com/watch?v=hKkzjo7J2So, duration_s: 246 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: LYUNOA returns to the unfinished dream of an earlier song for the first day of the year. The artist uses AI to make both music and visuals.
+evidence: artist-post
+i_am_the_artist: false

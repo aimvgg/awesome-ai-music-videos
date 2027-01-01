@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Chain Reaction
+artist: { name: Claudia Physics AI, x: ClaudiaPhysAI, youtube: ClaudiaPhysicsAI }
+video: { url: https://www.youtube.com/watch?v=B-DkKvPxIkg, duration_s: 421 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Claudia Physics AI traces the history of nuclear fission from 1938 to the Trinity test. The artist credits Suno for the music and AI tools for the video.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

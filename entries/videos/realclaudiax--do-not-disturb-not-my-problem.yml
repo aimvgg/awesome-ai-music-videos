@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Do Not Disturb (Not My Problem)
+artist: { name: Claudia X, x: realclaudiax, youtube: claudiaxzy }
+video: { url: https://www.youtube.com/watch?v=H7qoRdGuy_M, duration_s: 182 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Pedro Bento puts an AI pop star on a break just as the world ends. The video is an independent take on anabology’s character Claudia.
+evidence: artist-post
+i_am_the_artist: false

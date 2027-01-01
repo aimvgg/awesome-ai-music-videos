@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Visitor
+artist: { name: Claudia Physics AI, x: ClaudiaPhysAI, youtube: ClaudiaPhysicsAI }
+video: { url: https://www.youtube.com/watch?v=FmhDLViagys, duration_s: 445 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Claudia Physics AI built a song around the moment astronomers spotted ʻOumuamua already leaving the solar system. The artist used Suno for music and AI tools for the video.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

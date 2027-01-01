@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 花宵の誓い
+artist: { name: Tia-tear, x: Tiatear20260804, youtube: Tia-tear-804 }
+video: { url: https://www.youtube.com/watch?v=-AVaKNMudAg, duration_s: 278 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Royal and Yuu take a New Year’s waltz from a snowy brick station to a ballroom. Tia-tear credits a couple who shared the prompt for the costumes.
+evidence: artist-post
+i_am_the_artist: false

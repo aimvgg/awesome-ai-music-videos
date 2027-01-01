@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: モノクローム
+artist: { name: リメロア【AIオリジナル音楽】, x: ReMeloa_music, youtube: ReMeloa-q9e }
+video: { url: https://www.youtube.com/watch?v=4Ww0kvABhBA, duration_s: 344 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: A gray city gradually brightens in Re:Meloa’s video for a Suno pop song about small pleasures in winter.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

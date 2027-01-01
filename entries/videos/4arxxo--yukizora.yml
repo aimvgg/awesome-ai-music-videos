@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 雪空
+artist: { name: AJISAI Original Music, x: 4arxxo, youtube: ajisai_original }
+video: { url: https://www.youtube.com/watch?v=stBCslDtgyA, duration_s: 263 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Akane sings at a winter festival lit by lanterns. AJISAI wrote the song and YouTube marks the music video as made with AI.
+evidence: artist-post
+i_am_the_artist: false

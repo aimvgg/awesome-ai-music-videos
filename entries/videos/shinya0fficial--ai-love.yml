@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 愛〜ai〜
+artist: { name: SHINYA, x: shinya0fficial, youtube: SHINYA0415 }
+video: { url: https://www.youtube.com/watch?v=7buLroH1rcM, duration_s: 211 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: SHINYA wrote the lyrics and melody for this song about feelings that resist words. The artist used AI for arrangement, vocals and animation and handled direction and editing.
+evidence: artist-post
+i_am_the_artist: false

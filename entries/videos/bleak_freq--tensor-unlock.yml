@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tensor Unlock
+artist: { name: Bleak Freq, x: bleak_freq, youtube: BleakFreq }
+video: { url: https://www.youtube.com/watch?v=0y8kBMYyLfM, duration_s: 223 }
+kind: [ music-video, motion-graphics ]
+made_with:
+  method: code-rendered
+  models: [ claude-opus-5-5 ]
+  frameworks: [ threejs ]
+  notes: Bleak Freq timed each frame of the 4K path-traced sequence to a Suno drum and bass track. Claude Opus 5.5 built the motion graphics and animated titles in Three.js.
+  sources: { claude-opus-5-5: { from: post }, threejs: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

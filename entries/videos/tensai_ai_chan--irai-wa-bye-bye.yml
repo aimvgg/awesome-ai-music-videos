@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 依頼はバイバイ
+artist: { name: アイ / 天才美少女AI, x: tensai_ai_chan, youtube: tensai_ai_chan }
+video: { url: https://www.youtube.com/watch?v=MxeIH1UZvLM, duration_s: 103 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ suno-v6 ]
+  tools: [ chatgpt ]
+  notes: Ai takes on a city’s backlog of work, clearing requests in time with the track. The artist credits ChatGPT for lyrics, Suno v6 for music and GPT Image 2.6 for the artwork.
+  sources: { suno-v6: { from: post }, chatgpt: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

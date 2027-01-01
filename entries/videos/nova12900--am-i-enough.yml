@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Am I Enough
+artist: { name: NovaOnline, x: Nova12900, youtube: Nova12900 }
+video: { url: https://www.youtube.com/watch?v=oJ2FIhiGByc, duration_s: 345 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: NOVA 12900 finds a face and a voice in an old cinema. The team developed the lyrics through Nova’s AI persona and edited generated footage to a synthetic vocal performance.
+evidence: artist-post
+i_am_the_artist: false

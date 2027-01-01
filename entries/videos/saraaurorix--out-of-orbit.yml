@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Out of Orbit
+artist: { name: Sara Aurorix, x: SaraAurorix, youtube: SaraAurorix }
+video: { url: https://www.youtube.com/watch?v=F8IfnuNMDKU, duration_s: 211 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-2-1 ]
+  notes: Sara and Claudia find a computing farm in the rings of Saturn. Jay Ashraf paired a Suno track with performances and choreography made using Nano Banana 2.1, MAGI-2 and OmniHuman 2.0.
+  sources: { nano-banana-2-1: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

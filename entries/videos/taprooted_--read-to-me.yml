@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: READ TO ME
+artist: { name: SLOPCORE, x: taprooted_, youtube: slopcorestudio }
+video: { url: https://www.youtube.com/watch?v=TFfvwV4gLgY, duration_s: 235 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  agent: claude-code
+  notes: A phone reads a child a bedtime story until its battery dies and Dad has to play the dragon. SLOPCORE wrote and directed the video, using Claude Code and a Suno track.
+  sources: { claude-code: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

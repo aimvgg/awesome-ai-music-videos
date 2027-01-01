@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Come Back Different
+artist: { name: Tomislav Rupic, x: tomislav_rupic, youtube: TomislavRupic }
+video: { url: https://www.youtube.com/watch?v=9quQB5oxB94, duration_s: 193 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ grok ]
+  notes: Tomislav Rupic used ALi Imagine and Grok to animate a blue-haired character who changes shape. Rupic developed the electronic track in Suno and edited the film in DaVinci Resolve.
+  sources: { grok: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

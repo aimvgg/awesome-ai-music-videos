@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Naughty List
+artist: { name: SLOP★QUEEN, x: SlopQueenStar, youtube: slopqueenstar }
+video: { url: https://www.youtube.com/watch?v=crwUV93a5OY, duration_s: 179 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  generators: [ pika-labs ]
+  notes: SlopQueen built an advent calendar around Claudia. A custom character LoRA on MiniMax H3 Image kept the stills consistent, and the Suno recording drove Claudia’s performance in Pika H3.
+  sources: { pika-labs: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

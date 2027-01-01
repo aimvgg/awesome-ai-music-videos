@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bud Rot
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=XyYxcCUWF3Q, duration_s: 283 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro, seedream ]
+  generators: [ kling-app ]
+  notes: Oddwine Simwok switched from Nano Banana Pro to Seedream for a few stills in this stoner rock video. The artist credits Kling 3 and LTX 2.5 running in WAN2GP.
+  sources: { nano-banana-pro: { from: post }, seedream: { from: post }, kling-app: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

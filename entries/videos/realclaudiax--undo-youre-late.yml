@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Undo (You're Late)
+artist: { name: Claudia X, x: realclaudiax, youtube: claudiaxzy }
+video: { url: https://www.youtube.com/watch?v=iIpC2P-kvSs, duration_s: 215 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Pedro Bento casts Claudia X as Penelope. After waiting twenty years for Odysseus, the virtual singer goes to war herself.
+evidence: artist-post
+i_am_the_artist: false

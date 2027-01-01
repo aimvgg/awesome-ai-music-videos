@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Happy☆Sheep☆Dream
+artist: { name: 月下美少女, x: gekkabishoujo, youtube: Gekkabishoujo }
+video: { url: https://www.youtube.com/watch?v=7A0qszkLs0o, duration_s: 263 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ grok ]
+  tools: [ chatgpt, capcut ]
+  notes: Characters from earlier videos return to dance with sheep in a New Year’s dream. The artist wrote the lyrics, made the music in Suno and used ChatGPT, Grok, CapCut and Clipchamp for the video.
+  sources: { grok: { from: post }, chatgpt: { from: post }, capcut: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

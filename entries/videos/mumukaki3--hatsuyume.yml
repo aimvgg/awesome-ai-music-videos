@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 一富士二鷹三茄子のその先へ
+artist: { name: むむ柿, x: mumukaki3, youtube: mumukaki3 }
+video: { url: https://www.youtube.com/watch?v=gZgnmwkh7f8, duration_s: 123 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: KIICHI, Mumu and Uu count six lucky signs in a New Year’s dream. The artist wrote the lyrics and made the video for a Suno track that mixes Japanese court music with funk.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

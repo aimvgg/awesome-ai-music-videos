@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: NOT MY CIRCUS, NOT MY MONKEY
+artist: { name: Julie Wieland, x: juliewdesign_, youtube: JulieWDesign }
+video: { url: https://www.youtube.com/watch?v=JyyA37tOVKU, duration_s: 140 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana ]
+  generators: [ midjourney, kling-app ]
+  notes: Julie Wieland revisited a Suno song with images from Midjourney and Nano Banana. Kling supplied most of the footage. Wieland used Sync for lip sync and edited in Splice and Lightroom.
+  sources: { nano-banana: { from: post }, midjourney: { from: post }, kling-app: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Still, We Begin
+artist: { name: naghi, x: naghi_wav, youtube: naghimusic }
+video: { url: https://www.youtube.com/watch?v=-5MSZVKuTK4, duration_s: 341 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Naghi made this performance video for PONSUKE MUSIC FES on December 31, 2026. The song picks up the story of the earlier prelude and carries its regrets into a new year.
+evidence: artist-post
+i_am_the_artist: false

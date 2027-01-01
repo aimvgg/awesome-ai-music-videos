@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AWANOUTA
+artist: { name: Tia-tear, x: Tiatear20260804, youtube: Tia-tear-804 }
+video: { url: https://www.youtube.com/watch?v=29tj3lUug3M, duration_s: 150 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Memorial pairs shakuhachi and vocals with sunrise over the mountains. Tia-tear credits AI in the production of both the music and the images.
+evidence: artist-post
+i_am_the_artist: false

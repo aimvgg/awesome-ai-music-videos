@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Electric Sakura
+artist: { name: HellaBayArea, x: HellaBayArea, youtube: HellaBayArea }
+video: { url: https://www.youtube.com/watch?v=PPDjVamErDc, duration_s: 327 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Akari sings under neon lights and cherry blossoms on a rainy night in Tokyo. HellaBayArea introduces the song as the first look at Akari’s album Neon Velocity.
+evidence: artist-post
+i_am_the_artist: false

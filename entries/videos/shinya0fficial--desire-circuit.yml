@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DESIRE CIRCUIT
+artist: { name: SHINYA, x: shinya0fficial, youtube: SHINYA0415 }
+video: { url: https://www.youtube.com/watch?v=XXZ0UMEc5U4, duration_s: 251 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: SHINYA builds a dark pop video around a city that starts dancing at midnight. The artist credits AI assistance on the arrangement and animation and AI-generated vocals.
+evidence: artist-post
+i_am_the_artist: false

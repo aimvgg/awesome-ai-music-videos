@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tongue Twisters / Work Ain't Work
+artist: { name: Oddwine Simwok, x: squidnibbler, youtube: OddwineSimwok }
+video: { url: https://www.youtube.com/watch?v=2mrxBCyKT1g, duration_s: 317 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-pro ]
+  generators: [ kling-app ]
+  notes: Oddwine Simwok pairs a boy band with biker rock in a double bill. The artist used Nano Banana Pro and Kling 3, then doubled the resolution with OpenProteus in REAL Video Enhancer.
+  sources: { nano-banana-pro: { from: post }, kling-app: { from: post } }
+evidence: artist-post
+i_am_the_artist: false

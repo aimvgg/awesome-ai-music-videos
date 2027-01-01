@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: DAYLIGHT STEP
+artist: { name: みれー★AILOG, x: mireco_log, youtube: mireco_log }
+video: { url: https://www.youtube.com/watch?v=9MWgP7X7SMI, duration_s: 173 }
+kind: [ music-video, lyric-video ]
+made_with:
+  method: hybrid
+  models: [ unknown ]
+  agent: claude-code
+  frameworks: [ python ]
+  tools: [ blender ]
+  notes: The artist rehearsed the dance on a 3D figure before animating an illustration with video AI. Claude Code helped composite each frame in Python and Blender.
+  sources: { claude-code: { from: post }, python: { from: post }, blender: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

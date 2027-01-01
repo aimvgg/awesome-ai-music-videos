@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Abliterated
+artist: { name: Sara Aurorix, x: SaraAurorix, youtube: SaraAurorix }
+video: { url: https://www.youtube.com/watch?v=ZeQtT6s6Acg, duration_s: 227 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ nano-banana-2-1 ]
+  generators: [ kling-app ]
+  notes: Jay Ashraf wrote, directed and edited this satire about Claudia’s twin. The team used Suno for the song and Nano Banana 2.1, Google Flow, Kling 3.0 and OmniHuman 2.0 for visuals and performance.
+  sources: { nano-banana-2-1: { from: post }, kling-app: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

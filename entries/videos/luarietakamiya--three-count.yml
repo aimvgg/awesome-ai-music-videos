@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THREE COUNT
+artist: { name: Luarie Takamiya, x: LuarieTakamiya, youtube: 高宮ルアリエ-LUA }
+video: { url: https://www.youtube.com/watch?v=lJl4h_p5-ig, duration_s: 252 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Luarie Takamiya gives 3-Sync three beats to reach Lumina in a ruined city. YouTube marks this music video for a song from the film as made with AI.
+evidence: artist-post
+i_am_the_artist: false

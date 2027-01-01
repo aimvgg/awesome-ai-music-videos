@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI Killed The Truth... Right?
+artist: { name: Artisanal Slop Records, x: traceurs2sent, youtube: ArtisanalSlopRecords }
+video: { url: https://www.youtube.com/watch?v=3rLwQ734mxg, duration_s: 316 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Artisanal Slop Records casts Claudia in a question about truth and synthetic media. The artist credits AI for the song and for help making the video.
+evidence: artist-post
+i_am_the_artist: false

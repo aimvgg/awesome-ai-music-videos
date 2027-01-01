@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Lying on the Seafloor
+artist: { name: SHINYA, x: shinya0fficial, youtube: SHINYA0415 }
+video: { url: https://www.youtube.com/watch?v=ahpHv7miV08, duration_s: 227 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: A bell rings on the ocean floor in SHINYA’s animated video. SHINYA wrote the melody and lyrics, used AI for the vocals and arrangement, and directed and edited the animation.
+evidence: artist-post
+i_am_the_artist: false

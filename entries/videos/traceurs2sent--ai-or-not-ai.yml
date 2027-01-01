@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AI or Not AI
+artist: { name: Artisanal Slop Records, x: traceurs2sent, youtube: ArtisanalSlopRecords }
+video: { url: https://www.youtube.com/watch?v=HwiOTD8Iyjs, duration_s: 400 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Artisanal Slop Records pairs Claudia with a reporter for a song about telling AI from reality. The artist credits generated music and AI assistance on the video.
+evidence: artist-post
+i_am_the_artist: false

@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Oh, David
+artist: { name: latent leak, x: latentleak, youtube: latentleak }
+video: { url: https://www.youtube.com/watch?v=Q-iSfhx-kHA, duration_s: 214 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ claude, minimax-hailuo-3 ]
+  generators: [ midjourney ]
+  notes: Claudia moves into an Omarchy Linux desktop in this fan video. Latent Leak made the song and video with Grokbot, Claude, Midjourney, MiniMax H3 and Suno.
+  sources: { claude: { from: post }, minimax-hailuo-3: { from: post }, midjourney: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

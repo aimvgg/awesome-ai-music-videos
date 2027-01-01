@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: More Hands
+artist: { name: Ben Nash, x: bennash, youtube: BenNash }
+video: { url: https://www.youtube.com/watch?v=bfAq3MvbMcc, duration_s: 163, aspect: 16:9 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ midjourney-video ]
+  generators: [ midjourney ]
+  notes: Ben Nash used mirroring in this video made with Midjourney Video and music from Suno.
+  sources: { midjourney-video: { from: post }, midjourney: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

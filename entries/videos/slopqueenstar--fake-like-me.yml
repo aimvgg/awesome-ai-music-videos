@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Fake Like Me
+artist: { name: SLOP★QUEEN, x: SlopQueenStar, youtube: slopqueenstar }
+video: { url: https://www.youtube.com/watch?v=5bfHFAK0fGs, duration_s: 138 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ suno-v6 ]
+  generators: [ pika-labs ]
+  notes: SlopQueen trained the camera on a critic watching Claudia on her phone. Custom LoRAs supplied Claudia’s stills. The artist used the Suno v6 track to drive Pika H3 Flex and finished in DaVinci Resolve Studio.
+  sources: { suno-v6: { from: post }, pika-labs: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

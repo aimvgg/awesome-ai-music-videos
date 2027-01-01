@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 感謝の花が咲く庭で
+artist: { name: Mi-ko Produce by よっくん, x: yokkun2touryu, youtube: mi-ko.yokkun }
+video: { url: https://www.youtube.com/watch?v=dw7nMSjKcr4, duration_s: 293 }
+kind: [ music-video ]
+made_with:
+  method: generative
+  models: [ unknown ]
+  notes: Three seedlings and a storm carry this family story, framed like the end credits of a TV drama. Mi-ko’s team used AI for the illustrations and animation and tags Suno.
+  sources: { suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }

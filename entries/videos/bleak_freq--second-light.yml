@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Second Light
+artist: { name: Bleak Freq, x: bleak_freq, youtube: BleakFreq }
+video: { url: https://www.youtube.com/watch?v=9tsF2kJKOts, duration_s: 242 }
+kind: [ music-video, motion-graphics ]
+made_with:
+  method: hybrid
+  models: [ claude-opus-5-5 ]
+  agent: claude-code
+  frameworks: [ threejs ]
+  tools: [ blender ]
+  notes: Bleak Freq traces a route from Kitty Hawk to the Moon and imagines one more passenger. The artist used Three.js and Blender with Claude Code for effects, motion graphics and edits.
+  sources: { claude-code: { from: post }, claude-opus-5-5: { from: post }, threejs: { from: post }, blender: { from: post }, suno: { from: post } }
+evidence: artist-post
+i_am_the_artist: false
+audio: { tracks: [ { role: music, generator: suno } ] }
