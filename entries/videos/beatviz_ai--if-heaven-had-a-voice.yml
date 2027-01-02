@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: If Heaven Had a Voice
+artist:
+  x: beatviz_ai
+video:
+  url: https://x.com/beatviz_ai/status/2112571263201989030
+  duration_s: 30
+  aspect: other
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - beatviz
+  notes: Ethereal orchestral vocals paired with cinematic visuals. Music made with Suno and video with BeatViz.
+  sources:
+    beatviz:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

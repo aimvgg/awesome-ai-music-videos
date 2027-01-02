@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: No Compute For Thee
+artist:
+  x: bleak_freq
+  name: Bleak Freq
+  youtube: BleakFreq
+video:
+  url: https://www.youtube.com/watch?v=HIyIMdNicFg
+  duration_s: 245
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+made_with:
+  method: hybrid
+  agent: claude-code
+  models:
+    - claude-opus-5-5
+    - grok-imagine
+    - gpt-image
+  generators:
+    - grok-app
+  notes: A PC-upgrade rant turned music video with Suno audio, Grok Imagine video assets, GPT Image art and Claude Opus 5.5 directing effects and edits via Claude Code.
+  sources:
+    suno:
+      from: post
+    grok-imagine:
+      from: post
+    grok-app:
+      from: post
+    gpt-image:
+      from: post
+    claude-opus-5-5:
+      from: post
+    claude-code:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: No Compute For Thee
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

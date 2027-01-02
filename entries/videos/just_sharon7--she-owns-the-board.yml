@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: She Owns the Board
+artist:
+  x: Just_sharon7
+video:
+  url: https://x.com/Just_sharon7/status/2137855340263993559
+  duration_s: 20
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - topmediai
+  notes: Pink satin and giant chess pieces set up a K-pop scene. Made with TopMediai Music Video Generator for the song, character and choreography.
+  sources:
+    topmediai:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: topmediai
+evidence: artist-post
+i_am_the_artist: false
+status: listed

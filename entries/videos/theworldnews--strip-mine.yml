@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: STRIP-MINE
+artist:
+  x: TheWorldNews
+video:
+  url: https://x.com/TheWorldNews/status/2118582259091660934
+  duration_s: 199
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - lip-sync
+  - vertical
+made_with:
+  method: hybrid
+  models:
+    - unknown
+  notes: A vertical music video illustrating a thesis on unguarded frontier models. Song made in Suno, then assembled with isolated vocal stems fed into every singing shot for $2.46 total generation cost.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: STRIP-MINE
+      generator: suno
+process:
+  cost: $2.46
+  steps:
+    - part: song
+      tool: suno
+      did: Generated the song first in Suno.
+      source: https://x.com/TheWorldNews/status/2118582259091660934
+    - part: lip-sync
+      did: Split out the vocal stem and fed only the isolated voice into every singing shot.
+      source: https://x.com/TheWorldNews/status/2118582259091660934
+    - part: edit
+      did: Assembled five zero-lag inserts for $2.46 total generation cost.
+      source: https://x.com/TheWorldNews/status/2118582259091660934
+evidence: artist-post
+i_am_the_artist: false
+status: listed

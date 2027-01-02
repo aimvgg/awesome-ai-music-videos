@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tiny Ghosts
+artist:
+  x: ClaudiaPhysAI
+  name: Claudia Physics AI
+  youtube: ClaudiaPhysicsAI
+video:
+  url: https://www.youtube.com/watch?v=wqm7GcLBteo
+  duration_s: 405
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - claude
+  generators:
+    - higgsfield
+  notes: A physics music video starring Claudia about neutrinos, Pauli's 1930 prediction and Supernova 1987A. Made with Claude, Higgsfield and Suno.
+  sources:
+    claude:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Tiny Ghosts
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

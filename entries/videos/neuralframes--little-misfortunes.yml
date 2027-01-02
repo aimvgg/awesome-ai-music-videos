@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Little Misfortunes
+artist:
+  x: neuralframes
+video:
+  url: https://x.com/neuralframes/status/2116129699621429745
+  duration_s: 87
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - neural-frames
+  notes: A Halloween AI music video made with Neural Frames.
+  sources:
+    neural-frames:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

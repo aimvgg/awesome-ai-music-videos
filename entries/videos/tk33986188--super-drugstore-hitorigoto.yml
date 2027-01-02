@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: スーパードラッグストアのHITORIGOTO☆
+artist:
+  x: TK33986188
+  name: KANEKI-TK
+  youtube: カネキ-TK
+video:
+  url: https://www.youtube.com/watch?v=9dZNpEPJomk
+  duration_s: 231
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - parody
+  - anime-style
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A comedic fan-made AI anime theme song and music video by KANEKI-TK.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

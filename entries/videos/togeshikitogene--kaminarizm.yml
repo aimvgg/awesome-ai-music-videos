@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: カミナリズム (KAMINARIZM)
+artist:
+  x: TOGESHIKITOGENE
+  name: 棘色棘音 とげとげちゃんねる
+  youtube: TOGESHIKITOGENE
+video:
+  url: https://www.youtube.com/watch?v=zhGrMQ3Mdrw
+  duration_s: 170
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Fourth original 4K animated J-rock music video by virtual artist TOGESHIKI TOGENE.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

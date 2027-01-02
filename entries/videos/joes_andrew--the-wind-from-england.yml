@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Wind from England
+artist:
+  x: joes_andrew
+video:
+  url: https://x.com/joes_andrew/status/2118604985651151193
+  duration_s: 290
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A five-minute English folk-rock music video with music and vocals generated in Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: The Wind from England
+      generator: suno
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

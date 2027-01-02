@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WRATH
+artist:
+  x: hotaruai0801
+  name: HOTARU -AI VISUALBAND- ホタル
+  youtube: hotaruai0801
+video:
+  url: https://www.youtube.com/watch?v=IHOVbAEQBu4
+  duration_s: 310
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: An AI visual-kei band music video by HOTARU from the concept album BEAUTIFUL SINS.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: CABARET
+artist:
+  x: raira_metal_ai
+  name: RAIЯA
+  youtube: RAIRA_Official
+video:
+  url: https://www.youtube.com/watch?v=MbcEUGF0Q_0
+  duration_s: 284
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: The 4K finale music video from WE ARE ЯEVOLUTION AI Music Bash, by AI artist RAIЯA and DJ Phantom.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

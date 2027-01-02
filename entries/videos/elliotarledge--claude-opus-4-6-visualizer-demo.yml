@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Claude Opus 4.6 Music Visualizer Demo
+artist:
+  x: elliotarledge
+  name: Elliotcodes
+  youtube: elliotarledge
+video:
+  url: https://www.youtube.com/watch?v=DVCxBViIagE
+  duration_s: 135
+  aspect: 16:9
+kind:
+  - motion-graphics
+  - music-video
+tags:
+  - ai-themed
+made_with:
+  method: code-rendered
+  models:
+    - claude-opus-4-6
+  notes: An autonomously coded and rendered radial audio visualizer compilation built and uploaded by Claude Opus 4.6 without human edits.
+  sources:
+    claude-opus-4-6:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

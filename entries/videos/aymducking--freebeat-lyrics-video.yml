@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Freebeat Lyrics Video
+artist:
+  x: aymducking
+video:
+  url: https://x.com/aymducking/status/2117872468140429357
+  duration_s: 43
+  aspect: 16:9
+kind:
+  - lyric-video
+  - music-video
+tags:
+  - kinetic-typography
+made_with:
+  method: generative
+  models:
+    - claude
+  generators:
+    - freebeat
+  notes: A stylized AI lyric video generated with Freebeat using prompts written with Claude.
+  sources:
+    freebeat:
+      from: post
+    claude:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

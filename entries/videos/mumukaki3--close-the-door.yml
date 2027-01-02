@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ▶|◀閉
+artist:
+  x: mumukaki3
+  name: むむ柿
+  youtube: mumukaki3
+video:
+  url: https://www.youtube.com/watch?v=J0bs6qPooYQ
+  duration_s: 199
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A playful AI music video by Mumukaki about mashing an elevator's close-door button, with music made in Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THAT'S WHAT THEY TOLD ME (No Need to Investigate)
+artist:
+  x: latent_stage
+  name: The Latent Stage
+  youtube: latentstage
+video:
+  url: https://www.youtube.com/watch?v=z4aDEsGOTms
+  duration_s: 225
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+    - seedance-2-5
+    - wan-3-0
+  generators:
+    - higgsfield
+    - midjourney
+  notes: The fourth Delphine music video, written and directed by Claude Opus 5.5 about outage excuses. Made with Suno music, Midjourney stills, Higgsfield Seedance 2.5 and Wan 3.0.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    midjourney:
+      from: post
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+    wan-3-0:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: That's What They Told Me
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

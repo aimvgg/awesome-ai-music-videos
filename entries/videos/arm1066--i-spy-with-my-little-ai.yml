@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Spy With My Little AI
+artist:
+  x: arm1066
+video:
+  url: https://x.com/arm1066/status/2118832175520833614
+  duration_s: 248
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+made_with:
+  method: generative
+  models:
+    - seedream
+    - seedance
+    - claude
+  notes: A 4K music video starring open character Claudia exploring digital intimacy. Made with Suno, Seedream, Seedance and Claude.
+  sources:
+    suno:
+      from: post
+    seedream:
+      from: post
+    seedance:
+      from: post
+    claude:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

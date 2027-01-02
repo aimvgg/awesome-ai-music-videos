@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BURN MY CROWN
+artist:
+  x: TOGESHIKITOGENE
+  name: 棘色棘音 とげとげちゃんねる
+  youtube: TOGESHIKITOGENE
+video:
+  url: https://www.youtube.com/watch?v=ON0PM25pJPY
+  duration_s: 190
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+made_with:
+  method: generative
+  models:
+    - gpt-image-2
+    - seedance
+    - kling
+  notes: Third original music video by virtual J-rock artist TOGESHIKI TOGENE. Visuals built with GPT Image 2, Seedance and Kling.
+  sources:
+    gpt-image-2:
+      from: post
+    seedance:
+      from: post
+    kling:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

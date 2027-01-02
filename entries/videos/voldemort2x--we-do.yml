@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: WE. DO.
+artist:
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2117955668544020498
+  duration_s: 324
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  generators:
+    - grok-app
+  notes: A five-minute 4K AI music video generated with Grok Imagine.
+  sources:
+    grok-app:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

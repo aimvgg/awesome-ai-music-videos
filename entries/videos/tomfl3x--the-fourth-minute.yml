@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: THE FOURTH MINUTE
+artist:
+  x: Tomfl3x
+video:
+  url: https://x.com/Tomfl3x/status/2137999286520697021
+  duration_s: 190
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - original-song
+  - vertical
+made_with:
+  method: generative
+  models:
+    - unknown
+  tools:
+    - chatgpt
+  notes: A cinematic indie pop music video about a traveler with a train to catch. Music made with Suno and direction with ChatGPT.
+  sources:
+    suno:
+      from: post
+    chatgpt:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: THE FOURTH MINUTE
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

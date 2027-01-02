@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Grok Imagine and Suno
+artist:
+  x: Johnny6tonne
+video:
+  url: https://x.com/Johnny6tonne/status/2138118434034680232
+  duration_s: 28
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - vertical
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  generators:
+    - grok-app
+  notes: A 28-second vertical AI music video generated with Grok Imagine and Suno.
+  sources:
+    grok-app:
+      from: post
+    grok-imagine:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

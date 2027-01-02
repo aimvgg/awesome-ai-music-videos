@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Operation Honey Pot
+artist:
+  x: flapslack
+video:
+  url: https://x.com/flapslack/status/2120158257352192136
+  duration_s: 71
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - parody
+  - ai-themed
+  - vertical
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A satirical AI parody music video about an espionage briefing.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

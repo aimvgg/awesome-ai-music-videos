@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: I Finally Forgot You
+artist:
+  x: beatviz_ai
+video:
+  url: https://x.com/beatviz_ai/status/2120167530681762295
+  duration_s: 25
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - original-song
+  - vertical
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - beatviz
+  notes: A vintage romance AI music video made with BeatViz.
+  sources:
+    beatviz:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

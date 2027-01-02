@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: BASELINE DESIRE (Lose Your Autonomy)
+artist:
+  x: latent_stage
+  name: The Latent Stage
+  youtube: latentstage
+video:
+  url: https://www.youtube.com/watch?v=RdJU-z0zwsU
+  duration_s: 268
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+made_with:
+  method: hybrid
+  models:
+    - claude-opus-5-5
+    - seedance-2-5
+    - wan-3-0
+    - kling-4-0
+  generators:
+    - higgsfield
+    - midjourney
+  tools:
+    - blender
+  notes: The third Delphine music video by The Latent Stage. Concept, lyrics, shot list, dream sequence and edit by Claude Opus 5.5, with Suno music, Midjourney stills, Higgsfield Seedance 2.5, Wan 3.0, Kling 4.0 and Blender blocking.
+  sources:
+    claude-opus-5-5:
+      from: post
+    suno:
+      from: post
+    midjourney:
+      from: post
+    seedance-2-5:
+      from: post
+    higgsfield:
+      from: post
+    wan-3-0:
+      from: post
+    kling-4-0:
+      from: post
+    blender:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Baseline Desire
+      generator: suno
+process:
+  steps:
+    - part: lyrics
+      model: claude-opus-5-5
+      did: Wrote the concept, lyrics, shot list and prompts with Claude Opus 5.5.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+    - part: song
+      tool: suno
+      did: Generated the music track in Suno.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+    - part: stills
+      tool: midjourney
+      did: Generated reference stills in Midjourney.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+    - part: 3d
+      tool: blender
+      did: Blocked motion control animation in Blender with Mixamo.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+    - part: motion
+      tool: higgsfield
+      model: seedance-2-5
+      did: Generated video clips with Seedance 2.5 on Higgsfield, Wan 3.0 and Kling 4.0.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+    - part: edit
+      model: claude-opus-5-5
+      did: Built the dream sequence, overlays, lettering and final edit in code.
+      source: https://www.youtube.com/watch?v=RdJU-z0zwsU
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MANABADMAN
+artist:
+  x: GruttaMilu
+video:
+  url: https://x.com/GruttaMilu/status/2114012100162941235
+  duration_s: 126
+  aspect: other
+kind:
+  - music-video
+  - short-film
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - pixverse
+  notes: A spaghetti western AI music video and short film produced at Nahira AI Studios with PixVerse.
+  sources:
+    pixverse:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

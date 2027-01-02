@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sanremo 2027 Holiday Excerpt
+artist:
+  x: shikoba_86
+video:
+  url: https://x.com/shikoba_86/status/2138703299889004975
+  duration_s: 106
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+tags:
+  - parody
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - capcut-dreamina
+  notes: A satirical holiday music video excerpt commissioned by IMAGinACTION International Music Video Festival, made with Dreamina and local character swaps.
+  sources:
+    capcut-dreamina:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

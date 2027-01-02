@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Bin Juice
+artist:
+  x: squidnibbler
+video:
+  url: https://x.com/squidnibbler/status/2138668108030378298
+  duration_s: 168
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - nano-banana-pro
+    - kling
+  notes: A psychedelic punk music video about a man and his homebrew booze. Made with Nano Banana Pro and Kling.
+  sources:
+    nano-banana-pro:
+      from: post
+    kling:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

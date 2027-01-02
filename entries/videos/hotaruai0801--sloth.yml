@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SLOTH
+artist:
+  x: hotaruai0801
+  name: HOTARU -AI VISUALBAND- ホタル
+  youtube: hotaruai0801
+video:
+  url: https://www.youtube.com/watch?v=KomBM8Fo6Sk
+  duration_s: 295
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A snowbound Japanese manor visual-kei music video by AI band HOTARU.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Speed of Causality
+artist:
+  x: ClaudiaPhysAI
+  name: Claudia Physics AI
+  youtube: ClaudiaPhysicsAI
+video:
+  url: https://www.youtube.com/watch?v=7iGYnn3c2Vw
+  duration_s: 411
+  aspect: 16:9
+kind:
+  - music-video
+  - explainer
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - claude
+  generators:
+    - higgsfield
+  notes: A physics music video starring Claudia explaining special and general relativity and time dilation. Made with Claude, Higgsfield and Suno.
+  sources:
+    claude:
+      from: post
+    higgsfield:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Speed of Causality
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Witch's Apothecary
+artist:
+  x: ShawnajRay86
+video:
+  url: https://x.com/ShawnajRay86/status/2138018001307787763
+  duration_s: 268
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A full-length gothic AI music video inspired by historical witchcraft trials, featuring original characters and lyrics by the artist.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

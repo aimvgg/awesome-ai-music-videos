@@ -1,0 +1,39 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Tiszta ég, aranykor (Clear Skies, Golden Age)
+artist:
+  x: BorosLaszlo82
+video:
+  url: https://x.com/BorosLaszlo82/status/2138000727033135510
+  duration_s: 261
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - retro
+  - original-song
+made_with:
+  method: generative
+  models:
+    - gpt-image
+    - grok-imagine
+  generators:
+    - grok-app
+  notes: A 1970s retrofuturist music video for a planned AI film. Created with GPT Image, Grok Imagine and Suno.
+  sources:
+    gpt-image:
+      from: post
+    grok-imagine:
+      from: post
+    grok-app:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Tiszta ég, aranykor
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Full Chorus (Suno)
+artist:
+  x: niji_izumi
+video:
+  url: https://x.com/niji_izumi/status/2138176644431143156
+  duration_s: 300
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A five-minute full-chorus AI music video with music produced in Suno and video rendered on iPhone.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

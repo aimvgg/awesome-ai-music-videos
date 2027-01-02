@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MVボット
+artist:
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2117414352039063695
+  duration_s: 45
+  aspect: 16:9
+kind:
+  - music-video
+  - motion-graphics
+tags:
+  - ai-themed
+made_with:
+  method: code-rendered
+  models:
+    - unknown
+  notes: An intro music video made by the artist's custom MV bot, with every visual element drawn in code.
+evidence: artist-post
+i_am_the_artist: false
+status: listed

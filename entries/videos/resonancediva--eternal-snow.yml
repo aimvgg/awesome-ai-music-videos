@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Eternal Snow
+artist:
+  x: resonancediva
+  name: Resonance Diva
+  youtube: resonance_diva
+video:
+  url: https://www.youtube.com/watch?v=lpi1lWK9kOw
+  duration_s: 215
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A winter ballad remake music video by AI rock band Resonance Diva.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

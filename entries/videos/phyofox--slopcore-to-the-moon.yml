@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: "SLOPCORE: TO THE MOON"
+artist:
+  x: phyofox
+  name: Phyo Fox
+  youtube: phyofox
+video:
+  url: https://www.youtube.com/watch?v=r2SE8YhS3Gk
+  duration_s: 76
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A slopcore anthem by Phyo Fox about going all-in on a rocket launch.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

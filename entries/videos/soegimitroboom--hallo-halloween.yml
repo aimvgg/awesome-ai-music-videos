@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HALLO HALLOWEEN!
+artist:
+  x: soegimitroBOOM
+video:
+  url: https://x.com/soegimitroBOOM/status/2114745926543868277
+  duration_s: 59
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - seedance-2-5
+  generators:
+    - openart
+  notes: Dracula, a werewolf, Frankenstein and a mummy take the stage for a Halloween rock set. Made with Seedance 2.5 on OpenArt.
+  sources:
+    openart:
+      from: post
+    seedance-2-5:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

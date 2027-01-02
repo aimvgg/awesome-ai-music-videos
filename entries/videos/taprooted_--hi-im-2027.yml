@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: HI, I'M 2027
+artist:
+  x: taprooted_
+  name: SLOPCORE
+  youtube: slopcorestudio
+video:
+  url: https://www.youtube.com/watch?v=lBGj9Z1NzQ0
+  duration_s: 257
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+tags:
+  - ai-themed
+  - original-song
+made_with:
+  method: hybrid
+  agent: claude-code
+  models:
+    - unknown
+  notes: SLOPCORE's New Year 2027 music video starring Bell as 2027 and Claudia as 2026. Music made with Suno and visuals directed with Claude Code.
+  sources:
+    suno:
+      from: post
+    claude-code:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: HI, I'M 2027
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 山茶花
+artist:
+  x: m1nam1nam1da
+  name: 南涙-Minami Namida
+  youtube: minaminamida
+video:
+  url: https://www.youtube.com/watch?v=UVG_rsx2-Fk
+  duration_s: 202
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A 4K Japanese floral ballad music video by Minami Namida, arranged with Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: 山茶花
+      generator: suno
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: OVERDOSE -絶対服従-
+artist:
+  x: raira_metal_ai
+  name: RAIЯA
+  youtube: RAIRA_Official
+video:
+  url: https://www.youtube.com/watch?v=DKMO10iToBo
+  duration_s: 163
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - tapnow
+  notes: A 4K phonk-metal AI music video by RAIЯA and DJ Phantom, produced with TapNow.
+  sources:
+    tapnow:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

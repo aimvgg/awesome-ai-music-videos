@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Ember (Eternal Flame Version)
+artist:
+  x: type1200z
+video:
+  url: https://x.com/type1200z/status/2120171108720857184
+  duration_s: 42
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A fiery music video built around a song made with Suno.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Ember
+      generator: suno
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

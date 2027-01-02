@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Faint Signal
+artist:
+  x: EchoxStudio
+video:
+  url: https://x.com/EchoxStudio/status/2114763837505437995
+  duration_s: 68
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+tags:
+  - original-song
+made_with:
+  method: hybrid
+  models:
+    - minimax-hailuo-3
+  tools:
+    - blender
+  notes: On a dying Earth, a woman picks up a faint signal that sets a generational ship on course. Built with Blender previz, MiniMax Hailuo 3 clips and a Suno track.
+  sources:
+    minimax-hailuo-3:
+      from: post
+    blender:
+      from: post
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+process:
+  steps:
+    - part: song
+      tool: suno
+      did: Generated the soundtrack in Suno.
+      source: https://x.com/EchoxStudio/status/2114763837505437995
+    - part: stills
+      did: Planned shots and prepared character and scene reference images.
+      source: https://x.com/EchoxStudio/status/2114763837505437995
+    - part: 3d
+      tool: blender
+      did: Blocked camera movement and framing using Blender previz.
+      source: https://x.com/EchoxStudio/status/2114763837505437995
+    - part: motion
+      model: minimax-hailuo-3
+      did: Generated animated clips with MiniMax Hailuo 3.
+      source: https://x.com/EchoxStudio/status/2114763837505437995
+    - part: edit
+      did: Assembled the widescreen cut in a day with inserts and effects.
+      source: https://x.com/EchoxStudio/status/2114763837505437995
+evidence: artist-post
+i_am_the_artist: false
+status: listed

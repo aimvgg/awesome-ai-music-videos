@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: MOKSHA
+artist:
+  x: raira_metal_ai
+  name: RAIЯA
+  youtube: RAIRA_Official
+video:
+  url: https://www.youtube.com/watch?v=VZHZpzt07wQ
+  duration_s: 290
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A 4K nu-metal and trance AI music video by RAIЯA and DJ Phantom.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

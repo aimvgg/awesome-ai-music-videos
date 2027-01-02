@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: AIビルダー (Lo-Fi Remix)
+artist:
+  x: takamasa045
+video:
+  url: https://x.com/takamasa045/status/2116002590500761693
+  duration_s: 51
+  aspect: 16:9
+kind:
+  - lyric-video
+  - music-video
+tags:
+  - remix
+  - kinetic-typography
+made_with:
+  method: code-rendered
+  models:
+    - grok
+  notes: A lo-fi remix turned into a code-rendered lyric motion video where the room, rainy window and clock are drawn in code.
+  sources:
+    grok:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

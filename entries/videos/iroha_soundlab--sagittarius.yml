@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 星穿ノSagittarius
+artist:
+  x: iroha_soundlab
+  name: Iroha Sound Lab
+  youtube: iroha-kominato
+video:
+  url: https://www.youtube.com/watch?v=MvTp7jr-1vQ
+  duration_s: 319
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A 4K zodiac fantasy AI music video by Iroha Sound Lab featuring vocal character Iroha Kominato.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

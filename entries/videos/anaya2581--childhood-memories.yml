@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Childhood Memories
+artist:
+  x: Anaya2581
+video:
+  url: https://x.com/Anaya2581/status/2138123004076839010
+  duration_s: 30
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - vertical
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - mvland
+  notes: A vertical nostalgic AI music video made with MVLAND Music Gift.
+  sources:
+    mvland:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

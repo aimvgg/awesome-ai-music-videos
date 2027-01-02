@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Welcome to Infinity
+artist:
+  x: AstrablueAI
+  name: Astra Blue
+  youtube: Astrablueai
+video:
+  url: https://www.youtube.com/watch?v=oWC83BTRiN8
+  duration_s: 196
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Astra Blue's New Year 2027 slopcore dance music video about an AI improving itself faster than the midnight countdown.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Before I Met You
+artist:
+  x: VOLDEMORT2X
+video:
+  url: https://x.com/VOLDEMORT2X/status/2117354570443526244
+  duration_s: 215
+  aspect: other
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - grok-imagine
+  generators:
+    - grok-app
+  notes: A three-and-a-half-minute romantic AI music video made with Grok Imagine.
+  sources:
+    grok-app:
+      from: post
+    grok-imagine:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Say It (2027 Ver.)
+artist:
+  x: sisisiband
+  name: SISISI STUDIO
+  youtube: sisisi_studio
+video:
+  url: https://www.youtube.com/watch?v=jJUEMPBlzlY
+  duration_s: 254
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - higgsfield
+  notes: An original 2027 edition band music video directed by SISISI STUDIO with music produced in Suno and video made with Higgsfield.
+  sources:
+    suno:
+      from: post
+    higgsfield:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: Say It (2027 Ver.)
+      generator: suno
+evidence: artist-post
+i_am_the_artist: false
+status: listed

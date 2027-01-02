@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Dressed for Brunch
+artist:
+  x: AIwithJessica
+video:
+  url: https://x.com/AIwithJessica/status/2119276608540590112
+  duration_s: 30
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - elevenlabs
+  notes: An apocalypse-meets-brunch AI music video made with ElevenLabs.
+  sources:
+    elevenlabs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

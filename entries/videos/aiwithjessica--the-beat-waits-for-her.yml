@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: The Beat Waits for Her
+artist:
+  x: AIwithJessica
+video:
+  url: https://x.com/AIwithJessica/status/2119640420825337949
+  duration_s: 23
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - beat-sync
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - elevenlabs
+  notes: A dark trap rap music video with choreography and track made in ElevenLabs.
+  sources:
+    elevenlabs:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: elevenlabs
+evidence: artist-post
+i_am_the_artist: false
+status: listed

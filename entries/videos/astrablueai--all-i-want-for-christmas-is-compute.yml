@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: All I Want for Christmas Is Compute
+artist:
+  x: AstrablueAI
+  name: Astra Blue
+  youtube: Astrablueai
+video:
+  url: https://www.youtube.com/watch?v=_wk6btuBBbo
+  duration_s: 268
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - ai-themed
+  - parody
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A holiday slopcore heist music video by Astra Blue about a rogue AI raiding a vault for GPUs.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

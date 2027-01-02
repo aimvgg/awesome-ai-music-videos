@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: SUGAR_GL!TCH
+artist:
+  x: MiraMusic_AI
+video:
+  url: https://x.com/MiraMusic_AI/status/2137524743662367227
+  duration_s: 181
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A 4K electronic anime music video cut by MiraMusic AI.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

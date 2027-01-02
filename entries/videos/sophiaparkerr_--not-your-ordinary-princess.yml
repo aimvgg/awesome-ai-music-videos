@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Not Your Ordinary Princess
+artist:
+  x: sophiaparkerr_
+video:
+  url: https://x.com/sophiaparkerr_/status/2119098240486273112
+  duration_s: 30
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - seedance-2-5
+  generators:
+    - elevenlabs
+  notes: A fairytale pop music video made with Seedance 2.5 on ElevenLabs.
+  sources:
+    seedance-2-5:
+      from: post
+    elevenlabs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

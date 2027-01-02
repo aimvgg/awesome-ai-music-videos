@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Christian Primal Rap
+artist:
+  x: Manlyburger
+video:
+  url: https://x.com/Manlyburger/status/2137790937363366191
+  duration_s: 70
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: Original lyrics turned into primal rap in Suno and paired with skeleton visuals.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: suno
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Clockkeeper
+artist:
+  x: oneday3min
+video:
+  url: https://x.com/oneday3min/status/2138861524592787664
+  duration_s: 32
+  aspect: 16:9
+kind:
+  - music-video
+  - short-film
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - pixverse
+  notes: A clay-style New Year story about a clockkeeper holding onto the final second of the year for someone coming home late. Made with PixVerse.
+  sources:
+    pixverse:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

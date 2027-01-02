@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Jennie, Jennie
+artist:
+  x: Just_sharon7
+video:
+  url: https://x.com/Just_sharon7/status/2118999878462525536
+  duration_s: 15
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - elevenlabs
+  notes: A short pop performance music video made with ElevenLabs.
+  sources:
+    elevenlabs:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

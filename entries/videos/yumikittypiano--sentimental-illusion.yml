@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Sentimental Illusion
+artist:
+  x: yumikittypiano
+  name: ゆみきてぃ OFFICIAL YouTube CHANNEL
+  youtube: Yumikitty-Piano
+video:
+  url: https://www.youtube.com/watch?v=KRIzQnfK6as
+  duration_s: 225
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - retro
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: An 80s city-pop music video set against 1950s winter cinema aesthetics, produced with AI by Yumikitty and HeartStory Studio.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

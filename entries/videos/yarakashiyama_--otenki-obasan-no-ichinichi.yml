@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: お天気おばさんの一日
+artist:
+  x: yarakashiyama_
+video:
+  url: https://x.com/yarakashiyama_/status/2115185517264331183
+  duration_s: 122
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - original-song
+made_with:
+  method: generative
+  models:
+    - lyria-3
+  generators:
+    - pixverse
+  notes: An auntie treats the weather like household appliances so she can turn off the thunder and sleep in. Video made with PixVerse and music with Lyria 3.
+  sources:
+    pixverse:
+      from: post
+    lyria:
+      from: post
+    lyria-3:
+      from: post
+audio:
+  tracks:
+    - role: music
+      generator: lyria
+      models:
+        - lyria-3
+evidence: artist-post
+i_am_the_artist: false
+status: listed

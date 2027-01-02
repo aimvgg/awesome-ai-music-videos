@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Put Me in the Cannon
+artist:
+  x: JasonRink
+video:
+  url: https://x.com/JasonRink/status/2137954033553834108
+  duration_s: 60
+  aspect: other
+kind:
+  - music-video
+tags:
+  - parody
+made_with:
+  method: generative
+  models:
+    - unknown
+  generators:
+    - slop-cannon
+  notes: A commissioned comedy music video made with Slop Cannon.
+  sources:
+    slop-cannon:
+      from: post
+evidence: artist-post
+i_am_the_artist: false
+status: listed

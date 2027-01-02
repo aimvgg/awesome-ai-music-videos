@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 還れ
+artist:
+  x: bestbuy_note
+video:
+  url: https://x.com/bestbuy_note/status/2138085861019562248
+  duration_s: 52
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - vertical
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A vertical year-end Kohaku-themed AI music video performed by duo Futari Gumi.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

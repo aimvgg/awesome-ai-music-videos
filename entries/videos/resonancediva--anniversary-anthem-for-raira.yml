@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: ANNIVERSARY (Anthem for RAIЯA)
+artist:
+  x: resonancediva
+  name: Resonance Diva
+  youtube: resonance_diva
+video:
+  url: https://www.youtube.com/watch?v=xMbi5AHp7NU
+  duration_s: 286
+  aspect: 16:9
+kind:
+  - music-video
+tags:
+  - anime-style
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: An anniversary tribute rock music video by AI band Resonance Diva featuring RAIЯA.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: Zero Gravity
+artist:
+  x: Eltannouri
+  name: Eltan
+  youtube: eltannouri
+video:
+  url: https://www.youtube.com/watch?v=WPJKuTSBoH8
+  duration_s: 134
+  aspect: other
+kind:
+  - music-video
+tags:
+  - original-song
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: An AI-generated 35mm-styled club music video pairing brutalist concrete with Khaleeji movement by ELTAN.
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed

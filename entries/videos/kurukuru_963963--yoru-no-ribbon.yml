@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../schema/video.json
+type: video
+title: 夜のリボン
+artist:
+  x: kurukuru_963963
+video:
+  url: https://x.com/kurukuru_963963/status/2138561018100109391
+  duration_s: 79
+  aspect: 9:16
+kind:
+  - music-video
+tags:
+  - anime-style
+  - vertical
+  - uncertain
+made_with:
+  method: generative
+  models:
+    - unknown
+  notes: A vertical anime music video with an added hook section built around a Suno track.
+  sources:
+    suno:
+      from: post
+audio:
+  tracks:
+    - role: music
+      title: 夜のリボン
+      generator: suno
+      url: https://suno.com/s/oj4gqAQWJT6wcsQA
+inferred:
+  - made_with.method
+evidence: artist-post
+i_am_the_artist: false
+status: listed
